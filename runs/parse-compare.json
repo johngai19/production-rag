@@ -1,0 +1,103 @@
+{
+  "docs": 12,
+  "probe_recall_pymupdf": 1.0,
+  "probe_recall_docling": 1.0,
+  "rows": [
+    {
+      "doc": "MAN-018",
+      "probes": 3,
+      "pymupdf_hit": 3,
+      "docling_hit": 3,
+      "table_row_kept_pymupdf": true,
+      "table_row_kept_docling": true
+    },
+    {
+      "doc": "MAN-070",
+      "probes": 3,
+      "pymupdf_hit": 3,
+      "docling_hit": 3,
+      "table_row_kept_pymupdf": true,
+      "table_row_kept_docling": true
+    },
+    {
+      "doc": "MAN-082",
+      "probes": 3,
+      "pymupdf_hit": 3,
+      "docling_hit": 3,
+      "table_row_kept_pymupdf": true,
+      "table_row_kept_docling": true
+    },
+    {
+      "doc": "NOT-032",
+      "probes": 1,
+      "pymupdf_hit": 1,
+      "docling_hit": 1,
+      "table_row_kept_pymupdf": false,
+      "table_row_kept_docling": false
+    },
+    {
+      "doc": "PRO-009",
+      "probes": 3,
+      "pymupdf_hit": 3,
+      "docling_hit": 3,
+      "table_row_kept_pymupdf": false,
+      "table_row_kept_docling": false
+    },
+    {
+      "doc": "PRO-024",
+      "probes": 1,
+      "pymupdf_hit": 1,
+      "docling_hit": 1,
+      "table_row_kept_pymupdf": false,
+      "table_row_kept_docling": false
+    },
+    {
+      "doc": "PRO-050",
+      "probes": 2,
+      "pymupdf_hit": 2,
+      "docling_hit": 2,
+      "table_row_kept_pymupdf": false,
+      "table_row_kept_docling": false
+    },
+    {
+      "doc": "PRO-064",
+      "probes": 2,
+      "pymupdf_hit": 2,
+      "docling_hit": 2,
+      "table_row_kept_pymupdf": false,
+      "table_row_kept_docling": false
+    },
+    {
+      "doc": "PRO-070",
+      "probes": 1,
+      "pymupdf_hit": 1,
+      "docling_hit": 1,
+      "table_row_kept_pymupdf": false,
+      "table_row_kept_docling": false
+    },
+    {
+      "doc": "PRO-078",
+      "probes": 1,
+      "pymupdf_hit": 1,
+      "docling_hit": 1,
+      "table_row_kept_pymupdf": false,
+      "table_row_kept_docling": false
+    },
+    {
+      "doc": "PRO-079",
+      "probes": 1,
+      "pymupdf_hit": 1,
+      "docling_hit": 1,
+      "table_row_kept_pymupdf": false,
+      "table_row_kept_docling": false
+    },
+    {
+      "doc": "PRO-087",
+      "probes": 1,
+      "pymupdf_hit": 1,
+      "docling_hit": 1,
+      "table_row_kept_pymupdf": false,
+      "table_row_kept_docling": false
+    }
+  ]
+}
