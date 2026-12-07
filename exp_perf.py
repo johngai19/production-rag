@@ -8,7 +8,7 @@ os.environ.setdefault("TOKENIZERS_PARALLELISM","false")
 from pathlib import Path
 import numpy as np
 
-BASE = Path.home() / "rag2" / "code"
+BASE = Path(__file__).resolve().parent
 OUT = BASE / "runs"
 
 def load_docs():
