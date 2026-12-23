@@ -1,0 +1,78 @@
+{
+ "BAAI/bge-reranker-base": {
+  "questions_with_twin_in_top10": 69,
+  "gold_minus_twin": {
+   "median": 0.0,
+   "abs_below_0.05": 69,
+   "gold_lower": 13
+  },
+  "top1_minus_top2_median": 0.0006,
+  "top10_span_median": 0.7189,
+  "worse": 7,
+  "worse_twin_first": 7,
+  "paired_vs_dense_R1": {
+   "mean_diff": 0.1667,
+   "ci95_lo": 0.075,
+   "ci95_hi": 0.2583,
+   "significant": true,
+   "wins_a": 27,
+   "wins_b": 7,
+   "ties": 86
+  },
+  "by_type_R1": {
+   "fact": 0.9167,
+   "fault": 0.7333,
+   "version": 1.0
+  },
+  "worse_example": {
+   "qid": "Q002",
+   "q": "HY-K55 的油气分离滤芯更换周期是多少？",
+   "gold": "MAN-008",
+   "gold_version": "V3.0",
+   "reranked_first": "MAN-002",
+   "first_version": "V2.1",
+   "scores": {
+    "MAN-008": 0.9997,
+    "MAN-002": 0.9997
+   }
+  }
+ },
+ "BAAI/bge-reranker-v2-m3": {
+  "questions_with_twin_in_top10": 69,
+  "gold_minus_twin": {
+   "median": -0.0,
+   "abs_below_0.05": 69,
+   "gold_lower": 36
+  },
+  "top1_minus_top2_median": 0.0019,
+  "top10_span_median": 0.3565,
+  "worse": 21,
+  "worse_twin_first": 21,
+  "paired_vs_dense_R1": {
+   "mean_diff": -0.025,
+   "ci95_lo": -0.125,
+   "ci95_hi": 0.0833,
+   "significant": false,
+   "wins_a": 18,
+   "wins_b": 21,
+   "ties": 81
+  },
+  "by_type_R1": {
+   "fact": 0.5,
+   "fault": 0.8,
+   "version": 1.0
+  },
+  "worse_example": {
+   "qid": "Q002",
+   "q": "HY-K55 的油气分离滤芯更换周期是多少？",
+   "gold": "MAN-008",
+   "gold_version": "V3.0",
+   "reranked_first": "MAN-002",
+   "first_version": "V2.1",
+   "scores": {
+    "MAN-008": 0.9993,
+    "MAN-002": 0.9993
+   }
+  }
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "native": {
+  "text": {
+   "n": 18,
+   "pass_rate": 1.0,
+   "value_recall": 1.0,
+   "model_recall": 1.0
+  },
+  "text_sorted": {
+   "n": 18,
+   "pass_rate": 1.0,
+   "value_recall": 1.0,
+   "model_recall": 1.0
+  },
+  "docling": {
+   "n": 18,
+   "pass_rate": 1.0,
+   "value_recall": 1.0,
+   "model_recall": 1.0
+  },
+  "ocr": {
+   "n": 18,
+   "pass_rate": 1.0,
+   "value_recall": 1.0,
+   "model_recall": 1.0
+  }
+ },
+ "table": {
+  "text": {
+   "n": 12,
+   "row_fidelity": 0.0,
+   "perfect_tables": 0
+  },
+  "text_sorted": {
+   "n": 12,
+   "row_fidelity": 0.0,
+   "perfect_tables": 0
+  },
+  "docling": {
+   "n": 12,
+   "row_fidelity": 1.0,
+   "perfect_tables": 12
+  },
+  "ocr": {
+   "n": 12,
+   "row_fidelity": 0.0,
+   "perfect_tables": 0
+  }
+ },
+ "two_column": {
+  "column/text": 0.8888888888888888,
+  "column/text_sorted": 0.4444444444444444,
+  "column/docling": 0.8888888888888888,
+  "column/ocr": 0.4444444444444444,
+  "row/text": 0.4444444444444444,
+  "row/text_sorted": 0.4444444444444444,
+  "row/docling": 0.4444444444444444,
+  "row/ocr": 0.4444444444444444
+ },
+ "scanned": {
+  "good/text": {
+   "cer": 1.0,
+   "pass_rate": 0.0
+  },
+  "good/text_sorted": {
+   "cer": 1.0,
+   "pass_rate": 0.0
+  },
+  "good/docling": {
+   "cer": 0.0186,
+   "pass_rate": 1.0
+  },
+  "good/ocr": {
+   "cer": 0.0062,
+   "pass_rate": 1.0
+  },
+  "fair/text": {
+   "cer": 1.0,
+   "pass_rate": 0.0
+  },
+  "fair/text_sorted": {
+   "cer": 1.0,
+   "pass_rate": 0.0
+  },
+  "fair/docling": {
+   "cer": 0.0207,
+   "pass_rate": 1.0
+  },
+  "fair/ocr": {
+   "cer": 0.0062,
+   "pass_rate": 1.0
+  },
+  "poor/text": {
+   "cer": 1.0,
+   "pass_rate": 0.0
+  },
+  "poor/text_sorted": {
+   "cer": 1.0,
+   "pass_rate": 0.0
+  },
+  "poor/docling": {
+   "cer": 0.0274,
+   "pass_rate": 0.3333333333333333
+  },
+  "poor/ocr": {
+   "cer": 0.8105,
+   "pass_rate": 0.0
+  }
+ },
+ "seconds": {
+  "native/text": 28.0,
+  "native/text_sorted": 30.5,
+  "native/docling": 127.3,
+  "native/ocr": 110.7
+ }
+}

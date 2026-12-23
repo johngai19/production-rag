@@ -1,0 +1,42 @@
+{
+ "k": 5,
+ "n_chunks": 1056,
+ "n_restricted_blocks": 108,
+ "n_shared_blocks": 324,
+ "n_fact_queries": 108,
+ "schemes": {
+  "文档级从宽": {
+   "own_restricted_in_topk": 108,
+   "any_restricted_in_topk": 108,
+   "cycle_value_visible_in_topk": 108,
+   "shared_kept_in_topk": 221,
+   "visible_chunks": 576
+  },
+  "文档级从严": {
+   "own_restricted_in_topk": 0,
+   "any_restricted_in_topk": 0,
+   "cycle_value_visible_in_topk": 0,
+   "shared_kept_in_topk": 0,
+   "visible_chunks": 144
+  },
+  "块级": {
+   "own_restricted_in_topk": 0,
+   "any_restricted_in_topk": 0,
+   "cycle_value_visible_in_topk": 0,
+   "shared_kept_in_topk": 221,
+   "visible_chunks": 468
+  }
+ },
+ "shared_kept_no_filter": 221,
+ "own_restricted_in_topk_no_filter": 108,
+ "shared_kept_no_filter_by_section": {
+  "文首": 108,
+  "适用范围": 108,
+  "作业要点": 5
+ },
+ "identical_text_groups_max": 108,
+ "block_level_fact_topk_composition": {
+  "manual/适用范围": 324,
+  "manual/文首": 216
+ }
+}

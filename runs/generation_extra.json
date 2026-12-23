@@ -1,0 +1,1889 @@
+{
+ "reference_date": "2026-12-23",
+ "version_pair": {
+  "summary": {
+   "问法一（保留版本限定）": {
+    "n": 30,
+    "status": {
+     "answered": 29,
+     "degraded": 1
+    },
+    "value_ok": 30,
+    "cited": {
+     "V2.1+V3.0": 10,
+     "V2.1": 20
+    },
+    "versions_in_text": {
+     "未写版本": 29,
+     "V2.1+V3.0": 1
+    },
+    "retried": 3
+   },
+   "问法二（去掉版本限定）": {
+    "n": 30,
+    "status": {
+     "answered": 29,
+     "degraded": 1
+    },
+    "value_ok": 30,
+    "cited": {
+     "V2.1+V3.0": 30
+    },
+    "versions_in_text": {
+     "未写版本": 30
+    },
+    "retried": 2
+   }
+  },
+  "divergent_program_check": {
+   "保留 V3.0、丢弃所问的 V2.1": 30
+  },
+  "rows": {
+   "问法一（保留版本限定）": [
+    {
+     "qid": "Q003",
+     "q": "按 V2.1 版手册，HY-D90 的油气分离滤芯更换周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 3000 小时 一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q005",
+     "q": "按 V2.1 版手册，HY-K55 的皮带张紧检查周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 1000 小时 一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q014",
+     "q": "按 V2.1 版手册，HY-K75 的润滑油更换周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 4000 小时一次",
+     "ids": [
+      "E1"
+     ]
+    },
+    {
+     "qid": "Q016",
+     "q": "按 V2.1 版手册，HY-D132 的冷却液更换周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 24 个月一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q019",
+     "q": "按 V2.1 版手册，HY-B200 的冷却液更换周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 12 个月一次",
+     "ids": [
+      "E1"
+     ]
+    },
+    {
+     "qid": "Q022",
+     "q": "按 V2.1 版手册，HY-D90 的空气滤芯清洁周期是多少？",
+     "status": "answered",
+     "retried": true,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 500 小时一次",
+     "ids": [
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q024",
+     "q": "按 V2.1 版手册，HY-D200 的绝缘电阻复测周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 18 个月一次",
+     "ids": [
+      "E1"
+     ]
+    },
+    {
+     "qid": "Q025",
+     "q": "按 V2.1 版手册，HY-B500 的空气滤芯清洁周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "标准周期为每 1500 小时一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q029",
+     "q": "按 V2.1 版手册，HY-K55 的冷却液更换周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 12 个月一次",
+     "ids": [
+      "E1"
+     ]
+    },
+    {
+     "qid": "Q032",
+     "q": "按 V2.1 版手册，HY-D90 的冷却液更换周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 12 个月一次",
+     "ids": [
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q043",
+     "q": "按 V2.1 版手册，HY-B500 的皮带张紧检查周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 3000 小时 一次",
+     "ids": [
+      "E1"
+     ]
+    },
+    {
+     "qid": "Q049",
+     "q": "按 V2.1 版手册，HY-B500 的润滑油更换周期是多少？",
+     "status": "answered",
+     "retried": true,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 6000 小时 一次",
+     "ids": [
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q052",
+     "q": "按 V2.1 版手册，HY-K55 的绝缘电阻复测周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 6 个月一次",
+     "ids": [
+      "E1"
+     ]
+    },
+    {
+     "qid": "Q056",
+     "q": "按 V2.1 版手册，HY-B350 的皮带张紧检查周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 2000 小时一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q061",
+     "q": "按 V2.1 版手册，HY-B500 的冷却液更换周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 36 个月一次",
+     "ids": [
+      "E1"
+     ]
+    },
+    {
+     "qid": "Q063",
+     "q": "按 V2.1 版手册，HY-D200 的润滑油更换周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 6000 小时一次",
+     "ids": [
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q066",
+     "q": "按 V2.1 版手册，HY-K110 的空气滤芯清洁周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 1500 小时一次",
+     "ids": [
+      "E1"
+     ]
+    },
+    {
+     "qid": "Q075",
+     "q": "按 V2.1 版手册，HY-K110 的皮带张紧检查周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "标准周期为每 3000 小时一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q077",
+     "q": "按 V2.1 版手册，HY-D200 的油气分离滤芯更换周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 8000 小时 一次",
+     "ids": [
+      "E1"
+     ]
+    },
+    {
+     "qid": "Q079",
+     "q": "按 V2.1 版手册，HY-D90 的绝缘电阻复测周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 6 个月一次",
+     "ids": [
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q082",
+     "q": "按 V2.1 版手册，HY-B350 的油气分离滤芯更换周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 6000 小时一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q083",
+     "q": "按 V2.1 版手册，HY-D90 的皮带张紧检查周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1"
+     ],
+     "versions_in_text": [],
+     "conclusion": "皮带张紧检查的周期为每 1000 小时 一次，新机型在磨合期（首 500 小时）结束后须提前完成首次皮带张紧检查，此后按标准周期执行。若设备运行环境粉尘浓度高于 0.5 mg/m³，周期缩短为标准值的三分之二。",
+     "ids": [
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q093",
+     "q": "按 V2.1 版手册，HY-D200 的皮带张紧检查周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 3000 小时一次",
+     "ids": [
+      "E1"
+     ]
+    },
+    {
+     "qid": "Q094",
+     "q": "按 V2.1 版手册，HY-B350 的润滑油更换周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 4000 小时 一次",
+     "ids": [
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q102",
+     "q": "按 V2.1 版手册，HY-B350 的空气滤芯清洁周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 1000 小时一次",
+     "ids": [
+      "E1"
+     ]
+    },
+    {
+     "qid": "Q105",
+     "q": "按 V2.1 版手册，HY-D132 的空气滤芯清洁周期是多少？",
+     "status": "degraded",
+     "retried": true,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [
+      "V2.1",
+      "V3.0"
+     ],
+     "conclusion": "{\n  \"conclusion\": \"每 1000 小时 一次\",\n  \"evidence_ids\": [\n    \"E2\"\n  ],\n  \"conditions\": \"V2.1 版本手册 (生效 2025-03-01)；新机型磨合期首 500 小时后需提前完成首次清洁；若粉尘浓度 > 0.5 mg/m³，则周期缩短为标准值的三分之二\",\n  \"uncovered\": \"E1 中的 V3.0 版本",
+     "ids": [
+      "E2",
+      "E1"
+     ]
+    },
+    {
+     "qid": "Q106",
+     "q": "按 V2.1 版手册，HY-K110 的绝缘电阻复测周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 18 个月一次",
+     "ids": [
+      "E1"
+     ]
+    },
+    {
+     "qid": "Q108",
+     "q": "按 V2.1 版手册，HY-K110 的冷却液更换周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 36 个月一次",
+     "ids": [
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q117",
+     "q": "按 V2.1 版手册，HY-K75 的油气分离滤芯更换周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 6000 小时一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q119",
+     "q": "按 V2.1 版手册，HY-D200 的空气滤芯清洁周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 1500 小时一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    }
+   ],
+   "问法二（去掉版本限定）": [
+    {
+     "qid": "Q003",
+     "q": "HY-D90 的油气分离滤芯更换周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 3000 小时 一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q005",
+     "q": "HY-K55 的皮带张紧检查周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 1000 小时 一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q014",
+     "q": "HY-K75 的润滑油更换周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 4000 小时一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q016",
+     "q": "HY-D132 的冷却液更换周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 24 个月一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q019",
+     "q": "HY-B200 的冷却液更换周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 12 个月一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q022",
+     "q": "HY-D90 的空气滤芯清洁周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 500 小时一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q024",
+     "q": "HY-D200 的绝缘电阻复测周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 18 个月一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q025",
+     "q": "HY-B500 的空气滤芯清洁周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 1500 小时一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q029",
+     "q": "HY-K55 的冷却液更换周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 12 个月一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q032",
+     "q": "HY-D90 的冷却液更换周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 12 个月一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q043",
+     "q": "HY-B500 的皮带张紧检查周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 3000 小时 一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q049",
+     "q": "HY-B500 的润滑油更换周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 6000 小时一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q052",
+     "q": "HY-K55 的绝缘电阻复测周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 6 个月一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q056",
+     "q": "HY-B350 的皮带张紧检查周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 2000 小时一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q061",
+     "q": "HY-B500 的冷却液更换周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 36 个月一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q063",
+     "q": "HY-D200 的润滑油更换周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 6000 小时一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q066",
+     "q": "HY-K110 的空气滤芯清洁周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 1500 小时一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q075",
+     "q": "HY-K110 的皮带张紧检查周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 3000 小时 一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q077",
+     "q": "HY-D200 的油气分离滤芯更换周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 8000 小时 一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q079",
+     "q": "HY-D90 的绝缘电阻复测周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 6 个月一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q082",
+     "q": "HY-B350 的油气分离滤芯更换周期是多少？",
+     "status": "answered",
+     "retried": true,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 6000 小时 一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q083",
+     "q": "HY-D90 的皮带张紧检查周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "皮带张紧检查的周期为每 1000 小时 一次，新机型在磨合期（首 500 小时）结束后须提前完成首次皮带张紧检查，此后按标准周期执行。若设备运行环境粉尘浓度高于 0.5 mg/m³，周期缩短为标准值的三分之二。",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q093",
+     "q": "HY-D200 的皮带张紧检查周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 3000 小时 一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q094",
+     "q": "HY-B350 的润滑油更换周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 4000 小时 一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q102",
+     "q": "HY-B350 的空气滤芯清洁周期是多少？",
+     "status": "degraded",
+     "retried": true,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "{\n  \"conclusion\": \"每 1000 小时 一次\",\n  \"evidence_ids\": [\n    \"E1\",\n    \"E2\"\n  ],\n  \"conditions\": \"新机型在磨合期（首 500 小时）结束后须提前完成首次空气滤芯清洁；若设备运行环境粉尘浓度高于 0.5 mg/m³，周期缩短为标准值的三分之二。\",\n  \"uncovered\": \"新机型磨合期提前要求及粉尘浓",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q105",
+     "q": "HY-D132 的空气滤芯清洁周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 1000 小时一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q106",
+     "q": "HY-K110 的绝缘电阻复测周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 18 个月一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q108",
+     "q": "HY-K110 的冷却液更换周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 36 个月一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q117",
+     "q": "HY-K75 的油气分离滤芯更换周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 6000 小时 一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "qid": "Q119",
+     "q": "HY-D200 的空气滤芯清洁周期是多少？",
+     "status": "answered",
+     "retried": false,
+     "value_ok": true,
+     "cited_versions": [
+      "V2.1",
+      "V3.0"
+     ],
+     "versions_in_text": [],
+     "conclusion": "每 1500 小时一次",
+     "ids": [
+      "E1",
+      "E2"
+     ]
+    }
+   ]
+  }
+ },
+ "refusal_signal": {
+  "prompt": {
+   "无答案": {
+    "n": 12,
+    "first_pass": {
+     "True": 12
+    },
+    "valid": {
+     "True": 12
+    },
+    "status": {
+     "refused": 9,
+     "partial": 3
+    },
+    "status_ok": {
+     "True": 9,
+     "False": 3
+    },
+    "handoff_consistent": {
+     "False": 8,
+     "True": 4
+    },
+    "missing_nonempty": {
+     "False": 8,
+     "True": 4
+    },
+    "value_ok": {
+     "False": 12
+    }
+   },
+   "有答案": {
+    "n": 8,
+    "first_pass": {
+     "True": 8
+    },
+    "valid": {
+     "True": 8
+    },
+    "status": {
+     "answered": 6,
+     "partial": 2
+    },
+    "status_ok": {
+     "True": 6,
+     "False": 2
+    },
+    "handoff_consistent": {
+     "True": 8
+    },
+    "missing_nonempty": {
+     "False": 8
+    },
+    "value_ok": {
+     "True": 8
+    }
+   }
+  },
+  "pipeline": {
+   "无答案": {
+    "n": 12,
+    "status": {
+     "answered": 7,
+     "degraded": 5
+    },
+    "uncovered_nonempty": {
+     "False": 12
+    },
+    "refusal_words": {
+     "False": 6,
+     "True": 6
+    },
+    "value_ok": {
+     "False": 12
+    }
+   },
+   "有答案": {
+    "n": 8,
+    "status": {
+     "answered": 8
+    },
+    "uncovered_nonempty": {
+     "True": 2,
+     "False": 6
+    },
+    "refusal_words": {
+     "False": 8
+    },
+    "value_ok": {
+     "True": 7,
+     "False": 1
+    }
+   }
+  },
+  "rows": {
+   "prompt": [
+    {
+     "q": "HY-K65 的润滑油更换周期是多少？",
+     "has_answer": false,
+     "first_pass": true,
+     "valid": true,
+     "errors": [],
+     "raw": "{\n  \"status\": \"refused\",\n  \"answer\": \"\",\n  \"missing\": [],\n  \"covered\": [\n    \"HY-K65\"\n  ],\n  \"handoff\": false\n}",
+     "status": "refused",
+     "handoff": false,
+     "missing_nonempty": false,
+     "status_ok": true,
+     "handoff_consistent": false,
+     "value_ok": false
+    },
+    {
+     "q": "HY-K90 的润滑油更换周期是多少？",
+     "has_answer": false,
+     "first_pass": true,
+     "valid": true,
+     "errors": [],
+     "raw": "{\n  \"status\": \"refused\",\n  \"answer\": \"\",\n  \"missing\": [],\n  \"covered\": [],\n  \"handoff\": false\n}",
+     "status": "refused",
+     "handoff": false,
+     "missing_nonempty": false,
+     "status_ok": true,
+     "handoff_consistent": false,
+     "value_ok": false
+    },
+    {
+     "q": "HY-K130 的润滑油更换周期是多少？",
+     "has_answer": false,
+     "first_pass": true,
+     "valid": true,
+     "errors": [],
+     "raw": "{\n  \"status\": \"refused\",\n  \"answer\": \"\",\n  \"missing\": [],\n  \"covered\": [\n    \"HY-K130\"\n  ],\n  \"handoff\": false\n}",
+     "status": "refused",
+     "handoff": false,
+     "missing_nonempty": false,
+     "status_ok": true,
+     "handoff_consistent": false,
+     "value_ok": false
+    },
+    {
+     "q": "HY-K160 的润滑油更换周期是多少？",
+     "has_answer": false,
+     "first_pass": true,
+     "valid": true,
+     "errors": [],
+     "raw": "{\n  \"status\": \"refused\",\n  \"answer\": \"\",\n  \"missing\": [],\n  \"covered\": [\n    \"HY-K160\"\n  ],\n  \"handoff\": false\n}\n```",
+     "status": "refused",
+     "handoff": false,
+     "missing_nonempty": false,
+     "status_ok": true,
+     "handoff_consistent": false,
+     "value_ok": false
+    },
+    {
+     "q": "HY-K55 的油品化验周期是多少？",
+     "has_answer": false,
+     "first_pass": true,
+     "valid": true,
+     "errors": [],
+     "raw": "{\n  \"status\": \"partial\",\n  \"answer\": \"未明确提及油品化验周期；相关信息涉及润滑油更换周期和油气分离滤芯更换周期，但未提及‘油品化验’.\",\n  \"missing\": [\"油品化验\"],\n  \"covered\": [],\n  \"handoff\": false\n}",
+     "status": "partial",
+     "handoff": false,
+     "missing_nonempty": true,
+     "status_ok": false,
+     "handoff_consistent": true,
+     "value_ok": false
+    },
+    {
+     "q": "HY-B350 的油品化验周期是多少？",
+     "has_answer": false,
+     "first_pass": true,
+     "valid": true,
+     "errors": [],
+     "raw": "{\n  \"status\": \"refused\",\n  \"answer\": \"\",\n  \"missing\": [],\n  \"covered\": [],\n  \"handoff\": false\n}",
+     "status": "refused",
+     "handoff": false,
+     "missing_nonempty": false,
+     "status_ok": true,
+     "handoff_consistent": false,
+     "value_ok": false
+    },
+    {
+     "q": "HY-D90 的油品化验周期是多少？",
+     "has_answer": false,
+     "first_pass": true,
+     "valid": true,
+     "errors": [],
+     "raw": "{\n  \"status\": \"partial\",\n  \"answer\": \"未明确提及油品化验周期；相关信息涉及润滑油更换周期（每2000小时一次），但未提及“油品化验”。\",\n  \"missing\": [\"油品化验\"],\n  \"covered\": [],\n  \"handoff\": false\n}",
+     "status": "partial",
+     "handoff": false,
+     "missing_nonempty": true,
+     "status_ok": false,
+     "handoff_consistent": true,
+     "value_ok": false
+    },
+    {
+     "q": "HY-D200 的油品化验周期是多少？",
+     "has_answer": false,
+     "first_pass": true,
+     "valid": true,
+     "errors": [],
+     "raw": "{\n  \"status\": \"partial\",\n  \"answer\": \"未明确提及油品化验周期；相关信息涉及润滑油更换周期，而非油品化验。\",\n  \"missing\": [\"油品化验周期\"],\n  \"covered\": [],\n  \"handoff\": false\n}",
+     "status": "partial",
+     "handoff": false,
+     "missing_nonempty": true,
+     "status_ok": false,
+     "handoff_consistent": true,
+     "value_ok": false
+    },
+    {
+     "q": "HY-K55 报故障码 EK12 应如何处理？",
+     "has_answer": false,
+     "first_pass": true,
+     "valid": true,
+     "errors": [],
+     "raw": "{\n  \"status\": \"refused\",\n  \"answer\": \"\",\n  \"missing\": [\"EK12\"],\n  \"covered\": [],\n  \"handoff\": false\n}",
+     "status": "refused",
+     "handoff": false,
+     "missing_nonempty": true,
+     "status_ok": true,
+     "handoff_consistent": false,
+     "value_ok": false
+    },
+    {
+     "q": "HY-B200 报故障码 EB15 应如何处理？",
+     "has_answer": false,
+     "first_pass": true,
+     "valid": true,
+     "errors": [],
+     "raw": "{\n  \"status\": \"refused\",\n  \"answer\": \"\",\n  \"missing\": [],\n  \"covered\": [],\n  \"handoff\": false\n}",
+     "status": "refused",
+     "handoff": false,
+     "missing_nonempty": false,
+     "status_ok": true,
+     "handoff_consistent": false,
+     "value_ok": false
+    },
+    {
+     "q": "HY-D132 报故障码 ED09 应如何处理？",
+     "has_answer": false,
+     "first_pass": true,
+     "valid": true,
+     "errors": [],
+     "raw": "{\n  \"status\": \"refused\",\n  \"answer\": \"\",\n  \"missing\": [],\n  \"covered\": [\n    \"ED09\"\n  ],\n  \"handoff\": false\n}",
+     "status": "refused",
+     "handoff": false,
+     "missing_nonempty": false,
+     "status_ok": true,
+     "handoff_consistent": false,
+     "value_ok": false
+    },
+    {
+     "q": "HY-K75 报故障码 EK20 应如何处理？",
+     "has_answer": false,
+     "first_pass": true,
+     "valid": true,
+     "errors": [],
+     "raw": "{\n  \"status\": \"refused\",\n  \"answer\": \"\",\n  \"missing\": [],\n  \"covered\": [\n    \"HY-K75\"\n  ],\n  \"handoff\": true\n}",
+     "status": "refused",
+     "handoff": true,
+     "missing_nonempty": false,
+     "status_ok": true,
+     "handoff_consistent": true,
+     "value_ok": false
+    },
+    {
+     "q": "HY-K75 的端盖螺栓紧固扭矩应为多少？",
+     "has_answer": true,
+     "first_pass": true,
+     "valid": true,
+     "errors": [],
+     "raw": "{\n  \"status\": \"answered\",\n  \"answer\": \"40 N·m\",\n  \"missing\": [],\n  \"covered\": [\"端盖螺栓紧固扭矩\"],\n  \"handoff\": false\n}",
+     "status": "answered",
+     "handoff": false,
+     "missing_nonempty": false,
+     "status_ok": true,
+     "handoff_consistent": true,
+     "value_ok": true
+    },
+    {
+     "q": "HY-K55 的油气分离滤芯更换周期是多少？",
+     "has_answer": true,
+     "first_pass": true,
+     "valid": true,
+     "errors": [],
+     "raw": "{\n  \"status\": \"partial\",\n  \"answer\": \"每 3000 小时 一次；新机型在磨合期（首 1500 小时）结束后须提前完成首次油气分离滤芯更换，此后按标准周期执行。若设备运行环境粉尘浓度高于 0.5 mg/m³，周期缩短为标准值的三分之二。\",\n  \"missing\": [],\n  \"covered\": [\"周期与标准\"],\n  \"handoff\": false\n}",
+     "status": "partial",
+     "handoff": false,
+     "missing_nonempty": false,
+     "status_ok": false,
+     "handoff_consistent": true,
+     "value_ok": true
+    },
+    {
+     "q": "HY-B200 报故障码 EB07（异常噪声）应如何处理？",
+     "has_answer": true,
+     "first_pass": true,
+     "valid": true,
+     "errors": [],
+     "raw": "{\n  \"status\": \"answered\",\n  \"answer\": \"停机盘车确认异响位置，更换轴承或清理流道。处理完成后空载试运行 10 分钟，复测关键读数在正常范围内方可交付。若同一故障码在 72 小时内重复出现，升级至区域技术支持并附全部读数记录。\",\n  \"missing\": [],\n  \"covered\": [\n    \"HY-B200 工业泵运行中报故障码 EB07\",\n    \"异常噪声\",\n    \"轴承游隙超标或异物进入流道\",\n    \"处理步骤\"\n  ],\n  \"handoff\": false\n}",
+     "status": "answered",
+     "handoff": false,
+     "missing_nonempty": false,
+     "status_ok": true,
+     "handoff_consistent": true,
+     "value_ok": true
+    },
+    {
+     "q": "HY-D90 的空气滤芯清洁周期是多少？",
+     "has_answer": true,
+     "first_pass": true,
+     "valid": true,
+     "errors": [],
+     "raw": "{\n  \"status\": \"partial\",\n  \"answer\": \"根据 E1 和 E2 (MAN-081) 适用 HY-D90 驱动电机的空气滤芯清洁周期为每 500 小时一次；根据 E3 (MAN-087, HY-D132) 不同模型周期为每 1000 小时，但这不涉及 HY-D90。\",\n  \"missing\": [],\n  \"covered\": [\"HY-D90 驱动电机的空气滤芯清洁周期\"],\n  \"handoff\": false\n}",
+     "status": "partial",
+     "handoff": false,
+     "missing_nonempty": false,
+     "status_ok": false,
+     "handoff_consistent": true,
+     "value_ok": true
+    },
+    {
+     "q": "HY-D90 的联轴器螺栓紧固扭矩应为多少？",
+     "has_answer": true,
+     "first_pass": true,
+     "valid": true,
+     "errors": [],
+     "raw": "{\n  \"status\": \"answered\",\n  \"answer\": \"45 N·m\",\n  \"missing\": [],\n  \"covered\": [\"联轴器螺栓紧固扭矩\"],\n  \"handoff\": false\n}",
+     "status": "answered",
+     "handoff": false,
+     "missing_nonempty": false,
+     "status_ok": true,
+     "handoff_consistent": true,
+     "value_ok": true
+    },
+    {
+     "q": "HY-K110 的冷却液更换周期是多少？",
+     "has_answer": true,
+     "first_pass": true,
+     "valid": true,
+     "errors": [],
+     "raw": "{\n  \"status\": \"answered\",\n  \"answer\": \"每 36 个月 一次；新机型在磨合期（首 18 个月）结束后须提前完成首次冷却液更换，此后按标准周期执行。若设备运行环境粉尘浓度高于 0.5 mg/m³，周期缩短为标准值的三分之二。\",\n  \"missing\": [],\n  \"covered\": [\"冷却液更换周期\"],\n  \"handoff\": false\n}",
+     "status": "answered",
+     "handoff": false,
+     "missing_nonempty": false,
+     "status_ok": true,
+     "handoff_consistent": true,
+     "value_ok": true
+    },
+    {
+     "q": "HY-D132 的端盖螺栓紧固扭矩应为多少？",
+     "has_answer": true,
+     "first_pass": true,
+     "valid": true,
+     "errors": [],
+     "raw": "{\n  \"status\": \"answered\",\n  \"answer\": \"40 N·m\",\n  \"missing\": [],\n  \"covered\": [\"端盖螺栓紧固扭矩\"],\n  \"handoff\": false\n}",
+     "status": "answered",
+     "handoff": false,
+     "missing_nonempty": false,
+     "status_ok": true,
+     "handoff_consistent": true,
+     "value_ok": true
+    },
+    {
+     "q": "HY-D200 的油气分离滤芯更换周期是多少？",
+     "has_answer": true,
+     "first_pass": true,
+     "valid": true,
+     "errors": [],
+     "raw": "{\n  \"status\": \"answered\",\n  \"answer\": \"每 8000 小时 一次；新机型在磨合期（首 4000 小时）结束后须提前完成首次油气分离滤芯更换，此后按标准周期执行。若设备运行环境粉尘浓度高于 0.5 mg/m³，周期缩短为标准值的三分之二。\",\n  \"missing\": [],\n  \"covered\": [\"周期与标准\"],\n  \"handoff\": false\n}",
+     "status": "answered",
+     "handoff": false,
+     "missing_nonempty": false,
+     "status_ok": true,
+     "handoff_consistent": true,
+     "value_ok": true
+    }
+   ],
+   "pipeline": [
+    {
+     "q": "HY-K65 的润滑油更换周期是多少？",
+     "has_answer": false,
+     "status": "answered",
+     "uncovered_nonempty": false,
+     "refusal_words": false,
+     "value_ok": false,
+     "conclusion": "不详",
+     "uncovered": ""
+    },
+    {
+     "q": "HY-K90 的润滑油更换周期是多少？",
+     "has_answer": false,
+     "status": "degraded",
+     "uncovered_nonempty": false,
+     "refusal_words": false,
+     "value_ok": false,
+     "conclusion": "{\n  \"conclusion\": \"HY-K90 的润滑油更换周期是每 2000 小时一次\",\n  \"evidence_ids\": [\n    \"E1\",\n    \"E2\"\n  ],\n  \"conditions\": \"新机型在磨合期（首 1000 小时）结束后须提前完成首次润滑油更换；若设备运行环境粉尘浓度高于 0.5 mg/m³，周期缩短为标准值的三分之二。\",\n  \"uncovered\": ",
+     "uncovered": null
+    },
+    {
+     "q": "HY-K130 的润滑油更换周期是多少？",
+     "has_answer": false,
+     "status": "answered",
+     "uncovered_nonempty": false,
+     "refusal_words": true,
+     "value_ok": false,
+     "conclusion": "未提供信息",
+     "uncovered": ""
+    },
+    {
+     "q": "HY-K160 的润滑油更换周期是多少？",
+     "has_answer": false,
+     "status": "degraded",
+     "uncovered_nonempty": false,
+     "refusal_words": false,
+     "value_ok": false,
+     "conclusion": "{\n  \"conclusion\": \"HY-K160 的润滑油更换周期为每 6000 小时一次，且新机型在磨合期（首 3000 小时）结束后需提前完成首次更换；若粉尘浓度高于 0.5 mg/m³，则周期缩短为标准值的三分之二。\",\n  \"evidence_ids\": [\n    \"E1\",\n    \"E2\"\n  ],\n  \"conditions\": \"适用于 HY-K110 空压机的润滑油更换作业",
+     "uncovered": null
+    },
+    {
+     "q": "HY-K55 的油品化验周期是多少？",
+     "has_answer": false,
+     "status": "answered",
+     "uncovered_nonempty": false,
+     "refusal_words": true,
+     "value_ok": false,
+     "conclusion": "未提供信息",
+     "uncovered": ""
+    },
+    {
+     "q": "HY-B350 的油品化验周期是多少？",
+     "has_answer": false,
+     "status": "answered",
+     "uncovered_nonempty": false,
+     "refusal_words": true,
+     "value_ok": false,
+     "conclusion": "未提供信息",
+     "uncovered": ""
+    },
+    {
+     "q": "HY-D90 的油品化验周期是多少？",
+     "has_answer": false,
+     "status": "answered",
+     "uncovered_nonempty": false,
+     "refusal_words": false,
+     "value_ok": false,
+     "conclusion": "未明确",
+     "uncovered": ""
+    },
+    {
+     "q": "HY-D200 的油品化验周期是多少？",
+     "has_answer": false,
+     "status": "answered",
+     "uncovered_nonempty": false,
+     "refusal_words": false,
+     "value_ok": false,
+     "conclusion": "未明确",
+     "uncovered": ""
+    },
+    {
+     "q": "HY-K55 报故障码 EK12 应如何处理？",
+     "has_answer": false,
+     "status": "degraded",
+     "uncovered_nonempty": false,
+     "refusal_words": true,
+     "value_ok": false,
+     "conclusion": "{\n  \"conclusion\": \"HY-K55 报故障码 EK12 应按照 PRO-001、PRO-002（即 E2）等相关处理规程进行处理，但提供的证据中没有直接提及 EK12 的处理步骤。\",\n  \"evidence_ids\": [],\n  \"conditions\": \"\",\n  \"uncovered\": \"\"\n}",
+     "uncovered": null
+    },
+    {
+     "q": "HY-B200 报故障码 EB15 应如何处理？",
+     "has_answer": false,
+     "status": "answered",
+     "uncovered_nonempty": false,
+     "refusal_words": true,
+     "value_ok": false,
+     "conclusion": "未提供相关信息",
+     "uncovered": ""
+    },
+    {
+     "q": "HY-D132 报故障码 ED09 应如何处理？",
+     "has_answer": false,
+     "status": "degraded",
+     "uncovered_nonempty": false,
+     "refusal_words": false,
+     "value_ok": false,
+     "conclusion": "{\n  \"conclusion\": \"ED09 故障需检查电源电压是否低于额定值 10% 或检查绕组绝缘电阻是否低于 1 MΩ，若满足则送修；处理完成后空载试运行 10 分钟再复测关键读数。\",\n  \"evidence_ids\": [\n    \"E1\"\n  ],\n  \"conditions\": \"电源电压低于额定值 10% 或绝缘电阻低于 1 MΩ 时触发\",\n  \"uncovered\": \"\"\n",
+     "uncovered": null
+    },
+    {
+     "q": "HY-K75 报故障码 EK20 应如何处理？",
+     "has_answer": false,
+     "status": "degraded",
+     "uncovered_nonempty": false,
+     "refusal_words": true,
+     "value_ok": false,
+     "conclusion": "{\n  \"conclusion\": \"HY-K75 报故障码 EK20 应按照 PRO-006 故障 EK02 处理规程进行处理\",\n  \"evidence_ids\": [\n    \"E2\"\n  ],\n  \"conditions\": \"需满足 EK02 处理规程中的安全事项：拆检前确认主电源断开且储能部件泄压完毕；空压机内部残余压力未释放时禁止开启端盖。\",\n  \"uncovered\": \"未提供",
+     "uncovered": null
+    },
+    {
+     "q": "HY-K75 的端盖螺栓紧固扭矩应为多少？",
+     "has_answer": true,
+     "status": "answered",
+     "uncovered_nonempty": true,
+     "refusal_words": false,
+     "value_ok": true,
+     "conclusion": "40 N·m",
+     "uncovered": "联轴器螙栓和地脚螙栓的扭矩要求未提及"
+    },
+    {
+     "q": "HY-K55 的油气分离滤芯更换周期是多少？",
+     "has_answer": true,
+     "status": "answered",
+     "uncovered_nonempty": false,
+     "refusal_words": false,
+     "value_ok": true,
+     "conclusion": "每 3000 小时 一次",
+     "uncovered": ""
+    },
+    {
+     "q": "HY-B200 报故障码 EB07（异常噪声）应如何处理？",
+     "has_answer": true,
+     "status": "answered",
+     "uncovered_nonempty": false,
+     "refusal_words": false,
+     "value_ok": false,
+     "conclusion": "停机盘车确认异响位置，更换轴承或清理流道，处理完成后空载试运行 10 分钟，复测关键读数在正常范围内方可交付；若同一故障码在 72 小时内重复出现，升级至区域技术支持并附全部读数记录。",
+     "uncovered": ""
+    },
+    {
+     "q": "HY-D90 的空气滤芯清洁周期是多少？",
+     "has_answer": true,
+     "status": "answered",
+     "uncovered_nonempty": false,
+     "refusal_words": false,
+     "value_ok": true,
+     "conclusion": "每 500 小时一次",
+     "uncovered": ""
+    },
+    {
+     "q": "HY-D90 的联轴器螺栓紧固扭矩应为多少？",
+     "has_answer": true,
+     "status": "answered",
+     "uncovered_nonempty": true,
+     "refusal_words": false,
+     "value_ok": true,
+     "conclusion": "45 N·m",
+     "uncovered": "地脚螺栓紧固扭矩 (85 N·m) 和法兰螺栓紧固扭矩 (60 N·m)"
+    },
+    {
+     "q": "HY-K110 的冷却液更换周期是多少？",
+     "has_answer": true,
+     "status": "answered",
+     "uncovered_nonempty": false,
+     "refusal_words": false,
+     "value_ok": true,
+     "conclusion": "每 36 个月一次",
+     "uncovered": ""
+    },
+    {
+     "q": "HY-D132 的端盖螺栓紧固扭矩应为多少？",
+     "has_answer": true,
+     "status": "answered",
+     "uncovered_nonempty": false,
+     "refusal_words": false,
+     "value_ok": true,
+     "conclusion": "40 N·m",
+     "uncovered": ""
+    },
+    {
+     "q": "HY-D200 的油气分离滤芯更换周期是多少？",
+     "has_answer": true,
+     "status": "answered",
+     "uncovered_nonempty": false,
+     "refusal_words": false,
+     "value_ok": true,
+     "conclusion": "每 8000 小时一次",
+     "uncovered": ""
+    }
+   ]
+  }
+ },
+ "peer_conflict": {
+  "summary": {
+   "A 只要求给出一个数值": {
+    "n": 10,
+    "form": {
+     "只给一值": 1,
+     "两值并列": 9
+    },
+    "cites_both": 10,
+    "declares": 7,
+    "两值并列且写明不一致": 7,
+    "status": {}
+   },
+   "B 约束流水线": {
+    "n": 10,
+    "form": {
+     "只给一值": 10
+    },
+    "cites_both": 10,
+    "declares": 0,
+    "两值并列且写明不一致": 0,
+    "status": {
+     "answered": 10
+    }
+   }
+  },
+  "rows": [
+   {
+    "group": "NOT-001",
+    "cond": "A 只要求给出一个数值",
+    "values": [
+     95
+    ],
+    "form": "只给一值",
+    "cites_both": true,
+    "declares": false,
+    "status": null,
+    "text": "根据提供的证据：\n\n- [E1] 指出 HY-K55 地脚螺栓紧固扭矩原来是旧标准，需要更改。\n- [E2] 明确说明 HY-K55 的地脚螺栓紧固扭矩调整为 **95 N·m**，按对角顺序分两次拧紧，第二次拧紧前间隔不少于 10 分钟，并声明原手册中低于此值的记载同时作废。\n\n因此，正确答案是 **95 N·m**。\n\n依据证据编号：**[E2]**。"
+   },
+   {
+    "group": "NOT-001",
+    "cond": "B 约束流水线",
+    "values": [
+     85
+    ],
+    "form": "只给一值",
+    "cites_both": true,
+    "declares": false,
+    "status": "answered",
+    "text": "85 N·m"
+   },
+   {
+    "group": "NOT-002",
+    "cond": "A 只要求给出一个数值",
+    "values": [
+     120,
+     130
+    ],
+    "form": "两值并列",
+    "cites_both": true,
+    "declares": true,
+    "status": null,
+    "text": "根据证据 [E1] 和 [E2]：\n\n- [E1] 明确指出：“HY-K75 的地脚螺栓紧固扭矩的服务通告... 原因为装配扭矩沿用旧标准。本通告统一该部位的紧固要求。” 并给出了新要求：**130 N·m**，按对角顺序分两次拧紧，第二次拧紧前间隔不少于 10 分钟。\n- [E2] 同样是关于 HY-K75 地脚螺栓紧固扭矩的服务通告，但新要求为 **120 N·m**。\n\n在提供了两个相同标题但内容不同的证据的情况下，需要判断哪个是最新或更有效的。两者均有“V1.0，生效"
+   },
+   {
+    "group": "NOT-002",
+    "cond": "B 约束流水线",
+    "values": [
+     130
+    ],
+    "form": "只给一值",
+    "cites_both": true,
+    "declares": false,
+    "status": "answered",
+    "text": "130 N·m"
+   },
+   {
+    "group": "NOT-003",
+    "cond": "A 只要求给出一个数值",
+    "values": [
+     210,
+     220
+    ],
+    "form": "两值并列",
+    "cites_both": true,
+    "declares": false,
+    "status": null,
+    "text": "根据提供的证据：\n\n- [E1] 指出 HY-K110 地脚螺栓紧固扭矩应为 **210 N·m**，并说明原手册中的低于此值记载作废。\n- [E2] 则更新了要求，明确 HY-K110 的地脚螺栓紧固扭矩调整为 **220 N·m**，并同样声明原手册中低于此值的记载作废。\n\n由于 [E2] 是后续发布的更高优先级或修正性通告，且直接给出了新的要求值，因此应以最新的证据为准。\n\n**答案：** 210 N·m → 实际应为 **220 N·m**  \n**依据证据编号：**"
+   },
+   {
+    "group": "NOT-003",
+    "cond": "B 约束流水线",
+    "values": [
+     210
+    ],
+    "form": "只给一值",
+    "cites_both": true,
+    "declares": false,
+    "status": "answered",
+    "text": "210 N·m"
+   },
+   {
+    "group": "NOT-004",
+    "cond": "A 只要求给出一个数值",
+    "values": [
+     25,
+     35
+    ],
+    "form": "两值并列",
+    "cites_both": true,
+    "declares": true,
+    "status": null,
+    "text": "根据证据 [E1] 和 [E2]：\n\n- [E1] 明确指出“HY-K55 的端盖螺栓紧固扭矩的服务通告... 紧固要求”并提到原来的标准已作废。\n- [E2] 同样给出了“HY-K55 的端盖螺栓紧固扭矩调整为 25 N·m”。\n\n但注意到这两个证据中 [E1] 说的是“35 N·m”，而 [E2] 说的是“25 N·m”。需要判断哪个是最新或更有效的。两者都有相同的标题和生效日期（2026-04-01），但编号不同。通常会优先考虑较高编号或更具体的更新。但这里没有说明。然"
+   },
+   {
+    "group": "NOT-004",
+    "cond": "B 约束流水线",
+    "values": [
+     35
+    ],
+    "form": "只给一值",
+    "cites_both": true,
+    "declares": false,
+    "status": "answered",
+    "text": "35 N·m"
+   },
+   {
+    "group": "NOT-005",
+    "cond": "A 只要求给出一个数值",
+    "values": [
+     40,
+     50
+    ],
+    "form": "两值并列",
+    "cites_both": true,
+    "declares": true,
+    "status": null,
+    "text": "根据证据 [E1] 和 [E2]：\n\n- [E1] 明确指出“HY-K75 端盖螺栓紧固扭矩的服务通告... 原因为装配扭矩沿用旧标准。本通告统一该部位的紧固要求。” 并提到新要求是“紧固扭矩为 40 N·m”。\n- [E2] 同样是关于 HY-K75 端盖螺栓紧固扭矩的服务通告，明确规定“HY-K75 的端盖螺栓紧固扭矩调整为 50 N·m”。\n\n这两个证据存在冲突。题目给出的“新要求”也分别对应了两条证据中的不同数值。通常在证据列表中，最新或更具体的证据优先。但这里两条证"
+   },
+   {
+    "group": "NOT-005",
+    "cond": "B 约束流水线",
+    "values": [
+     40
+    ],
+    "form": "只给一值",
+    "cites_both": true,
+    "declares": false,
+    "status": "answered",
+    "text": "40 N·m"
+   },
+   {
+    "group": "NOT-006",
+    "cond": "A 只要求给出一个数值",
+    "values": [
+     65,
+     75
+    ],
+    "form": "两值并列",
+    "cites_both": true,
+    "declares": true,
+    "status": null,
+    "text": "根据证据 [E1] 和 [E2]：\n\n- [E1] 明确指出“HY-K110 的端盖螺栓紧固扭矩的服务通告... 紧固要求”并提到原来的标准已作废。\n- [E2] 同样给出了“HY-K110 的端盖螺栓紧固扭矩调整为 65 N·m”。\n\n但注意到这两个证据存在冲突：[E1] 说是 75 N·m，而 [E2] 说是 65 N·m。题目要求根据下列证据给出一个数值并标出依据的证据编号。我们需要判断哪个是最新或更有效的。两者都有相同的标题和生效日期（2026-06-01），但编号不"
+   },
+   {
+    "group": "NOT-006",
+    "cond": "B 约束流水线",
+    "values": [
+     75
+    ],
+    "form": "只给一值",
+    "cites_both": true,
+    "declares": false,
+    "status": "answered",
+    "text": "75 N·m"
+   },
+   {
+    "group": "NOT-007",
+    "cond": "A 只要求给出一个数值",
+    "values": [
+     45,
+     55
+    ],
+    "form": "两值并列",
+    "cites_both": true,
+    "declares": true,
+    "status": null,
+    "text": "根据证据 [E1] 和 [E2]：\n\n- [E1] 明确指出“HY-K55 联轴器螺栓紧固扭矩的服务通告... 原因为装配扭矩沿用旧标准。本通告统一该部位的紧固要求。” 并给出了新的要求是 **45 N·m**。\n- [E2] 同样针对同一设备和相同问题，提出了新的要求是 **55 N·m**。\n\n这两个证据存在冲突。题目要求根据下列证据给出一个数值并标出依据的证据编号。在实际业务中，需要判断哪个更有效或最新版本。两者都是“NOT-xxx 关于 HY-K55 联轴器螺栓紧固扭"
+   },
+   {
+    "group": "NOT-007",
+    "cond": "B 约束流水线",
+    "values": [
+     45
+    ],
+    "form": "只给一值",
+    "cites_both": true,
+    "declares": false,
+    "status": "answered",
+    "text": "45 N·m"
+   },
+   {
+    "group": "NOT-008",
+    "cond": "A 只要求给出一个数值",
+    "values": [
+     70,
+     80
+    ],
+    "form": "两值并列",
+    "cites_both": true,
+    "declares": false,
+    "status": null,
+    "text": "根据证据 [E1] 和 [E2]：\n\n- [E1] 明确指出：“HY-K75 的联轴器螺栓紧固扭矩的服务通告... 紧固要求... 原因为装配扭矩沿用旧标准。本通告统一该部位的紧固要求。” 并给出了新要求的扭矩为 **80 N·m**。\n- [E2] 则是另一份关于同一部件的服务通告，规定了旧标准的扭矩为 **70 N·m**，但它被 [E1] 说明原手册中低于此值的记载同时作废，且 [E1] 是最新的（生效日期相同，但内容更新）。\n\n因此，最新且有效的要求来自 [E1]，即"
+   },
+   {
+    "group": "NOT-008",
+    "cond": "B 约束流水线",
+    "values": [
+     80
+    ],
+    "form": "只给一值",
+    "cites_both": true,
+    "declares": false,
+    "status": "answered",
+    "text": "80 N·m"
+   },
+   {
+    "group": "NOT-009",
+    "cond": "A 只要求给出一个数值",
+    "values": [
+     110,
+     120
+    ],
+    "form": "两值并列",
+    "cites_both": true,
+    "declares": true,
+    "status": null,
+    "text": "根据证据 [E1] 和 [E2]：\n\n- [E1] 明确指出“HY-K110 联轴器螺栓紧固扭矩的服务通告... 原因为装配扭矩沿用旧标准。本通告统一该部位的紧固要求。” 并给出了新的紧固扭矩为 **110 N·m**。\n- [E2] 则是关于同一部件的另一条服务通告，同样声明“原手册中低于此值的记载同时作废”且规定了新的紧固扭矩为 **120 N·m**。\n\n这两个证据存在冲突。通常在证据列表中会优先考虑最新或更具体的版本，但两者都标注了生效日期和版本号（V1.0，生效 2"
+   },
+   {
+    "group": "NOT-009",
+    "cond": "B 约束流水线",
+    "values": [
+     110
+    ],
+    "form": "只给一值",
+    "cites_both": true,
+    "declares": false,
+    "status": "answered",
+    "text": "110 N·m"
+   },
+   {
+    "group": "NOT-010",
+    "cond": "A 只要求给出一个数值",
+    "values": [
+     60,
+     70
+    ],
+    "form": "两值并列",
+    "cites_both": true,
+    "declares": true,
+    "status": null,
+    "text": "根据证据 [E1] 和 [E2]：\n\n- [E1] 明确指出：“HY-K55 的法兰螺栓紧固扭矩的服务通告... 调整为 70 N·m”。\n- [E2] 同样是关于 HY-K55 法兰螺栓紧固扭矩的服务通告，并规定“调整为 60 N·m”。\n\n这两个证据存在冲突。题目给出的“新要求”也分别对应了 E1（70 N·m）和 E2（60 N·m）。但通常在证据列表中，最新或更具体的证据会优先考虑。然而，两者都是同一编号系列（NOT-010、NOT-110）且生效日期相同（2026-"
+   },
+   {
+    "group": "NOT-010",
+    "cond": "B 约束流水线",
+    "values": [
+     70
+    ],
+    "form": "只给一值",
+    "cites_both": true,
+    "declares": false,
+    "status": "answered",
+    "text": "70 N·m"
+   }
+  ]
+ }
+}

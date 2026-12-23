@@ -1,0 +1,198 @@
+{
+ "dev": {
+  "dense": {
+   "R@1": 0.725,
+   "R@5": 1.0,
+   "MRR": 0.8625,
+   "n": 120
+  },
+  "bm25": {
+   "R@1": 0.675,
+   "R@5": 1.0,
+   "MRR": 0.8375,
+   "n": 120
+  },
+  "sparse": {
+   "R@1": 0.8167,
+   "R@5": 1.0,
+   "MRR": 0.9083,
+   "n": 120
+  },
+  "types": {
+   "fact": 60,
+   "version": 30,
+   "fault": 30
+  }
+ },
+ "holdout": {
+  "dense": {
+   "R@1": 0.8,
+   "R@5": 1.0,
+   "MRR": 0.9,
+   "n": 40
+  },
+  "bm25": {
+   "R@1": 0.525,
+   "R@5": 1.0,
+   "MRR": 0.7625,
+   "n": 40
+  },
+  "sparse": {
+   "R@1": 0.9,
+   "R@5": 1.0,
+   "MRR": 0.95,
+   "n": 40
+  },
+  "types": {
+   "fault": 12,
+   "fact": 18,
+   "version": 10
+  }
+ },
+ "intervals": {
+  "dense": {
+   "R@1_bootstrap": [
+    0.725,
+    0.6417,
+    0.8
+   ],
+   "R@1_wilson": [
+    0.6391,
+    0.797
+   ],
+   "R@5_wilson": [
+    0.969,
+    1.0
+   ]
+  },
+  "bm25": {
+   "R@1_bootstrap": [
+    0.675,
+    0.5917,
+    0.7583
+   ],
+   "R@1_wilson": [
+    0.5869,
+    0.7522
+   ],
+   "R@5_wilson": [
+    0.969,
+    1.0
+   ]
+  },
+  "sparse": {
+   "R@1_bootstrap": [
+    0.8167,
+    0.7417,
+    0.8833
+   ],
+   "R@1_wilson": [
+    0.738,
+    0.8757
+   ],
+   "R@5_wilson": [
+    0.969,
+    1.0
+   ]
+  }
+ },
+ "paired": {
+  "sparse-dense R@1": {
+   "mean_diff": 0.0917,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.1833,
+   "significant": false,
+   "wins_a": 21,
+   "wins_b": 10,
+   "ties": 89
+  },
+  "sparse-dense MRR": {
+   "mean_diff": 0.0458,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.0917,
+   "significant": false,
+   "wins_a": 21,
+   "wins_b": 10,
+   "ties": 89
+  },
+  "dense-bm25 R@1": {
+   "mean_diff": 0.05,
+   "ci95_lo": -0.0583,
+   "ci95_hi": 0.1583,
+   "significant": false,
+   "wins_a": 24,
+   "wins_b": 18,
+   "ties": 78
+  },
+  "dense-bm25 MRR": {
+   "mean_diff": 0.025,
+   "ci95_lo": -0.0292,
+   "ci95_hi": 0.0792,
+   "significant": false,
+   "wins_a": 24,
+   "wins_b": 18,
+   "ties": 78
+  },
+  "sparse-bm25 R@1": {
+   "mean_diff": 0.1417,
+   "ci95_lo": 0.075,
+   "ci95_hi": 0.2167,
+   "significant": true,
+   "wins_a": 19,
+   "wins_b": 2,
+   "ties": 99
+  },
+  "sparse-bm25 MRR": {
+   "mean_diff": 0.0708,
+   "ci95_lo": 0.0375,
+   "ci95_hi": 0.1083,
+   "significant": true,
+   "wins_a": 19,
+   "wins_b": 2,
+   "ties": 99
+  }
+ },
+ "top1_error_forms": {
+  "dense": {
+   "fact/同型号另一版本": 10,
+   "fault/同型号另一版本": 5,
+   "version/同型号另一版本": 18
+  },
+  "bm25": {
+   "fact/同型号另一版本": 30,
+   "fault/同型号另一版本": 9
+  },
+  "sparse": {
+   "fact/同事项另一型号": 2,
+   "fact/同型号另一版本": 14,
+   "fault/同型号另一版本": 6
+  }
+ },
+ "power": {
+  "sd_of_diff": 0.592,
+  "se": 0.054,
+  "min_detectable_approx": 0.151
+ },
+ "ndcg5_version_graded": {
+  "dense": 0.9158,
+  "bm25": 1.0,
+  "sparse": 0.9983
+ },
+ "error_jaccard": {
+  "dense|bm25": 0.263,
+  "dense|sparse": 0.279,
+  "bm25|sparse": 0.488
+ },
+ "difficulty": {
+  "易": 87,
+  "中": 33
+ },
+ "familywise_12": 0.4596,
+ "halfwidth_p075": {
+  "60": 0.1096,
+  "120": 0.0775,
+  "240": 0.0548,
+  "480": 0.0387
+ },
+ "ab_sample_size_20_to_18": 6039
+}

@@ -1,0 +1,216 @@
+{
+ "k_sweep": {
+  "fact": {
+   "1": {
+    "n": 60,
+    "avg_tokens": 231,
+    "gold_doc_in": 30,
+    "gold_in": 60
+   },
+   "3": {
+    "n": 60,
+    "avg_tokens": 695,
+    "gold_doc_in": 60,
+    "gold_in": 60
+   },
+   "5": {
+    "n": 60,
+    "avg_tokens": 1156,
+    "gold_doc_in": 60,
+    "gold_in": 60
+   },
+   "10": {
+    "n": 60,
+    "avg_tokens": 2310,
+    "gold_doc_in": 60,
+    "gold_in": 60
+   }
+  },
+  "fault": {
+   "1": {
+    "n": 30,
+    "avg_tokens": 271,
+    "gold_doc_in": 21,
+    "gold_in": 30
+   },
+   "3": {
+    "n": 30,
+    "avg_tokens": 813,
+    "gold_doc_in": 30,
+    "gold_in": 30
+   },
+   "5": {
+    "n": 30,
+    "avg_tokens": 1355,
+    "gold_doc_in": 30,
+    "gold_in": 30
+   },
+   "10": {
+    "n": 30,
+    "avg_tokens": 2710,
+    "gold_doc_in": 30,
+    "gold_in": 30
+   }
+  },
+  "version": {
+   "1": {
+    "n": 30,
+    "avg_tokens": 266,
+    "gold_doc_in": 30,
+    "gold_in": 30
+   },
+   "3": {
+    "n": 30,
+    "avg_tokens": 796,
+    "gold_doc_in": 30,
+    "gold_in": 30
+   },
+   "5": {
+    "n": 30,
+    "avg_tokens": 1325,
+    "gold_doc_in": 30,
+    "gold_in": 30
+   },
+   "10": {
+    "n": 30,
+    "avg_tokens": 2654,
+    "gold_doc_in": 30,
+    "gold_in": 30
+   }
+  }
+ },
+ "dedup": {
+  "queries": 120,
+  "slots": 1200,
+  "same_doc_extra": 165,
+  "nonempty_slots": 962,
+  "identical_body_extra": 416,
+  "identical_by_source": {
+   "同型号另一版本": 273,
+   "不同型号": 143
+  },
+  "avg_distinct_docs_top5": 3.75,
+  "pairs": 3922,
+  "containment_gt_0.5": 3321,
+  "containment_rate": 0.847
+ },
+ "expansion": {
+  "n": 120,
+  "by_type": {
+   "all": {
+    "n": 120,
+    "top5": 90,
+    "window1": 90,
+    "window2": 120,
+    "parent": 120,
+    "added_tokens_w1": 408,
+    "added_tokens_w2": 583,
+    "added_tokens_parent": 658,
+    "base_tokens": 288
+   },
+   "fact": {
+    "n": 60,
+    "top5": 60,
+    "window1": 60,
+    "window2": 60,
+    "parent": 60,
+    "added_tokens_w1": 294,
+    "added_tokens_w2": 384,
+    "added_tokens_parent": 430,
+    "base_tokens": 299
+   },
+   "fault": {
+    "n": 30,
+    "top5": 0,
+    "window1": 0,
+    "window2": 30,
+    "parent": 30,
+    "added_tokens_w1": 554,
+    "added_tokens_w2": 965,
+    "added_tokens_parent": 1177,
+    "base_tokens": 178
+   },
+   "version": {
+    "n": 30,
+    "top5": 30,
+    "window1": 30,
+    "window2": 30,
+    "parent": 30,
+    "added_tokens_w1": 490,
+    "added_tokens_w2": 598,
+    "added_tokens_parent": 598,
+    "base_tokens": 375
+   }
+  }
+ },
+ "compression": {
+  "extractive": {
+   "n": 60,
+   "length_ratio": 0.347,
+   "answer_kept": 60,
+   "gold_entity_retention": 0.889,
+   "negation_src": 90,
+   "negation_kept": 30,
+   "dust_condition_src": 30,
+   "dust_condition_kept": 0
+  },
+  "extractive_bonus1": {
+   "n": 60,
+   "length_ratio": 0.34,
+   "answer_kept": 47,
+   "gold_entity_retention": 0.696,
+   "negation_src": 90,
+   "negation_kept": 40,
+   "dust_condition_src": 30,
+   "dust_condition_kept": 16
+  },
+  "token": {
+   "n": 60,
+   "length_ratio": 0.398,
+   "answer_kept": 9,
+   "gold_entity_retention": 0.511,
+   "negation_src": 90,
+   "negation_kept": 26,
+   "dust_condition_src": 30,
+   "dust_condition_kept": 30
+  },
+  "token+keep": {
+   "n": 60,
+   "length_ratio": 0.398,
+   "answer_kept": 60,
+   "gold_entity_retention": 0.893,
+   "negation_src": 90,
+   "negation_kept": 90,
+   "dust_condition_src": 30,
+   "dust_condition_kept": 26
+  }
+ },
+ "token_examples": [
+  {
+   "qid": "Q001",
+   "src": "两次拧紧，第二次拧紧前间隔不少于 10 分钟。原手册中低于此值的记载同时作废。\n\n\n本通告发布后出厂的设备按新要求装配；在用设备在下一次计划维护时按新要求复紧。",
+   "out": "一年端盖螺栓个案扭矩沿用旧统一部位的紧固\n\n\nHY-K75的端盖螺栓紧固扭矩调整40N·分两次第二次间隔不少原的\n\n\n的"
+  },
+  {
+   "qid": "Q002",
+   "src": "记录单，记录单号与本手册编号一并归档。更换下来的旧件按危废流程处置，不得与一般固废混放。发现周期内重复出现同一异常时，转入故障处理规程排查，不在本节处理范围内。",
+   "out": "000新机型磨合期首1500结束后须提前完成首次油气分离滤芯更换此后周期粉尘浓度高于0.5mg/³周期的\n\n\n更换的周期"
+  },
+  {
+   "qid": "Q006",
+   "src": "记录单，记录单号与本手册编号一并归档。更换下来的旧件按危废流程处置，不得与一般固废混放。发现周期内重复出现同一异常时，转入故障处理规程排查，不在本节处理范围内。",
+   "out": "0新机型磨合期首250结束后须提前完成首次空气滤芯清洁此后周期粉尘浓度高于0.5mg/³周期缩短标准值的\n\n\n填写的周期"
+  }
+ ],
+ "detector": {
+  "empty": {
+   "length": 60,
+   "entity": 60
+  },
+  "drop_number": {
+   "length": 0,
+   "entity": 60
+  },
+  "n": 60
+ }
+}

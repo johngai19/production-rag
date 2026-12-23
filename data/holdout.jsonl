@@ -1,0 +1,40 @@
+{"qid": "H001", "q": "HY-K55 报故障码 EK08（频繁启停）应如何处理？", "type": "fault", "gold": ["PRO-032"], "answer": "将压力带放宽至 0.15 MPa 以上，核算储气罐容积。", "fact_doc": "PRO-032", "split": "holdout", "gold_chunks": ["PRO-032#处理步骤"]}
+{"qid": "H002", "q": "HY-K75 的油气分离滤芯更换周期是多少？", "type": "fact", "gold": ["MAN-020"], "answer": "6000 小时", "fact_doc": "MAN-020", "split": "holdout", "gold_chunks": ["MAN-020#第 2 节 油气分离滤芯更换"]}
+{"qid": "H003", "q": "HY-B500 的联轴器螺栓紧固扭矩应为多少？", "type": "fact", "gold": ["NOT-021"], "answer": "110 N·m", "fact_doc": "NOT-021", "split": "holdout", "gold_chunks": ["NOT-021#新要求"]}
+{"qid": "H004", "q": "HY-K75 的润滑油更换周期是多少？", "type": "fact", "gold": ["MAN-019"], "answer": "4000 小时", "fact_doc": "MAN-019", "split": "holdout", "gold_chunks": ["MAN-019#第 1 节 润滑油更换"]}
+{"qid": "H005", "q": "HY-D132 报故障码 ED02（启动电流超限）应如何处理？", "type": "fault", "gold": ["PRO-070"], "answer": "测量三相电压与绝缘电阻，绝缘低于 1 MΩ 时送修。", "fact_doc": "PRO-070", "split": "holdout", "gold_chunks": ["PRO-070#处理步骤"]}
+{"qid": "H006", "q": "HY-D90 报故障码 ED05（通讯中断）应如何处理？", "type": "fault", "gold": ["PRO-084"], "answer": "检查终端电阻为 120 Ω，屏蔽层单端接地。", "fact_doc": "PRO-084", "split": "holdout", "gold_chunks": ["PRO-084#处理步骤"]}
+{"qid": "H007", "q": "HY-B200 的空气滤芯清洁周期是多少？", "type": "fact", "gold": ["MAN-045"], "answer": "500 小时", "fact_doc": "MAN-045", "split": "holdout", "gold_chunks": ["MAN-045#第 3 节 空气滤芯清洁"]}
+{"qid": "H008", "q": "HY-B500 报故障码 EB07（异常噪声）应如何处理？", "type": "fault", "gold": ["PRO-059"], "answer": "停机盘车确认异响位置，更换轴承或清理流道。", "fact_doc": "PRO-059", "split": "holdout", "gold_chunks": ["PRO-059#处理步骤"]}
+{"qid": "H009", "q": "HY-D132 的皮带张紧检查周期是多少？", "type": "fact", "gold": ["MAN-095"], "answer": "2000 小时", "fact_doc": "MAN-095", "split": "holdout", "gold_chunks": ["MAN-095#第 5 节 皮带张紧检查"]}
+{"qid": "H010", "q": "按 V2.1 版手册，HY-B350 的冷却液更换周期是多少？", "type": "version", "gold": ["MAN-052"], "answer": "24 个月", "fact_doc": "MAN-052", "split": "holdout", "gold_chunks": ["MAN-052#第 4 节 冷却液更换"]}
+{"qid": "H011", "q": "HY-D90 的润滑油更换周期是多少？", "type": "fact", "gold": ["MAN-079"], "answer": "2000 小时", "fact_doc": "MAN-079", "split": "holdout", "gold_chunks": ["MAN-079#第 1 节 润滑油更换"]}
+{"qid": "H012", "q": "按 V2.1 版手册，HY-K55 的润滑油更换周期是多少？", "type": "version", "gold": ["MAN-001"], "answer": "2000 小时", "fact_doc": "MAN-001", "split": "holdout", "gold_chunks": ["MAN-001#第 1 节 润滑油更换"]}
+{"qid": "H013", "q": "按 V2.1 版手册，HY-B500 的绝缘电阻复测周期是多少？", "type": "version", "gold": ["MAN-066"], "answer": "18 个月", "fact_doc": "MAN-066", "split": "holdout", "gold_chunks": ["MAN-066#第 6 节 绝缘电阻复测"]}
+{"qid": "H014", "q": "HY-D90 报故障码 ED02（启动电流超限）应如何处理？", "type": "fault", "gold": ["PRO-072"], "answer": "测量三相电压与绝缘电阻，绝缘低于 1 MΩ 时送修。", "fact_doc": "PRO-072", "split": "holdout", "gold_chunks": ["PRO-072#处理步骤"]}
+{"qid": "H015", "q": "HY-K110 的联轴器螺栓紧固扭矩应为多少？", "type": "fact", "gold": ["NOT-009"], "answer": "110 N·m", "fact_doc": "NOT-009", "split": "holdout", "gold_chunks": ["NOT-009#新要求"]}
+{"qid": "H016", "q": "HY-D132 的地脚螺栓紧固扭矩应为多少？", "type": "fact", "gold": ["NOT-026"], "answer": "120 N·m", "fact_doc": "NOT-026", "split": "holdout", "gold_chunks": ["NOT-026#新要求"]}
+{"qid": "H017", "q": "HY-B350 的润滑油更换周期是多少？", "type": "fact", "gold": ["MAN-055"], "answer": "4000 小时", "fact_doc": "MAN-055", "split": "holdout", "gold_chunks": ["MAN-055#第 1 节 润滑油更换"]}
+{"qid": "H018", "q": "HY-B200 的油气分离滤芯更换周期是多少？", "type": "fact", "gold": ["MAN-044"], "answer": "3000 小时", "fact_doc": "MAN-044", "split": "holdout", "gold_chunks": ["MAN-044#第 2 节 油气分离滤芯更换"]}
+{"qid": "H019", "q": "按 V2.1 版手册，HY-K75 的空气滤芯清洁周期是多少？", "type": "version", "gold": ["MAN-015"], "answer": "1000 小时", "fact_doc": "MAN-015", "split": "holdout", "gold_chunks": ["MAN-015#第 3 节 空气滤芯清洁"]}
+{"qid": "H020", "q": "按 V2.1 版手册，HY-D132 的润滑油更换周期是多少？", "type": "version", "gold": ["MAN-085"], "answer": "4000 小时", "fact_doc": "MAN-085", "split": "holdout", "gold_chunks": ["MAN-085#第 1 节 润滑油更换"]}
+{"qid": "H021", "q": "按 V2.1 版手册，HY-B350 的绝缘电阻复测周期是多少？", "type": "version", "gold": ["MAN-054"], "answer": "12 个月", "fact_doc": "MAN-054", "split": "holdout", "gold_chunks": ["MAN-054#第 6 节 绝缘电阻复测"]}
+{"qid": "H022", "q": "HY-K55 报故障码 EK02（启动电流超限）应如何处理？", "type": "fault", "gold": ["PRO-008"], "answer": "测量三相电压与绝缘电阻，绝缘低于 1 MΩ 时送修。", "fact_doc": "PRO-008", "split": "holdout", "gold_chunks": ["PRO-008#处理步骤"]}
+{"qid": "H023", "q": "HY-D90 的油气分离滤芯更换周期是多少？", "type": "fact", "gold": ["MAN-080"], "answer": "3000 小时", "fact_doc": "MAN-080", "split": "holdout", "gold_chunks": ["MAN-080#第 2 节 油气分离滤芯更换"]}
+{"qid": "H024", "q": "HY-K110 报故障码 EK01（排气温度过高）应如何处理？", "type": "fault", "gold": ["PRO-003"], "answer": "停机冷却后清理风道，补液至上下限之间，复测温度。", "fact_doc": "PRO-003", "split": "holdout", "gold_chunks": ["PRO-003#处理步骤"]}
+{"qid": "H025", "q": "HY-D90 的法兰螺栓紧固扭矩应为多少？", "type": "fact", "gold": ["NOT-034"], "answer": "60 N·m", "fact_doc": "NOT-034", "split": "holdout", "gold_chunks": ["NOT-034#新要求"]}
+{"qid": "H026", "q": "HY-D90 报故障码 ED03（振动值超限）应如何处理？", "type": "fault", "gold": ["PRO-076"], "answer": "按对角顺序复紧地脚螺栓，重新对中至 0.05 mm 以内。", "fact_doc": "PRO-076", "split": "holdout", "gold_chunks": ["PRO-076#处理步骤"]}
+{"qid": "H027", "q": "HY-K55 的润滑油更换周期是多少？", "type": "fact", "gold": ["MAN-007"], "answer": "2000 小时", "fact_doc": "MAN-007", "split": "holdout", "gold_chunks": ["MAN-007#第 1 节 润滑油更换"]}
+{"qid": "H028", "q": "HY-D132 报故障码 ED05（通讯中断）应如何处理？", "type": "fault", "gold": ["PRO-082"], "answer": "检查终端电阻为 120 Ω，屏蔽层单端接地。", "fact_doc": "PRO-082", "split": "holdout", "gold_chunks": ["PRO-082#处理步骤"]}
+{"qid": "H029", "q": "HY-B200 报故障码 EB01（排气温度过高）应如何处理？", "type": "fault", "gold": ["PRO-036"], "answer": "停机冷却后清理风道，补液至上下限之间，复测温度。", "fact_doc": "PRO-036", "split": "holdout", "gold_chunks": ["PRO-036#处理步骤"]}
+{"qid": "H030", "q": "按 V2.1 版手册，HY-B200 的润滑油更换周期是多少？", "type": "version", "gold": ["MAN-037"], "answer": "2000 小时", "fact_doc": "MAN-037", "split": "holdout", "gold_chunks": ["MAN-037#第 1 节 润滑油更换"]}
+{"qid": "H031", "q": "HY-K75 的联轴器螺栓紧固扭矩应为多少？", "type": "fact", "gold": ["NOT-008"], "answer": "70 N·m", "fact_doc": "NOT-008", "split": "holdout", "gold_chunks": ["NOT-008#新要求"]}
+{"qid": "H032", "q": "HY-K75 报故障码 EK08（频繁启停）应如何处理？", "type": "fault", "gold": ["PRO-030"], "answer": "将压力带放宽至 0.15 MPa 以上，核算储气罐容积。", "fact_doc": "PRO-030", "split": "holdout", "gold_chunks": ["PRO-030#处理步骤"]}
+{"qid": "H033", "q": "按 V2.1 版手册，HY-K110 的油气分离滤芯更换周期是多少？", "type": "version", "gold": ["MAN-026"], "answer": "8000 小时", "fact_doc": "MAN-026", "split": "holdout", "gold_chunks": ["MAN-026#第 2 节 油气分离滤芯更换"]}
+{"qid": "H034", "q": "HY-K55 的皮带张紧检查周期是多少？", "type": "fact", "gold": ["MAN-011"], "answer": "1000 小时", "fact_doc": "MAN-011", "split": "holdout", "gold_chunks": ["MAN-011#第 5 节 皮带张紧检查"]}
+{"qid": "H035", "q": "HY-B200 的法兰螺栓紧固扭矩应为多少？", "type": "fact", "gold": ["NOT-022"], "answer": "60 N·m", "fact_doc": "NOT-022", "split": "holdout", "gold_chunks": ["NOT-022#新要求"]}
+{"qid": "H036", "q": "HY-B350 的油气分离滤芯更换周期是多少？", "type": "fact", "gold": ["MAN-056"], "answer": "6000 小时", "fact_doc": "MAN-056", "split": "holdout", "gold_chunks": ["MAN-056#第 2 节 油气分离滤芯更换"]}
+{"qid": "H037", "q": "按 V2.1 版手册，HY-D90 的润滑油更换周期是多少？", "type": "version", "gold": ["MAN-073"], "answer": "2000 小时", "fact_doc": "MAN-073", "split": "holdout", "gold_chunks": ["MAN-073#第 1 节 润滑油更换"]}
+{"qid": "H038", "q": "按 V2.1 版手册，HY-K75 的皮带张紧检查周期是多少？", "type": "version", "gold": ["MAN-017"], "answer": "2000 小时", "fact_doc": "MAN-017", "split": "holdout", "gold_chunks": ["MAN-017#第 5 节 皮带张紧检查"]}
+{"qid": "H039", "q": "HY-K55 的冷却液更换周期是多少？", "type": "fact", "gold": ["MAN-010"], "answer": "12 个月", "fact_doc": "MAN-010", "split": "holdout", "gold_chunks": ["MAN-010#第 4 节 冷却液更换"]}
+{"qid": "H040", "q": "HY-B200 报故障码 EB03（振动值超限）应如何处理？", "type": "fault", "gold": ["PRO-044"], "answer": "按对角顺序复紧地脚螺栓，重新对中至 0.05 mm 以内。", "fact_doc": "PRO-044", "split": "holdout", "gold_chunks": ["PRO-044#处理步骤"]}

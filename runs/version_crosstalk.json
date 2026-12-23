@@ -1,0 +1,436 @@
+{
+ "k_candidates": 10,
+ "k_evidence": 3,
+ "base_240_bge_m3": {
+  "n": 120,
+  "exposure": 69,
+  "rule_off": {
+   "crosstalk": 69,
+   "mixed": 69,
+   "wrong_version_in_evidence": 69,
+   "first_wrong": 33,
+   "gold_topic_missing": 0,
+   "gold_doc_first": 87
+  },
+  "rule_on": {
+   "crosstalk": 0,
+   "mixed": 0,
+   "wrong_version_in_evidence": 0,
+   "first_wrong": 0,
+   "gold_topic_missing": 0,
+   "gold_doc_first": 120
+  },
+  "by_type": {
+   "fact": {
+    "n": 60,
+    "exposure": 30,
+    "rule_off": 30,
+    "rule_on": 0,
+    "rule_off_first_wrong": 10,
+    "rule_on_first_wrong": 0
+   },
+   "version": {
+    "n": 30,
+    "exposure": 30,
+    "rule_off": 30,
+    "rule_on": 0,
+    "rule_off_first_wrong": 18,
+    "rule_on_first_wrong": 0
+   },
+   "fault": {
+    "n": 30,
+    "exposure": 9,
+    "rule_off": 9,
+    "rule_on": 0,
+    "rule_off_first_wrong": 5,
+    "rule_on_first_wrong": 0
+   }
+  },
+  "excluded_total": 387,
+  "examples": [
+   {
+    "q": "按 V2.1 版手册，HY-D90 的油气分离滤芯更换周期是多少？",
+    "need": "V2.1",
+    "rule_off": [
+     [
+      "MAN-080",
+      "V3.0"
+     ],
+     [
+      "MAN-074",
+      "V2.1"
+     ],
+     [
+      "MAN-073",
+      "V2.1"
+     ]
+    ],
+    "rule_on": [
+     [
+      "MAN-074",
+      "V2.1"
+     ],
+     [
+      "MAN-073",
+      "V2.1"
+     ],
+     [
+      "MAN-075",
+      "V2.1"
+     ]
+    ],
+    "excluded": [
+     [
+      "MAN-080",
+      "V3.0"
+     ],
+     [
+      "MAN-079",
+      "V3.0"
+     ],
+     [
+      "MAN-081",
+      "V3.0"
+     ],
+     [
+      "MAN-082",
+      "V3.0"
+     ],
+     [
+      "MAN-084",
+      "V3.0"
+     ]
+    ]
+   },
+   {
+    "q": "按 V2.1 版手册，HY-K55 的皮带张紧检查周期是多少？",
+    "need": "V2.1",
+    "rule_off": [
+     [
+      "MAN-011",
+      "V3.0"
+     ],
+     [
+      "MAN-005",
+      "V2.1"
+     ],
+     [
+      "NOT-007",
+      "V1.0"
+     ]
+    ],
+    "rule_on": [
+     [
+      "MAN-005",
+      "V2.1"
+     ],
+     [
+      "NOT-007",
+      "V1.0"
+     ],
+     [
+      "MAN-001",
+      "V2.1"
+     ]
+    ],
+    "excluded": [
+     [
+      "MAN-011",
+      "V3.0"
+     ],
+     [
+      "MAN-007",
+      "V3.0"
+     ],
+     [
+      "MAN-009",
+      "V3.0"
+     ]
+    ]
+   },
+   {
+    "q": "按 V2.1 版手册，HY-K75 的润滑油更换周期是多少？",
+    "need": "V2.1",
+    "rule_off": [
+     [
+      "MAN-013",
+      "V2.1"
+     ],
+     [
+      "MAN-019",
+      "V3.0"
+     ],
+     [
+      "MAN-022",
+      "V3.0"
+     ]
+    ],
+    "rule_on": [
+     [
+      "MAN-013",
+      "V2.1"
+     ],
+     [
+      "MAN-016",
+      "V2.1"
+     ],
+     [
+      "MAN-014",
+      "V2.1"
+     ]
+    ],
+    "excluded": [
+     [
+      "MAN-019",
+      "V3.0"
+     ],
+     [
+      "MAN-022",
+      "V3.0"
+     ],
+     [
+      "MAN-020",
+      "V3.0"
+     ],
+     [
+      "MAN-023",
+      "V3.0"
+     ],
+     [
+      "MAN-021",
+      "V3.0"
+     ]
+    ]
+   }
+  ],
+  "gold_version_ne_need": [],
+  "no_filter_exposure": 69
+ },
+ "expanded_10080_bge_small": {
+  "n": 120,
+  "exposure": 120,
+  "rule_off": {
+   "crosstalk": 120,
+   "mixed": 120,
+   "wrong_version_in_evidence": 120,
+   "first_wrong": 75,
+   "gold_topic_missing": 0,
+   "gold_doc_first": 26
+  },
+  "rule_on": {
+   "crosstalk": 0,
+   "mixed": 0,
+   "wrong_version_in_evidence": 0,
+   "first_wrong": 0,
+   "gold_topic_missing": 0,
+   "gold_doc_first": 85
+  },
+  "by_type": {
+   "fact": {
+    "n": 60,
+    "exposure": 60,
+    "rule_off": 60,
+    "rule_on": 0,
+    "rule_off_first_wrong": 35,
+    "rule_on_first_wrong": 0
+   },
+   "version": {
+    "n": 30,
+    "exposure": 30,
+    "rule_off": 30,
+    "rule_on": 0,
+    "rule_off_first_wrong": 14,
+    "rule_on_first_wrong": 0
+   },
+   "fault": {
+    "n": 30,
+    "exposure": 30,
+    "rule_off": 30,
+    "rule_on": 0,
+    "rule_off_first_wrong": 26,
+    "rule_on_first_wrong": 0
+   }
+  },
+  "excluded_total": 725,
+  "examples": [
+   {
+    "q": "按 V2.1 版手册，HY-D90I 的油气分离滤芯更换周期是多少？",
+    "need": "V2.1",
+    "rule_off": [
+     [
+      "MAN-080-I21",
+      "V2.1"
+     ],
+     [
+      "MAN-074-I21",
+      "V2.1"
+     ],
+     [
+      "MAN-080-I31",
+      "V3.1"
+     ]
+    ],
+    "rule_on": [
+     [
+      "MAN-080-I21",
+      "V2.1"
+     ],
+     [
+      "MAN-074-I21",
+      "V2.1"
+     ],
+     [
+      "MAN-075-I21",
+      "V2.1"
+     ]
+    ],
+    "excluded": [
+     [
+      "MAN-080-I31",
+      "V3.1"
+     ],
+     [
+      "MAN-074-I31",
+      "V3.1"
+     ],
+     [
+      "MAN-080-I30",
+      "V3.0"
+     ],
+     [
+      "MAN-074-I30",
+      "V3.0"
+     ],
+     [
+      "MAN-081-I31",
+      "V3.1"
+     ],
+     [
+      "MAN-081-I30",
+      "V3.0"
+     ]
+    ]
+   },
+   {
+    "q": "按 V2.1 版手册，HY-K55B 的皮带张紧检查周期是多少？",
+    "need": "V2.1",
+    "rule_off": [
+     [
+      "MAN-011-B30",
+      "V3.0"
+     ],
+     [
+      "MAN-011-B31",
+      "V3.1"
+     ],
+     [
+      "MAN-005-B30",
+      "V3.0"
+     ]
+    ],
+    "rule_on": [
+     [
+      "MAN-011-B21",
+      "V2.1"
+     ],
+     [
+      "MAN-005-B21",
+      "V2.1"
+     ],
+     [
+      "NOT-004-B21",
+      "V2.1"
+     ]
+    ],
+    "excluded": [
+     [
+      "MAN-011-B30",
+      "V3.0"
+     ],
+     [
+      "MAN-011-B31",
+      "V3.1"
+     ],
+     [
+      "MAN-005-B30",
+      "V3.0"
+     ],
+     [
+      "MAN-005-B31",
+      "V3.1"
+     ],
+     [
+      "NOT-004-B30",
+      "V3.0"
+     ],
+     [
+      "NOT-004-B31",
+      "V3.1"
+     ]
+    ]
+   },
+   {
+    "q": "按 V2.1 版手册，HY-K75K 的润滑油更换周期是多少？",
+    "need": "V2.1",
+    "rule_off": [
+     [
+      "MAN-013-K21",
+      "V2.1"
+     ],
+     [
+      "MAN-019-K21",
+      "V2.1"
+     ],
+     [
+      "MAN-013-K31",
+      "V3.1"
+     ]
+    ],
+    "rule_on": [
+     [
+      "MAN-013-K21",
+      "V2.1"
+     ],
+     [
+      "MAN-019-K21",
+      "V2.1"
+     ],
+     [
+      "MAN-014-K21",
+      "V2.1"
+     ]
+    ],
+    "excluded": [
+     [
+      "MAN-013-K31",
+      "V3.1"
+     ],
+     [
+      "MAN-013-K30",
+      "V3.0"
+     ],
+     [
+      "MAN-019-K31",
+      "V3.1"
+     ],
+     [
+      "MAN-019-K30",
+      "V3.0"
+     ],
+     [
+      "MAN-014-K30",
+      "V3.0"
+     ],
+     [
+      "MAN-014-K31",
+      "V3.1"
+     ],
+     [
+      "MAN-020-K30",
+      "V3.0"
+     ]
+    ]
+   }
+  ]
+ }
+}

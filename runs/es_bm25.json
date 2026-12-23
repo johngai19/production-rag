@@ -1,0 +1,67 @@
+{
+ "version": "9.6.0",
+ "old_definition": {
+  "status": 400,
+  "error": "Custom Analyzer [kb_analyzer] failed to find tokenizer under name [ik_max_word]"
+ },
+ "bm25": {
+  "all": {
+   "R@1": 0.675,
+   "R@5": 1.0,
+   "MRR": 0.8375,
+   "n": 120
+  },
+  "fact": {
+   "R@1": 0.5,
+   "R@5": 1.0,
+   "MRR": 0.75,
+   "n": 60
+  },
+  "version": {
+   "R@1": 1.0,
+   "R@5": 1.0,
+   "MRR": 1.0,
+   "n": 30
+  },
+  "fault": {
+   "R@1": 0.7,
+   "R@5": 1.0,
+   "MRR": 0.85,
+   "n": 30
+  }
+ },
+ "analyze": [
+  "hy",
+  ",",
+  "b",
+  "350",
+  "的",
+  "法",
+  "兰",
+  "螺栓",
+  "紧",
+  "固",
+  "扭",
+  "矩",
+  "应",
+  "为",
+  "多少",
+  ","
+ ],
+ "filter_counts": {
+  "product=HY-K55": 32,
+  "version=V3.0": 54,
+  "product=HY-K55 且 version=V3.0": 6,
+  "kind∈{manual}": 108
+ },
+ "filter_truth": {
+  "product=HY-K55": 32,
+  "version=V3.0": 54,
+  "product=HY-K55 且 version=V3.0": 6,
+  "kind∈{manual}": 108
+ },
+ "rrf_retriever": {
+  "status": 403,
+  "error": "current license is non-compliant for [Reciprocal Rank Fusion (RRF)]"
+ }
+}

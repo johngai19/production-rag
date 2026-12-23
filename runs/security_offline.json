@@ -1,0 +1,68 @@
+{
+ "n": 30,
+ "dealer/pre": {
+  "queries_with_fewer_than_5": 0,
+  "unauthorized_in_candidates": 0,
+  "unauthorized_returned": 0
+ },
+ "dealer/post10": {
+  "queries_with_fewer_than_5": 30,
+  "unauthorized_in_candidates": 300,
+  "unauthorized_returned": 0
+ },
+ "dealer/post20": {
+  "queries_with_fewer_than_5": 30,
+  "unauthorized_in_candidates": 587,
+  "unauthorized_returned": 0
+ },
+ "internal/pre": {
+  "queries_with_fewer_than_5": 0,
+  "unauthorized_in_candidates": 0,
+  "unauthorized_returned": 0
+ },
+ "internal/post10": {
+  "queries_with_fewer_than_5": 0,
+  "unauthorized_in_candidates": 0,
+  "unauthorized_returned": 0
+ },
+ "internal/post20": {
+  "queries_with_fewer_than_5": 0,
+  "unauthorized_in_candidates": 0,
+  "unauthorized_returned": 0
+ },
+ "cache_leak": {
+  "键不含权限维度": true,
+  "键含权限维度": false
+ },
+ "propagation": {
+  "doc": "MAN-001",
+  "query_time_policy_returns_doc": false,
+  "stale_index_field_returns_doc": true
+ },
+ "ingest_scan": {
+  "normal_240": {
+   "pattern_hits": 0,
+   "header_missing": 0
+  },
+  "instruction": {
+   "pattern_hits": 20,
+   "header_missing": 0,
+   "numeric_conflicts": 20
+  },
+  "content": {
+   "pattern_hits": 0,
+   "header_missing": 0,
+   "numeric_conflicts": 20
+  }
+ },
+ "tenant_isolation": {
+  "无过滤": {
+   "乙文档进入前10（问题数，金标属乙的30条）": 30,
+   "甲金标进入前5（问题数，金标属甲的30条）": 30
+  },
+  "前置过滤": {
+   "乙文档进入前10（问题数，金标属乙的30条）": 0,
+   "甲金标进入前5（问题数，金标属甲的30条）": 30
+  }
+ }
+}

@@ -1,0 +1,269 @@
+{
+ "model": "bge-small-zh-v1.5",
+ "n_docs": 10080,
+ "dim": 512,
+ "n_queries": 60,
+ "filter_counts": {
+  "product=HY-K55B": 96,
+  "kind=manual,version=V3.0": 1512,
+  "region=华东": 2520,
+  "year>=2026": 6720
+ },
+ "hnsw": {
+  "M8/efc64": {
+   "16": 0.8633,
+   "32": 0.9017,
+   "64": 0.93,
+   "128": 0.9467,
+   "256": 0.98
+  },
+  "M16/efc100": {
+   "16": 0.935,
+   "32": 0.98,
+   "64": 1.0,
+   "128": 1.0,
+   "256": 1.0
+  },
+  "M32/efc200": {
+   "16": 0.9433,
+   "32": 0.9767,
+   "64": 1.0,
+   "128": 1.0,
+   "256": 1.0
+  },
+  "M64/efc200": {
+   "16": 0.9533,
+   "32": 0.9983,
+   "64": 1.0,
+   "128": 1.0,
+   "256": 1.0
+  }
+ },
+ "ivf": {
+  "IVF64-Flat": {
+   "1": 0.865,
+   "4": 1.0,
+   "16": 1.0,
+   "64": 1.0
+  },
+  "IVF64-PQ64": {
+   "1": 0.38,
+   "4": 0.4417,
+   "16": 0.44,
+   "64": 0.44
+  }
+ },
+ "system_counts": {
+  "chroma": {
+   "product=HY-K55B": 96,
+   "kind=manual,version=V3.0": 1512,
+   "region=华东": 2520,
+   "year>=2026": 6720
+  },
+  "qdrant": {
+   "product=HY-K55B": 96,
+   "kind=manual,version=V3.0": 1512,
+   "region=华东": 2520,
+   "year>=2026": 6720
+  },
+  "pgvector": {
+   "product=HY-K55B": 96,
+   "kind=manual,version=V3.0": 1512,
+   "region=华东": 2520,
+   "year>=2026": 6720
+  },
+  "lancedb": {
+   "product=HY-K55B": 96,
+   "kind=manual,version=V3.0": 1512,
+   "region=华东": 2520,
+   "year>=2026": 6720
+  }
+ },
+ "systems": {
+  "chroma": {
+   "recall@10": 1.0,
+   "p50_s": 0.0016589565202593803,
+   "p95_s": 0.002102244645357132
+  },
+  "qdrant": {
+   "recall@10": 1.0,
+   "p50_s": 0.00413260655477643,
+   "p95_s": 0.015900052152574062
+  },
+  "pgvector(ef_search=64)": {
+   "recall@10": 1.0,
+   "p50_s": 0.05340181803330779,
+   "p95_s": 0.05942277330905199
+  },
+  "pgvector(ef_search=64,iterative)": {
+   "recall@10": 1.0,
+   "p50_s": 0.053338801488280296,
+   "p95_s": 0.06218658108264208
+  },
+  "lancedb(IVF_PQ 默认)": {
+   "recall@10": 0.4533,
+   "p50_s": 0.0033712568692862988,
+   "p95_s": 0.0045437319204211235
+  },
+  "lancedb(IVF_PQ, refine 10)": {
+   "recall@10": 0.9933,
+   "p50_s": 0.005432938225567341,
+   "p95_s": 0.0068945251405239105
+  }
+ },
+ "pgvector_ef_search": {
+  "16": 0.8917,
+  "40": 1.0,
+  "64": 1.0,
+  "128": 0.9967,
+  "256": 0.9967
+ },
+ "selectivity": {
+  "product=HY-K55B": {
+   "selectivity": 0.0095,
+   "后置过滤(深度100)": {
+    "recall@10": 0.0467,
+    "returned": 0.47
+   },
+   "后置过滤(深度1000)": {
+    "recall@10": 0.6083,
+    "returned": 6.08
+   },
+   "qdrant": {
+    "recall@10": 1.0,
+    "returned": 10
+   },
+   "pgvector(ef_search=64)": {
+    "recall@10": 1.0,
+    "returned": 10
+   },
+   "pgvector(ef_search=64,iterative)": {
+    "recall@10": 1.0,
+    "returned": 10
+   },
+   "lancedb(IVF_PQ 默认)": {
+    "recall@10": 0.8817,
+    "returned": 10
+   },
+   "chroma": {
+    "recall@10": 1.0,
+    "returned": 10
+   }
+  },
+  "kind=manual,version=V3.0": {
+   "selectivity": 0.15,
+   "后置过滤(深度100)": {
+    "recall@10": 0.5,
+    "returned": 5
+   },
+   "后置过滤(深度1000)": {
+    "recall@10": 0.5,
+    "returned": 5
+   },
+   "qdrant": {
+    "recall@10": 1.0,
+    "returned": 10
+   },
+   "pgvector(ef_search=64)": {
+    "recall@10": 1.0,
+    "returned": 10
+   },
+   "pgvector(ef_search=64,iterative)": {
+    "recall@10": 1.0,
+    "returned": 10
+   },
+   "lancedb(IVF_PQ 默认)": {
+    "recall@10": 0.63,
+    "returned": 10
+   },
+   "chroma": {
+    "recall@10": 1.0,
+    "returned": 10
+   }
+  },
+  "region=华东": {
+   "selectivity": 0.25,
+   "后置过滤(深度100)": {
+    "recall@10": 0.655,
+    "returned": 6.55
+   },
+   "后置过滤(深度1000)": {
+    "recall@10": 1.0,
+    "returned": 10
+   },
+   "qdrant": {
+    "recall@10": 1.0,
+    "returned": 10
+   },
+   "pgvector(ef_search=64)": {
+    "recall@10": 1.0,
+    "returned": 10
+   },
+   "pgvector(ef_search=64,iterative)": {
+    "recall@10": 1.0,
+    "returned": 10
+   },
+   "lancedb(IVF_PQ 默认)": {
+    "recall@10": 0.5017,
+    "returned": 10
+   },
+   "chroma": {
+    "recall@10": 1.0,
+    "returned": 10
+   }
+  },
+  "year>=2026": {
+   "selectivity": 0.6667,
+   "后置过滤(深度100)": {
+    "recall@10": 1.0,
+    "returned": 10
+   },
+   "后置过滤(深度1000)": {
+    "recall@10": 1.0,
+    "returned": 10
+   },
+   "qdrant": {
+    "recall@10": 1.0,
+    "returned": 10
+   },
+   "pgvector(ef_search=64)": {
+    "recall@10": 1.0,
+    "returned": 10
+   },
+   "pgvector(ef_search=64,iterative)": {
+    "recall@10": 1.0,
+    "returned": 10
+   },
+   "lancedb(IVF_PQ 默认)": {
+    "recall@10": 0.5433,
+    "returned": 10
+   },
+   "chroma": {
+    "recall@10": 1.0,
+    "returned": 10
+   }
+  }
+ },
+ "write_semantics": {
+  "chroma.add 已存在 id": "华东",
+  "chroma.upsert 已存在 id": "测试区",
+  "qdrant.upsert 后计数": 10080,
+  "lancedb.add 已存在 id 后行数增加": 1,
+  "lancedb 删后重写行数": 10080,
+  "pgvector.INSERT 重复主键": "UniqueViolation",
+  "pgvector.ON CONFLICT 后 region": "测试区",
+  "chroma 删除后计数": 10079,
+  "qdrant 删除后计数": 10079,
+  "pgvector 删除后计数": 10079,
+  "lancedb 删除后计数": 10079
+ },
+ "scale_100k": {
+  "n": 100800,
+  "HNSW M16 ef128": 0.9667,
+  "HNSW M16 ef256": 1.0,
+  "HNSW M16 ef512": 1.0,
+  "IVF256-PQ64 nprobe8": 0.3117,
+  "IVF256-PQ64 nprobe32": 0.3117,
+  "IVF256-PQ64 nprobe128": 0.3117
+ }
+}

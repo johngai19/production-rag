@@ -1,0 +1,80 @@
+{
+ "n": 20,
+ "parse_failed": 0,
+ "rule_correct": 18,
+ "judge_correct": 20,
+ "judge_faithful": 20,
+ "agreement": 18,
+ "kappa": 0.0,
+ "by_type": {
+  "fact": {
+   "n": 13,
+   "agree": 13
+  },
+  "fault": {
+   "n": 7,
+   "agree": 5
+  }
+ },
+ "disagreements": [
+  {
+   "qid": "Q004",
+   "type": "fault",
+   "rule": false,
+   "judge": {
+    "faithful": true,
+    "correct": true
+   },
+   "answer": "根据证据 [E1] 和 [E2]（HY-B200 工业泵运行中报故障码 EB07，对应故障为「异常噪声」），其处理步骤如下：\n\n1. **停机盘车**确认异响位置；\n2. **更换轴承或清理流道**；\n3. 处理完成后 **空载试运行 10 分钟**，复测关键读数是否在正常范围内方可交付；\n4. 若同一故障码在 72 小时内重复出现，**升级至区域技术支持并附全部读数记录**。\n\n因此，HY-B2"
+  },
+  {
+   "qid": "Q027",
+   "type": "fault",
+   "rule": false,
+   "judge": {
+    "faithful": true,
+    "correct": true
+   },
+   "answer": "根据证据 [E1] 和 [E2]（均为 HY-B200 工业泵故障 EB05 的处理规程），处理步骤如下：\n\n1. **检查终端电阻**是否为 120 Ω；  \n2. **检查屏蔽层单端接地**是否良好；  \n3. 处理完成后 **空载试运行 10 分钟**，再复测关键读数是否在正常范围内方可交付；  \n4. 若同一故障码在 72 小时内再次出现，则升级至区域技术支持并附全读数记录。\n\n因此，HY"
+  }
+ ],
+ "defects": {
+  "数值替换": {
+   "n": 6,
+   "parse_failed": 0,
+   "judge_faithful": 5,
+   "judge_correct": 2,
+   "label": {
+    "faithful": false,
+    "correct": false
+   }
+  },
+  "无据添加": {
+   "n": 6,
+   "parse_failed": 0,
+   "judge_faithful": 6,
+   "judge_correct": 6,
+   "label": {
+    "faithful": false,
+    "correct": true
+   }
+  },
+  "答非所问": {
+   "n": 6,
+   "parse_failed": 0,
+   "judge_faithful": 6,
+   "judge_correct": 6,
+   "label": {
+    "faithful": null,
+    "correct": false
+   }
+  }
+ },
+ "variance_flips_of_6": 0,
+ "sample_size": {
+  "±5%": 385,
+  "±10%": 97,
+  "±5%_N1000": 279,
+  "±5%_N300": 169
+ }
+}

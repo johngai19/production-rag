@@ -1,0 +1,236 @@
+{
+ "counts": {
+  "whole": 240,
+  "section": 1056,
+  "parent_child": 1944,
+  "sentence_window": 1944
+ },
+ "lengths": {
+  "section_body": [
+   75.3,
+   105,
+   110,
+   816
+  ],
+  "sentence": [
+   29.2,
+   48,
+   54
+  ],
+  "window1": [
+   62.9,
+   93,
+   103
+  ],
+  "child_parent_ratio": 2.38
+ },
+ "summary": {
+  "section": {
+   "doc_R@1": 0.675,
+   "doc_MRR": 0.8375,
+   "unit_R@1": 0.5,
+   "unit_R@5": 0.7917,
+   "unit_MRR": 0.6525,
+   "by_type": {
+    "fact": {
+     "doc_MRR": 0.75,
+     "unit_MRR": 0.75,
+     "unit_R@5": 1.0
+    },
+    "fault": {
+     "doc_MRR": 0.85,
+     "unit_MRR": 0.1102,
+     "unit_R@5": 0.1667
+    },
+    "version": {
+     "doc_MRR": 1.0,
+     "unit_MRR": 1.0,
+     "unit_R@5": 1.0
+    }
+   }
+  },
+  "whole": {
+   "doc_R@1": 0.725,
+   "doc_MRR": 0.8625,
+   "unit_R@1": 0.725,
+   "unit_R@5": 1.0,
+   "unit_MRR": 0.8625,
+   "by_type": {
+    "fact": {
+     "doc_MRR": 0.9167,
+     "unit_MRR": 0.9167,
+     "unit_R@5": 1.0
+    },
+    "fault": {
+     "doc_MRR": 0.9167,
+     "unit_MRR": 0.9167,
+     "unit_R@5": 1.0
+    },
+    "version": {
+     "doc_MRR": 0.7,
+     "unit_MRR": 0.7,
+     "unit_R@5": 1.0
+    }
+   }
+  },
+  "parent_child": {
+   "doc_R@1": 0.675,
+   "doc_MRR": 0.8375,
+   "unit_R@1": 0.5,
+   "unit_R@5": 0.85,
+   "unit_MRR": 0.6592,
+   "by_type": {
+    "fact": {
+     "doc_MRR": 0.75,
+     "unit_MRR": 0.75,
+     "unit_R@5": 1.0
+    },
+    "fault": {
+     "doc_MRR": 0.85,
+     "unit_MRR": 0.137,
+     "unit_R@5": 0.4
+    },
+    "version": {
+     "doc_MRR": 1.0,
+     "unit_MRR": 1.0,
+     "unit_R@5": 1.0
+    }
+   }
+  },
+  "sentence_window": {
+   "doc_R@1": 0.65,
+   "doc_MRR": 0.7902,
+   "unit_R@1": 0.25,
+   "unit_R@5": 0.3083,
+   "unit_MRR": 0.3034,
+   "by_type": {
+    "fact": {
+     "doc_MRR": 0.7155,
+     "unit_MRR": 0.5534,
+     "unit_R@5": 0.5667
+    },
+    "fault": {
+     "doc_MRR": 0.85,
+     "unit_MRR": 0.0064,
+     "unit_R@5": 0.0
+    },
+    "version": {
+     "doc_MRR": 0.8799,
+     "unit_MRR": 0.1005,
+     "unit_R@5": 0.1
+    }
+   }
+  }
+ },
+ "paired_vs_section": {
+  "whole/doc": {
+   "mean_diff": 0.025,
+   "ci95_lo": -0.0292,
+   "ci95_hi": 0.0792,
+   "significant": false,
+   "wins_a": 24,
+   "wins_b": 18,
+   "ties": 78
+  },
+  "whole/unit": {
+   "mean_diff": 0.21,
+   "ci95_lo": 0.1292,
+   "ci95_hi": 0.2905,
+   "significant": true,
+   "wins_a": 50,
+   "wins_b": 18,
+   "ties": 52
+  },
+  "parent_child/doc": {
+   "mean_diff": 0.0,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.0,
+   "significant": false,
+   "wins_a": 0,
+   "wins_b": 0,
+   "ties": 120
+  },
+  "parent_child/unit": {
+   "mean_diff": 0.0067,
+   "ci95_lo": 0.0017,
+   "ci95_hi": 0.0136,
+   "significant": true,
+   "wins_a": 15,
+   "wins_b": 9,
+   "ties": 96
+  },
+  "sentence_window/doc": {
+   "mean_diff": -0.0473,
+   "ci95_lo": -0.0825,
+   "ci95_hi": -0.0164,
+   "significant": true,
+   "wins_a": 1,
+   "wins_b": 11,
+   "ties": 108
+  },
+  "sentence_window/unit": {
+   "mean_diff": -0.3491,
+   "ci95_lo": -0.4146,
+   "ci95_hi": -0.2866,
+   "significant": true,
+   "wins_a": 0,
+   "wins_b": 90,
+   "ties": 30
+  }
+ },
+ "section_unit_failures": {
+  "fact": {},
+  "fault": {
+   "6-10": 7,
+   "11-20": 10,
+   ">20": 8
+  },
+  "version": {}
+ },
+ "section_fault_failure_ranks": {
+  "min": 6,
+  "max": 53
+ },
+ "two_hop": {
+  "direct": {
+   "PRO-011": [
+    2,
+    [
+     "NOT-003",
+     "PRO-011",
+     "PRO-010"
+    ]
+   ],
+   "NOT-003": [
+    1,
+    [
+     "NOT-003",
+     "PRO-011",
+     "PRO-010"
+    ]
+   ]
+  },
+  "hop1": {
+   "PRO-011": [
+    1,
+    [
+     "PRO-011",
+     "PRO-010",
+     "PRO-012"
+    ]
+   ]
+  },
+  "entity": "地脚螺栓",
+  "hop2_query": "HY-K110 地脚螺栓紧固扭矩",
+  "hop2": {
+   "NOT-003": [
+    1,
+    [
+     "NOT-003",
+     "NOT-001",
+     "NOT-002"
+    ]
+   ]
+  }
+ }
+}

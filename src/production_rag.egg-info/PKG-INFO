@@ -1,0 +1,33 @@
+Metadata-Version: 2.4
+Name: production-rag
+Version: 2.0.0
+Summary: 《生产级 RAG 与检索工程》配套代码
+Requires-Python: >=3.12
+Requires-Dist: numpy>=2.2
+Requires-Dist: pymupdf>=2.3
+Requires-Dist: jieba>=0.42.1
+Requires-Dist: rank-bm25>=0.2.2
+Requires-Dist: sentence-transformers>=6.3.0
+Requires-Dist: FlagEmbedding>=1.4.2
+Requires-Dist: transformers>=5.27.1
+Requires-Dist: chromadb>=1.5.9
+Requires-Dist: qdrant-client>=1.21.0
+Requires-Dist: lancedb>=0.42.1
+Requires-Dist: openai>=3.76
+Requires-Dist: fastapi>=0.168
+Requires-Dist: uvicorn>=0.38
+Requires-Dist: httpx>=0.28
+Provides-Extra: parsing
+Requires-Dist: docling>=2.159.1; extra == "parsing"
+Requires-Dist: unstructured[docx]>=0.27.40; extra == "parsing"
+Requires-Dist: rapidocr>=3.10.1; extra == "parsing"
+Requires-Dist: onnxruntime; extra == "parsing"
+Requires-Dist: markitdown[docx,xlsx]>=0.1.10; extra == "parsing"
+Requires-Dist: openpyxl>=3.1.5; extra == "parsing"
+Requires-Dist: python-docx>=1.2.0; extra == "parsing"
+Requires-Dist: pillow; extra == "parsing"
+Provides-Extra: eval
+Requires-Dist: ragas>=0.4.4; extra == "eval"
+Requires-Dist: deepeval>=4.3.7; extra == "eval"
+Provides-Extra: dev
+Requires-Dist: pytest>=8; extra == "dev"

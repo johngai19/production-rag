@@ -1,0 +1,51 @@
+{
+ "collection_points": 10080,
+ "trials_per_mode": 200,
+ "user": {
+  "tenant": "华东",
+  "role": "dealer"
+ },
+ "query_rtt": {
+  "n": 200,
+  "p50_ms": 2.417,
+  "p95_ms": 3.148,
+  "max_ms": 5.52,
+  "min_ms": 2.063
+ },
+ "wait_true": {
+  "n": 200,
+  "ack": {
+   "n": 200,
+   "p50_ms": 3.606,
+   "p95_ms": 6.07,
+   "max_ms": 15.304,
+   "min_ms": 2.97
+  },
+  "first_query_after_ack_reflects": 200
+ },
+ "wait_false": {
+  "n": 200,
+  "ack": {
+   "n": 200,
+   "p50_ms": 1.39,
+   "p95_ms": 1.751,
+   "max_ms": 18.341,
+   "min_ms": 1.244
+  },
+  "first_query_after_ack_reflects": 200,
+  "effective_from_send": {
+   "n": 200,
+   "p50_ms": 3.844,
+   "p95_ms": 4.541,
+   "max_ms": 20.921,
+   "min_ms": 3.429
+  },
+  "polls_max": 1,
+  "timeouts_5s": 0
+ },
+ "loadavg_end": [
+  8.34130859375,
+  7.06884765625,
+  4.10986328125
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "samples": [
+  "正常",
+  "正常",
+  "正常",
+  "数值替换",
+  "无据添加"
+ ],
+ "model": "lfm3:1.7b",
+ "ragas": {
+  "scores": [
+   null,
+   0.0,
+   null,
+   0.0,
+   null
+  ],
+  "seconds": 183.1
+ },
+ "deepeval": {
+  "scores": [
+   null,
+   null,
+   1.0,
+   null,
+   null
+  ],
+  "reasons": [
+   "ValueError: Evaluation LLM outputted an invalid JSON. Please use a better evaluation model.",
+   "ValueError: Evaluation LLM outputted an invalid JSON. Please use a better evaluation model.",
+   "There are no contradictions listed; therefore the actual output aligns fully with the retrieval context and achieves a high faithfulness score of 1.00.",
+   "ValueError: Evaluation LLM outputted an invalid JSON. Please use a better evaluation model.",
+   "ValueError: Evaluation LLM outputted an invalid JSON. Please use a better evaluation model."
+  ],
+  "seconds": 790.1
+ }
+}

@@ -1,0 +1,7 @@
+{
+  "version": "1",
+  "levels": ["internal", "dealer"],
+  "by_doc_type": {"manual": "dealer", "procedure": "internal", "notice": "dealer"},
+  "description": "internal：仅厂商内部人员可见；dealer：内部人员与经销商可见。按文档类型统一判定，例外逐篇登记在 exceptions。",
+  "exceptions": {}
+}

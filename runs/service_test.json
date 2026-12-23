@@ -1,0 +1,172 @@
+{
+ "model": "BAAI/bge-small-zh-v1.5",
+ "build": {
+  "seconds": 65.03,
+  "n_docs": 40,
+  "n_chunks": 120,
+  "misses": 84
+ },
+ "baseline_top": [
+  "MAN-037",
+  "MAN-025",
+  "MAN-031"
+ ],
+ "crud": {
+  "post": {
+   "version": "v1",
+   "changed": true,
+   "stale": false,
+   "n_chunks": 1
+  },
+  "post_again": 409,
+  "health_after_post": {
+   "n_docs": 41,
+   "n_chunks": 121
+  },
+  "put": {
+   "version": "v1",
+   "changed": true,
+   "stale": false,
+   "n_chunks": 1
+  },
+  "put_misses": 1,
+  "search_after_put": {
+   "top": "TST-001",
+   "has_4800": true,
+   "has_4500": false
+  },
+  "put_same": {
+   "version": "v1",
+   "changed": false,
+   "stale": false,
+   "n_chunks": 1
+  },
+  "put_same_misses": 0,
+  "delete": {
+   "deleted": true,
+   "n_docs": 40,
+   "n_chunks": 120
+  },
+  "delete_again": 404,
+  "tst_in_top5_after_delete": false
+ },
+ "section_edit": {
+  "doc_id": "MAN-025",
+  "n_chunks": 3,
+  "misses": 1
+ },
+ "out_of_order": {
+  "v2": {
+   "version": "v1",
+   "changed": true,
+   "stale": false,
+   "n_chunks": 1
+  },
+  "v1_late": {
+   "version": "v1",
+   "changed": false,
+   "stale": true,
+   "n_chunks": 1
+  },
+  "text_now": true
+ },
+ "versions": {
+  "rebuild": {
+   "built": "v2",
+   "n_docs": 40,
+   "n_chunks": 120,
+   "current": "v1",
+   "hits_delta": 120,
+   "misses_delta": 0
+  },
+  "switch": {
+   "from": "v1",
+   "to": "v2"
+  },
+  "top_after_switch": [
+   "MAN-037",
+   "MAN-025",
+   "MAN-031"
+  ],
+  "rollback": {
+   "from": "v2",
+   "to": "v1"
+  },
+  "health_after_rollback": "v1"
+ },
+ "reconcile": {
+  "removed": "MAN-006",
+  "changed": "MAN-001",
+  "round1": {
+   "added": 0,
+   "modified": 1,
+   "deleted": 1
+  },
+  "round2": {
+   "added": 0,
+   "modified": 0,
+   "deleted": 0
+  },
+  "consistent": true
+ },
+ "cache_probe": {
+  "miss_s": 0.1664,
+  "hit_s": 8.1e-05
+ },
+ "drills": {
+  "bad_pointer": {
+   "health": "degraded",
+   "search": 503
+  },
+  "truncated_vectors": {
+   "health": "degraded",
+   "reason": "现行版本不可用：v1: vectors.npy 与出生记录中的哈希不符",
+   "search": 503,
+   "rollback": {
+    "from": "v1",
+    "to": "v2"
+   }
+  },
+  "after_rollback_search": 200,
+  "half_written_docs_json": {
+   "health": "degraded",
+   "reason": "现行版本不可用：v1: docs.json 与出生记录中的哈希不符"
+  },
+  "broken_cache": {
+   "health": "ok",
+   "cache_load_error": "JSONDecodeError",
+   "search": 200
+  },
+  "rebuild_on_empty_cache": {
+   "n_chunks": 120,
+   "hits_delta": 36,
+   "misses_delta": 84
+  },
+  "rebuild_again": {
+   "n_chunks": 120,
+   "hits_delta": 120,
+   "misses_delta": 0
+  }
+ },
+ "log_sample": [
+  {
+   "id": "cb702acb-5d49-4486-81e4-39610ffdd646",
+   "endpoint": "search",
+   "t": "16:54:34",
+   "version": "v1",
+   "docs": [
+    "MAN-037",
+    "MAN-031",
+    "MAN-025"
+   ],
+   "ms": 1285.5,
+   "cache_miss": 1
+  },
+  {
+   "id": "02bdfaa7-e379-4cc4-a33e-04bee36961d5",
+   "endpoint": "rebuild",
+   "t": "16:54:45",
+   "built": "v3"
+  }
+ ]
+}

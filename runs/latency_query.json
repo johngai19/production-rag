@@ -1,0 +1,1700 @@
+{
+ "model": "lfm3:1.7b",
+ "base_url": "http://127.0.0.1:11500/v1",
+ "temperature": 0.0,
+ "reasoning_effort": "none",
+ "machine": {
+  "cpu_count": 16,
+  "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.39"
+ },
+ "load1": {
+  "start": [
+   9.12890625,
+   7.0498046875,
+   4.9375
+  ],
+  "end": [
+   10.8359375,
+   10.08935546875,
+   7.638671875
+  ],
+  "median_during": 9.535,
+  "min_during": 8.0,
+  "max_during": 11.84
+ },
+ "wall_s": 658.6,
+ "summary": {
+  "改写": {
+   "n": 40,
+   "median_s": 2.15,
+   "p95_s": 3.07,
+   "mean_s": 2.28,
+   "max_s": 4.41,
+   "median_out_tokens": 42.0,
+   "median_out_chars": 48.0,
+   "s_per_out_token_median": 0.054
+  },
+  "扩展": {
+   "n": 40,
+   "median_s": 3.08,
+   "p95_s": 19.86,
+   "mean_s": 6.69,
+   "max_s": 20.12,
+   "median_out_tokens": 71.5,
+   "median_out_chars": 80.0,
+   "s_per_out_token_median": 0.043
+  },
+  "HyDE": {
+   "n": 40,
+   "median_s": 2.68,
+   "p95_s": 8.43,
+   "mean_s": 3.55,
+   "max_s": 11.67,
+   "median_out_tokens": 63.5,
+   "median_out_chars": 79.5,
+   "s_per_out_token_median": 0.042
+  },
+  "模型抽取": {
+   "n": 40,
+   "median_s": 1.72,
+   "p95_s": 1.98,
+   "mean_s": 1.7,
+   "max_s": 2.12,
+   "median_out_tokens": 26.5,
+   "median_out_chars": 65.5,
+   "s_per_out_token_median": 0.063
+  },
+  "分解": {
+   "n": 20,
+   "median_s": 3.45,
+   "p95_s": 8.23,
+   "mean_s": 4.49,
+   "max_s": 18.93,
+   "median_out_tokens": 78.0,
+   "median_out_chars": 123.0,
+   "s_per_out_token_median": 0.042
+  }
+ },
+ "records": [
+  {
+   "route": "改写",
+   "q": "HY-K75 的端盖螺栓紧固扭矩应为多少？",
+   "sec": 2.143,
+   "load1": 9.13,
+   "out_chars": 46,
+   "out_tokens": 43,
+   "in_tokens": 134
+  },
+  {
+   "route": "扩展",
+   "q": "HY-K75 的端盖螺栓紧固扭矩应为多少？",
+   "sec": 3.317,
+   "load1": 9.13,
+   "out_chars": 102,
+   "out_tokens": 85,
+   "in_tokens": 91
+  },
+  {
+   "route": "HyDE",
+   "q": "HY-K75 的端盖螺栓紧固扭矩应为多少？",
+   "sec": 2.68,
+   "load1": 9.04,
+   "out_chars": 72,
+   "out_tokens": 64,
+   "in_tokens": 76
+  },
+  {
+   "route": "模型抽取",
+   "q": "HY-K75 的端盖螺栓紧固扭矩应为多少？",
+   "sec": 1.513,
+   "load1": 8.87,
+   "out_chars": 64,
+   "out_tokens": 26,
+   "in_tokens": 127
+  },
+  {
+   "route": "分解",
+   "q": "HY-D200 与 HY-K110 的油气分离滤芯更换周期分别是多少？",
+   "sec": 1.834,
+   "load1": 8.87,
+   "out_chars": 51,
+   "out_tokens": 37,
+   "in_tokens": 99
+  },
+  {
+   "route": "扩展",
+   "q": "HY-K55 的油气分离滤芯更换周期是多少？",
+   "sec": 2.12,
+   "load1": 8.87,
+   "out_chars": 67,
+   "out_tokens": 50,
+   "in_tokens": 88
+  },
+  {
+   "route": "HyDE",
+   "q": "HY-K55 的油气分离滤芯更换周期是多少？",
+   "sec": 2.466,
+   "load1": 8.8,
+   "out_chars": 79,
+   "out_tokens": 61,
+   "in_tokens": 73
+  },
+  {
+   "route": "模型抽取",
+   "q": "HY-K55 的油气分离滤芯更换周期是多少？",
+   "sec": 1.484,
+   "load1": 8.8,
+   "out_chars": 64,
+   "out_tokens": 26,
+   "in_tokens": 124
+  },
+  {
+   "route": "改写",
+   "q": "HY-K55 的油气分离滤芯更换周期是多少？",
+   "sec": 2.076,
+   "load1": 8.8,
+   "out_chars": 49,
+   "out_tokens": 41,
+   "in_tokens": 131
+  },
+  {
+   "route": "分解",
+   "q": "HY-D132 与 HY-K75 的润滑油更换周期分别是多少？",
+   "sec": 1.333,
+   "load1": 8.18,
+   "out_chars": 42,
+   "out_tokens": 26,
+   "in_tokens": 96
+  },
+  {
+   "route": "HyDE",
+   "q": "HY-D90 的空气滤芯清洁周期是多少？",
+   "sec": 2.641,
+   "load1": 8.18,
+   "out_chars": 83,
+   "out_tokens": 66,
+   "in_tokens": 70
+  },
+  {
+   "route": "模型抽取",
+   "q": "HY-D90 的空气滤芯清洁周期是多少？",
+   "sec": 1.524,
+   "load1": 8.0,
+   "out_chars": 64,
+   "out_tokens": 26,
+   "in_tokens": 121
+  },
+  {
+   "route": "改写",
+   "q": "HY-D90 的空气滤芯清洁周期是多少？",
+   "sec": 1.928,
+   "load1": 8.0,
+   "out_chars": 40,
+   "out_tokens": 33,
+   "in_tokens": 128
+  },
+  {
+   "route": "扩展",
+   "q": "HY-D90 的空气滤芯清洁周期是多少？",
+   "sec": 2.15,
+   "load1": 8.0,
+   "out_chars": 67,
+   "out_tokens": 47,
+   "in_tokens": 85
+  },
+  {
+   "route": "分解",
+   "q": "HY-K55 与 HY-D132 的空气滤芯清洁周期分别是多少？",
+   "sec": 8.232,
+   "load1": 8.0,
+   "out_chars": 337,
+   "out_tokens": 217,
+   "in_tokens": 96
+  },
+  {
+   "route": "模型抽取",
+   "q": "HY-D90 的联轴器螺栓紧固扭矩应为多少？",
+   "sec": 1.498,
+   "load1": 8.08,
+   "out_chars": 64,
+   "out_tokens": 26,
+   "in_tokens": 128
+  },
+  {
+   "route": "改写",
+   "q": "HY-D90 的联轴器螺栓紧固扭矩应为多少？",
+   "sec": 1.783,
+   "load1": 8.08,
+   "out_chars": 34,
+   "out_tokens": 32,
+   "in_tokens": 135
+  },
+  {
+   "route": "扩展",
+   "q": "HY-D90 的联轴器螺栓紧固扭矩应为多少？",
+   "sec": 2.917,
+   "load1": 8.08,
+   "out_chars": 80,
+   "out_tokens": 72,
+   "in_tokens": 92
+  },
+  {
+   "route": "HyDE",
+   "q": "HY-D90 的联轴器螺栓紧固扭矩应为多少？",
+   "sec": 1.814,
+   "load1": 8.07,
+   "out_chars": 53,
+   "out_tokens": 42,
+   "in_tokens": 77
+  },
+  {
+   "route": "分解",
+   "q": "HY-D200 与 HY-B200 的润滑油更换周期分别是多少？",
+   "sec": 5.798,
+   "load1": 8.07,
+   "out_chars": 234,
+   "out_tokens": 154,
+   "in_tokens": 96
+  },
+  {
+   "route": "改写",
+   "q": "HY-K110 的冷却液更换周期是多少？",
+   "sec": 2.317,
+   "load1": 8.06,
+   "out_chars": 56,
+   "out_tokens": 48,
+   "in_tokens": 128
+  },
+  {
+   "route": "扩展",
+   "q": "HY-K110 的冷却液更换周期是多少？",
+   "sec": 2.269,
+   "load1": 8.06,
+   "out_chars": 84,
+   "out_tokens": 53,
+   "in_tokens": 85
+  },
+  {
+   "route": "HyDE",
+   "q": "HY-K110 的冷却液更换周期是多少？",
+   "sec": 4.588,
+   "load1": 8.06,
+   "out_chars": 162,
+   "out_tokens": 116,
+   "in_tokens": 70
+  },
+  {
+   "route": "模型抽取",
+   "q": "HY-K110 的冷却液更换周期是多少？",
+   "sec": 1.477,
+   "load1": 8.38,
+   "out_chars": 65,
+   "out_tokens": 26,
+   "in_tokens": 121
+  },
+  {
+   "route": "分解",
+   "q": "HY-D132 与 HY-D200 的油气分离滤芯更换周期分别是多少？",
+   "sec": 5.884,
+   "load1": 8.38,
+   "out_chars": 227,
+   "out_tokens": 148,
+   "in_tokens": 99
+  },
+  {
+   "route": "扩展",
+   "q": "HY-D132 的端盖螺栓紧固扭矩应为多少？",
+   "sec": 3.351,
+   "load1": 8.32,
+   "out_chars": 103,
+   "out_tokens": 85,
+   "in_tokens": 91
+  },
+  {
+   "route": "HyDE",
+   "q": "HY-D132 的端盖螺栓紧固扭矩应为多少？",
+   "sec": 2.2,
+   "load1": 8.32,
+   "out_chars": 64,
+   "out_tokens": 54,
+   "in_tokens": 76
+  },
+  {
+   "route": "模型抽取",
+   "q": "HY-D132 的端盖螺栓紧固扭矩应为多少？",
+   "sec": 1.513,
+   "load1": 8.29,
+   "out_chars": 65,
+   "out_tokens": 26,
+   "in_tokens": 127
+  },
+  {
+   "route": "改写",
+   "q": "HY-D132 的端盖螺栓紧固扭矩应为多少？",
+   "sec": 1.687,
+   "load1": 8.29,
+   "out_chars": 35,
+   "out_tokens": 31,
+   "in_tokens": 134
+  },
+  {
+   "route": "分解",
+   "q": "HY-K110 与 HY-B200 的皮带张紧检查周期分别是多少？",
+   "sec": 1.553,
+   "load1": 8.29,
+   "out_chars": 49,
+   "out_tokens": 31,
+   "in_tokens": 96
+  },
+  {
+   "route": "HyDE",
+   "q": "HY-D200 的油气分离滤芯更换周期是多少？",
+   "sec": 2.598,
+   "load1": 8.27,
+   "out_chars": 88,
+   "out_tokens": 65,
+   "in_tokens": 73
+  },
+  {
+   "route": "模型抽取",
+   "q": "HY-D200 的油气分离滤芯更换周期是多少？",
+   "sec": 1.513,
+   "load1": 8.27,
+   "out_chars": 65,
+   "out_tokens": 26,
+   "in_tokens": 124
+  },
+  {
+   "route": "改写",
+   "q": "HY-D200 的油气分离滤芯更换周期是多少？",
+   "sec": 2.07,
+   "load1": 8.27,
+   "out_chars": 51,
+   "out_tokens": 43,
+   "in_tokens": 131
+  },
+  {
+   "route": "扩展",
+   "q": "HY-D200 的油气分离滤芯更换周期是多少？",
+   "sec": 2.63,
+   "load1": 8.25,
+   "out_chars": 91,
+   "out_tokens": 62,
+   "in_tokens": 88
+  },
+  {
+   "route": "分解",
+   "q": "HY-K110 与 HY-D90 的绝缘电阻复测周期分别是多少？",
+   "sec": 4.968,
+   "load1": 8.25,
+   "out_chars": 188,
+   "out_tokens": 125,
+   "in_tokens": 97
+  },
+  {
+   "route": "模型抽取",
+   "q": "HY-K55 的联轴器螺栓紧固扭矩应为多少？",
+   "sec": 1.535,
+   "load1": 8.39,
+   "out_chars": 64,
+   "out_tokens": 26,
+   "in_tokens": 128
+  },
+  {
+   "route": "改写",
+   "q": "HY-K55 的联轴器螺栓紧固扭矩应为多少？",
+   "sec": 2.163,
+   "load1": 8.36,
+   "out_chars": 47,
+   "out_tokens": 44,
+   "in_tokens": 135
+  },
+  {
+   "route": "扩展",
+   "q": "HY-K55 的联轴器螺栓紧固扭矩应为多少？",
+   "sec": 2.868,
+   "load1": 8.36,
+   "out_chars": 80,
+   "out_tokens": 71,
+   "in_tokens": 92
+  },
+  {
+   "route": "HyDE",
+   "q": "HY-K55 的联轴器螺栓紧固扭矩应为多少？",
+   "sec": 2.755,
+   "load1": 8.41,
+   "out_chars": 76,
+   "out_tokens": 66,
+   "in_tokens": 77
+  },
+  {
+   "route": "分解",
+   "q": "HY-K55 与 HY-K75 的绝缘电阻复测周期分别是多少？",
+   "sec": 6.314,
+   "load1": 8.41,
+   "out_chars": 263,
+   "out_tokens": 167,
+   "in_tokens": 97
+  },
+  {
+   "route": "改写",
+   "q": "HY-D200 的联轴器螺栓紧固扭矩应为多少？",
+   "sec": 2.011,
+   "load1": 8.38,
+   "out_chars": 35,
+   "out_tokens": 32,
+   "in_tokens": 135
+  },
+  {
+   "route": "扩展",
+   "q": "HY-D200 的联轴器螺栓紧固扭矩应为多少？",
+   "sec": 2.911,
+   "load1": 8.51,
+   "out_chars": 81,
+   "out_tokens": 71,
+   "in_tokens": 92
+  },
+  {
+   "route": "HyDE",
+   "q": "HY-D200 的联轴器螺栓紧固扭矩应为多少？",
+   "sec": 2.167,
+   "load1": 8.51,
+   "out_chars": 62,
+   "out_tokens": 50,
+   "in_tokens": 77
+  },
+  {
+   "route": "模型抽取",
+   "q": "HY-D200 的联轴器螺栓紧固扭矩应为多少？",
+   "sec": 1.705,
+   "load1": 8.63,
+   "out_chars": 65,
+   "out_tokens": 26,
+   "in_tokens": 128
+  },
+  {
+   "route": "分解",
+   "q": "HY-K55 与 HY-B350 的油气分离滤芯更换周期分别是多少？",
+   "sec": 1.837,
+   "load1": 8.63,
+   "out_chars": 44,
+   "out_tokens": 34,
+   "in_tokens": 99
+  },
+  {
+   "route": "扩展",
+   "q": "HY-K75 的皮带张紧检查周期是多少？",
+   "sec": 2.536,
+   "load1": 8.74,
+   "out_chars": 82,
+   "out_tokens": 56,
+   "in_tokens": 85
+  },
+  {
+   "route": "HyDE",
+   "q": "HY-K75 的皮带张紧检查周期是多少？",
+   "sec": 1.963,
+   "load1": 8.74,
+   "out_chars": 53,
+   "out_tokens": 38,
+   "in_tokens": 70
+  },
+  {
+   "route": "模型抽取",
+   "q": "HY-K75 的皮带张紧检查周期是多少？",
+   "sec": 1.801,
+   "load1": 8.74,
+   "out_chars": 64,
+   "out_tokens": 26,
+   "in_tokens": 121
+  },
+  {
+   "route": "改写",
+   "q": "HY-K75 的皮带张紧检查周期是多少？",
+   "sec": 2.187,
+   "load1": 9.32,
+   "out_chars": 43,
+   "out_tokens": 34,
+   "in_tokens": 128
+  },
+  {
+   "route": "分解",
+   "q": "HY-B350 与 HY-D132 的冷却液更换周期分别是多少？",
+   "sec": 3.484,
+   "load1": 9.32,
+   "out_chars": 122,
+   "out_tokens": 78,
+   "in_tokens": 96
+  },
+  {
+   "route": "HyDE",
+   "q": "HY-B350 的地脚螺栓紧固扭矩应为多少？",
+   "sec": 2.453,
+   "load1": 9.53,
+   "out_chars": 72,
+   "out_tokens": 58,
+   "in_tokens": 76
+  },
+  {
+   "route": "模型抽取",
+   "q": "HY-B350 的地脚螺栓紧固扭矩应为多少？",
+   "sec": 1.733,
+   "load1": 9.53,
+   "out_chars": 65,
+   "out_tokens": 26,
+   "in_tokens": 127
+  },
+  {
+   "route": "改写",
+   "q": "HY-B350 的地脚螺栓紧固扭矩应为多少？",
+   "sec": 2.657,
+   "load1": 9.57,
+   "out_chars": 48,
+   "out_tokens": 45,
+   "in_tokens": 134
+  },
+  {
+   "route": "扩展",
+   "q": "HY-B350 的地脚螺栓紧固扭矩应为多少？",
+   "sec": 2.488,
+   "load1": 9.57,
+   "out_chars": 64,
+   "out_tokens": 55,
+   "in_tokens": 91
+  },
+  {
+   "route": "分解",
+   "q": "HY-D90 与 HY-D200 的空气滤芯清洁周期分别是多少？",
+   "sec": 2.886,
+   "load1": 9.6,
+   "out_chars": 98,
+   "out_tokens": 65,
+   "in_tokens": 96
+  },
+  {
+   "route": "模型抽取",
+   "q": "HY-D132 的联轴器螺栓紧固扭矩应为多少？",
+   "sec": 1.679,
+   "load1": 9.6,
+   "out_chars": 65,
+   "out_tokens": 26,
+   "in_tokens": 128
+  },
+  {
+   "route": "改写",
+   "q": "HY-D132 的联轴器螺栓紧固扭矩应为多少？",
+   "sec": 1.961,
+   "load1": 9.56,
+   "out_chars": 35,
+   "out_tokens": 32,
+   "in_tokens": 135
+  },
+  {
+   "route": "扩展",
+   "q": "HY-D132 的联轴器螺栓紧固扭矩应为多少？",
+   "sec": 3.327,
+   "load1": 9.56,
+   "out_chars": 83,
+   "out_tokens": 72,
+   "in_tokens": 92
+  },
+  {
+   "route": "HyDE",
+   "q": "HY-D132 的联轴器螺栓紧固扭矩应为多少？",
+   "sec": 2.787,
+   "load1": 9.59,
+   "out_chars": 80,
+   "out_tokens": 66,
+   "in_tokens": 77
+  },
+  {
+   "route": "分解",
+   "q": "HY-D132 与 HY-K110 的皮带张紧检查周期分别是多少？",
+   "sec": 3.66,
+   "load1": 9.59,
+   "out_chars": 143,
+   "out_tokens": 87,
+   "in_tokens": 96
+  },
+  {
+   "route": "改写",
+   "q": "HY-D200 的空气滤芯清洁周期是多少？",
+   "sec": 2.63,
+   "load1": 9.54,
+   "out_chars": 66,
+   "out_tokens": 54,
+   "in_tokens": 128
+  },
+  {
+   "route": "扩展",
+   "q": "HY-D200 的空气滤芯清洁周期是多少？",
+   "sec": 2.141,
+   "load1": 9.5,
+   "out_chars": 68,
+   "out_tokens": 46,
+   "in_tokens": 85
+  },
+  {
+   "route": "HyDE",
+   "q": "HY-D200 的空气滤芯清洁周期是多少？",
+   "sec": 2.556,
+   "load1": 9.5,
+   "out_chars": 88,
+   "out_tokens": 61,
+   "in_tokens": 70
+  },
+  {
+   "route": "模型抽取",
+   "q": "HY-D200 的空气滤芯清洁周期是多少？",
+   "sec": 1.657,
+   "load1": 9.54,
+   "out_chars": 65,
+   "out_tokens": 26,
+   "in_tokens": 121
+  },
+  {
+   "route": "分解",
+   "q": "HY-K75 与 HY-K55 的润滑油更换周期分别是多少？",
+   "sec": 3.314,
+   "load1": 9.54,
+   "out_chars": 114,
+   "out_tokens": 78,
+   "in_tokens": 96
+  },
+  {
+   "route": "扩展",
+   "q": "HY-K110 的油气分离滤芯更换周期是多少？",
+   "sec": 2.307,
+   "load1": 9.66,
+   "out_chars": 70,
+   "out_tokens": 51,
+   "in_tokens": 88
+  },
+  {
+   "route": "HyDE",
+   "q": "HY-K110 的油气分离滤芯更换周期是多少？",
+   "sec": 2.69,
+   "load1": 9.66,
+   "out_chars": 84,
+   "out_tokens": 67,
+   "in_tokens": 73
+  },
+  {
+   "route": "模型抽取",
+   "q": "HY-K110 的油气分离滤芯更换周期是多少？",
+   "sec": 1.467,
+   "load1": 9.52,
+   "out_chars": 65,
+   "out_tokens": 26,
+   "in_tokens": 124
+  },
+  {
+   "route": "改写",
+   "q": "HY-K110 的油气分离滤芯更换周期是多少？",
+   "sec": 2.06,
+   "load1": 9.52,
+   "out_chars": 52,
+   "out_tokens": 43,
+   "in_tokens": 131
+  },
+  {
+   "route": "分解",
+   "q": "HY-D132 与 HY-B200 的油气分离滤芯更换周期分别是多少？",
+   "sec": 5.844,
+   "load1": 9.52,
+   "out_chars": 235,
+   "out_tokens": 155,
+   "in_tokens": 99
+  },
+  {
+   "route": "HyDE",
+   "q": "HY-K55 的空气滤芯清洁周期是多少？",
+   "sec": 3.156,
+   "load1": 9.48,
+   "out_chars": 111,
+   "out_tokens": 84,
+   "in_tokens": 70
+  },
+  {
+   "route": "模型抽取",
+   "q": "HY-K55 的空气滤芯清洁周期是多少？",
+   "sec": 1.576,
+   "load1": 9.36,
+   "out_chars": 64,
+   "out_tokens": 26,
+   "in_tokens": 121
+  },
+  {
+   "route": "改写",
+   "q": "HY-K55 的空气滤芯清洁周期是多少？",
+   "sec": 2.065,
+   "load1": 9.36,
+   "out_chars": 49,
+   "out_tokens": 43,
+   "in_tokens": 128
+  },
+  {
+   "route": "扩展",
+   "q": "HY-K55 的空气滤芯清洁周期是多少？",
+   "sec": 1.967,
+   "load1": 9.41,
+   "out_chars": 67,
+   "out_tokens": 47,
+   "in_tokens": 85
+  },
+  {
+   "route": "分解",
+   "q": "HY-D90 与 HY-B350 的润滑油更换周期分别是多少？",
+   "sec": 3.86,
+   "load1": 9.41,
+   "out_chars": 156,
+   "out_tokens": 98,
+   "in_tokens": 96
+  },
+  {
+   "route": "模型抽取",
+   "q": "HY-B200 的联轴器螺栓紧固扭矩应为多少？",
+   "sec": 1.64,
+   "load1": 9.46,
+   "out_chars": 65,
+   "out_tokens": 26,
+   "in_tokens": 128
+  },
+  {
+   "route": "改写",
+   "q": "HY-B200 的联轴器螺栓紧固扭矩应为多少？",
+   "sec": 2.353,
+   "load1": 9.46,
+   "out_chars": 45,
+   "out_tokens": 41,
+   "in_tokens": 135
+  },
+  {
+   "route": "扩展",
+   "q": "HY-B200 的联轴器螺栓紧固扭矩应为多少？",
+   "sec": 3.147,
+   "load1": 9.5,
+   "out_chars": 80,
+   "out_tokens": 69,
+   "in_tokens": 92
+  },
+  {
+   "route": "HyDE",
+   "q": "HY-B200 的联轴器螺栓紧固扭矩应为多少？",
+   "sec": 2.242,
+   "load1": 9.5,
+   "out_chars": 59,
+   "out_tokens": 49,
+   "in_tokens": 77
+  },
+  {
+   "route": "分解",
+   "q": "HY-D200 与 HY-D90 的皮带张紧检查周期分别是多少？",
+   "sec": 1.723,
+   "load1": 9.46,
+   "out_chars": 46,
+   "out_tokens": 31,
+   "in_tokens": 96
+  },
+  {
+   "route": "改写",
+   "q": "HY-D200 的法兰螺栓紧固扭矩应为多少？",
+   "sec": 2.579,
+   "load1": 9.46,
+   "out_chars": 55,
+   "out_tokens": 44,
+   "in_tokens": 134
+  },
+  {
+   "route": "扩展",
+   "q": "HY-D200 的法兰螺栓紧固扭矩应为多少？",
+   "sec": 2.987,
+   "load1": 9.51,
+   "out_chars": 78,
+   "out_tokens": 67,
+   "in_tokens": 91
+  },
+  {
+   "route": "HyDE",
+   "q": "HY-D200 的法兰螺栓紧固扭矩应为多少？",
+   "sec": 3.157,
+   "load1": 9.51,
+   "out_chars": 97,
+   "out_tokens": 75,
+   "in_tokens": 76
+  },
+  {
+   "route": "模型抽取",
+   "q": "HY-D200 的法兰螺栓紧固扭矩应为多少？",
+   "sec": 1.606,
+   "load1": 9.47,
+   "out_chars": 65,
+   "out_tokens": 26,
+   "in_tokens": 127
+  },
+  {
+   "route": "分解",
+   "q": "HY-B500 与 HY-D90 的空气滤芯清洁周期分别是多少？",
+   "sec": 3.292,
+   "load1": 9.47,
+   "out_chars": 123,
+   "out_tokens": 78,
+   "in_tokens": 96
+  },
+  {
+   "route": "扩展",
+   "q": "HY-B500 的地脚螺栓紧固扭矩应为多少？",
+   "sec": 3.01,
+   "load1": 9.43,
+   "out_chars": 80,
+   "out_tokens": 68,
+   "in_tokens": 91
+  },
+  {
+   "route": "HyDE",
+   "q": "HY-B500 的地脚螺栓紧固扭矩应为多少？",
+   "sec": 2.683,
+   "load1": 9.43,
+   "out_chars": 77,
+   "out_tokens": 63,
+   "in_tokens": 76
+  },
+  {
+   "route": "模型抽取",
+   "q": "HY-B500 的地脚螺栓紧固扭矩应为多少？",
+   "sec": 1.626,
+   "load1": 9.39,
+   "out_chars": 65,
+   "out_tokens": 26,
+   "in_tokens": 127
+  },
+  {
+   "route": "改写",
+   "q": "HY-B500 的地脚螺栓紧固扭矩应为多少？",
+   "sec": 2.495,
+   "load1": 9.39,
+   "out_chars": 55,
+   "out_tokens": 47,
+   "in_tokens": 134
+  },
+  {
+   "route": "分解",
+   "q": "HY-B200 与 HY-B500 的空气滤芯清洁周期分别是多少？",
+   "sec": 1.655,
+   "load1": 9.36,
+   "out_chars": 47,
+   "out_tokens": 31,
+   "in_tokens": 96
+  },
+  {
+   "route": "HyDE",
+   "q": "HY-K55 的法兰螺栓紧固扭矩应为多少？",
+   "sec": 2.634,
+   "load1": 9.36,
+   "out_chars": 70,
+   "out_tokens": 59,
+   "in_tokens": 76
+  },
+  {
+   "route": "模型抽取",
+   "q": "HY-K55 的法兰螺栓紧固扭矩应为多少？",
+   "sec": 1.73,
+   "load1": 9.33,
+   "out_chars": 64,
+   "out_tokens": 26,
+   "in_tokens": 127
+  },
+  {
+   "route": "改写",
+   "q": "HY-K55 的法兰螺栓紧固扭矩应为多少？",
+   "sec": 2.293,
+   "load1": 9.33,
+   "out_chars": 48,
+   "out_tokens": 40,
+   "in_tokens": 134
+  },
+  {
+   "route": "扩展",
+   "q": "HY-K55 的法兰螺栓紧固扭矩应为多少？",
+   "sec": 3.014,
+   "load1": 9.31,
+   "out_chars": 74,
+   "out_tokens": 67,
+   "in_tokens": 91
+  },
+  {
+   "route": "分解",
+   "q": "HY-K55 与 HY-B350 的绝缘电阻复测周期分别是多少？",
+   "sec": 18.931,
+   "load1": 9.31,
+   "out_chars": 757,
+   "out_tokens": 512,
+   "in_tokens": 97
+  },
+  {
+   "route": "模型抽取",
+   "q": "HY-B500 的法兰螺栓紧固扭矩应为多少？",
+   "sec": 1.612,
+   "load1": 9.27,
+   "out_chars": 65,
+   "out_tokens": 26,
+   "in_tokens": 127
+  },
+  {
+   "route": "改写",
+   "q": "HY-B500 的法兰螺栓紧固扭矩应为多少？",
+   "sec": 2.168,
+   "load1": 9.27,
+   "out_chars": 49,
+   "out_tokens": 40,
+   "in_tokens": 134
+  },
+  {
+   "route": "扩展",
+   "q": "HY-B500 的法兰螺栓紧固扭矩应为多少？",
+   "sec": 2.976,
+   "load1": 9.25,
+   "out_chars": 78,
+   "out_tokens": 67,
+   "in_tokens": 91
+  },
+  {
+   "route": "HyDE",
+   "q": "HY-B500 的法兰螺栓紧固扭矩应为多少？",
+   "sec": 2.735,
+   "load1": 9.25,
+   "out_chars": 72,
+   "out_tokens": 61,
+   "in_tokens": 76
+  },
+  {
+   "route": "分解",
+   "q": "HY-K110 与 HY-B500 的空气滤芯清洁周期分别是多少？",
+   "sec": 3.414,
+   "load1": 9.31,
+   "out_chars": 123,
+   "out_tokens": 76,
+   "in_tokens": 96
+  },
+  {
+   "route": "改写",
+   "q": "HY-B200 报故障码 EB07（异常噪声）应如何处理？",
+   "sec": 3.096,
+   "load1": 9.31,
+   "out_chars": 75,
+   "out_tokens": 60,
+   "in_tokens": 135
+  },
+  {
+   "route": "扩展",
+   "q": "HY-B200 报故障码 EB07（异常噪声）应如何处理？",
+   "sec": 2.971,
+   "load1": 9.28,
+   "out_chars": 110,
+   "out_tokens": 69,
+   "in_tokens": 92
+  },
+  {
+   "route": "HyDE",
+   "q": "HY-B200 报故障码 EB07（异常噪声）应如何处理？",
+   "sec": 11.667,
+   "load1": 9.26,
+   "out_chars": 425,
+   "out_tokens": 307,
+   "in_tokens": 77
+  },
+  {
+   "route": "模型抽取",
+   "q": "HY-B200 报故障码 EB07（异常噪声）应如何处理？",
+   "sec": 1.74,
+   "load1": 10.55,
+   "out_chars": 68,
+   "out_tokens": 27,
+   "in_tokens": 128
+  },
+  {
+   "route": "扩展",
+   "q": "HY-B500 报故障码 EB06（压力建立缓慢）应如何处理？",
+   "sec": 3.114,
+   "load1": 10.55,
+   "out_chars": 121,
+   "out_tokens": 72,
+   "in_tokens": 92
+  },
+  {
+   "route": "HyDE",
+   "q": "HY-B500 报故障码 EB06（压力建立缓慢）应如何处理？",
+   "sec": 4.685,
+   "load1": 10.51,
+   "out_chars": 141,
+   "out_tokens": 113,
+   "in_tokens": 77
+  },
+  {
+   "route": "模型抽取",
+   "q": "HY-B500 报故障码 EB06（压力建立缓慢）应如何处理？",
+   "sec": 1.757,
+   "load1": 10.55,
+   "out_chars": 68,
+   "out_tokens": 27,
+   "in_tokens": 128
+  },
+  {
+   "route": "改写",
+   "q": "HY-B500 报故障码 EB06（压力建立缓慢）应如何处理？",
+   "sec": 2.773,
+   "load1": 10.55,
+   "out_chars": 70,
+   "out_tokens": 57,
+   "in_tokens": 135
+  },
+  {
+   "route": "HyDE",
+   "q": "HY-B350 报故障码 EB01（排气温度过高）应如何处理？",
+   "sec": 8.381,
+   "load1": 10.42,
+   "out_chars": 302,
+   "out_tokens": 215,
+   "in_tokens": 78
+  },
+  {
+   "route": "模型抽取",
+   "q": "HY-B350 报故障码 EB01（排气温度过高）应如何处理？",
+   "sec": 1.719,
+   "load1": 10.67,
+   "out_chars": 68,
+   "out_tokens": 27,
+   "in_tokens": 129
+  },
+  {
+   "route": "改写",
+   "q": "HY-B350 报故障码 EB01（排气温度过高）应如何处理？",
+   "sec": 3.072,
+   "load1": 10.67,
+   "out_chars": 77,
+   "out_tokens": 62,
+   "in_tokens": 136
+  },
+  {
+   "route": "扩展",
+   "q": "HY-B350 报故障码 EB01（排气温度过高）应如何处理？",
+   "sec": 2.961,
+   "load1": 10.67,
+   "out_chars": 104,
+   "out_tokens": 69,
+   "in_tokens": 93
+  },
+  {
+   "route": "模型抽取",
+   "q": "HY-D200 报故障码 ED02（启动电流超限）应如何处理？",
+   "sec": 1.711,
+   "load1": 10.62,
+   "out_chars": 68,
+   "out_tokens": 27,
+   "in_tokens": 129
+  },
+  {
+   "route": "改写",
+   "q": "HY-D200 报故障码 ED02（启动电流超限）应如何处理？",
+   "sec": 2.723,
+   "load1": 10.62,
+   "out_chars": 66,
+   "out_tokens": 54,
+   "in_tokens": 136
+  },
+  {
+   "route": "扩展",
+   "q": "HY-D200 报故障码 ED02（启动电流超限）应如何处理？",
+   "sec": 3.352,
+   "load1": 10.49,
+   "out_chars": 116,
+   "out_tokens": 73,
+   "in_tokens": 93
+  },
+  {
+   "route": "HyDE",
+   "q": "HY-D200 报故障码 ED02（启动电流超限）应如何处理？",
+   "sec": 8.43,
+   "load1": 10.53,
+   "out_chars": 322,
+   "out_tokens": 225,
+   "in_tokens": 78
+  },
+  {
+   "route": "改写",
+   "q": "HY-D200 报故障码 ED05（通讯中断）应如何处理？",
+   "sec": 4.406,
+   "load1": 10.41,
+   "out_chars": 135,
+   "out_tokens": 103,
+   "in_tokens": 135
+  },
+  {
+   "route": "扩展",
+   "q": "HY-D200 报故障码 ED05（通讯中断）应如何处理？",
+   "sec": 3.127,
+   "load1": 10.29,
+   "out_chars": 115,
+   "out_tokens": 73,
+   "in_tokens": 92
+  },
+  {
+   "route": "HyDE",
+   "q": "HY-D200 报故障码 ED05（通讯中断）应如何处理？",
+   "sec": 7.062,
+   "load1": 10.19,
+   "out_chars": 259,
+   "out_tokens": 189,
+   "in_tokens": 77
+  },
+  {
+   "route": "模型抽取",
+   "q": "HY-D200 报故障码 ED05（通讯中断）应如何处理？",
+   "sec": 1.531,
+   "load1": 10.33,
+   "out_chars": 68,
+   "out_tokens": 27,
+   "in_tokens": 128
+  },
+  {
+   "route": "扩展",
+   "q": "HY-B200 报故障码 EB05（通讯中断）应如何处理？",
+   "sec": 3.053,
+   "load1": 10.15,
+   "out_chars": 114,
+   "out_tokens": 78,
+   "in_tokens": 92
+  },
+  {
+   "route": "HyDE",
+   "q": "HY-B200 报故障码 EB05（通讯中断）应如何处理？",
+   "sec": 4.393,
+   "load1": 10.15,
+   "out_chars": 152,
+   "out_tokens": 114,
+   "in_tokens": 77
+  },
+  {
+   "route": "模型抽取",
+   "q": "HY-B200 报故障码 EB05（通讯中断）应如何处理？",
+   "sec": 1.57,
+   "load1": 10.14,
+   "out_chars": 68,
+   "out_tokens": 27,
+   "in_tokens": 128
+  },
+  {
+   "route": "改写",
+   "q": "HY-B200 报故障码 EB05（通讯中断）应如何处理？",
+   "sec": 2.247,
+   "load1": 10.14,
+   "out_chars": 65,
+   "out_tokens": 48,
+   "in_tokens": 135
+  },
+  {
+   "route": "HyDE",
+   "q": "HY-K75 报故障码 EK05（通讯中断）应如何处理？",
+   "sec": 8.675,
+   "load1": 9.96,
+   "out_chars": 350,
+   "out_tokens": 239,
+   "in_tokens": 78
+  },
+  {
+   "route": "模型抽取",
+   "q": "HY-K75 报故障码 EK05（通讯中断）应如何处理？",
+   "sec": 1.733,
+   "load1": 9.9,
+   "out_chars": 67,
+   "out_tokens": 27,
+   "in_tokens": 129
+  },
+  {
+   "route": "改写",
+   "q": "HY-K75 报故障码 EK05（通讯中断）应如何处理？",
+   "sec": 2.793,
+   "load1": 9.9,
+   "out_chars": 65,
+   "out_tokens": 56,
+   "in_tokens": 136
+  },
+  {
+   "route": "扩展",
+   "q": "HY-K75 报故障码 EK05（通讯中断）应如何处理？",
+   "sec": 2.972,
+   "load1": 9.9,
+   "out_chars": 99,
+   "out_tokens": 68,
+   "in_tokens": 93
+  },
+  {
+   "route": "模型抽取",
+   "q": "HY-D132 报故障码 ED06（压力建立缓慢）应如何处理？",
+   "sec": 1.724,
+   "load1": 9.83,
+   "out_chars": 68,
+   "out_tokens": 27,
+   "in_tokens": 128
+  },
+  {
+   "route": "改写",
+   "q": "HY-D132 报故障码 ED06（压力建立缓慢）应如何处理？",
+   "sec": 2.495,
+   "load1": 9.83,
+   "out_chars": 63,
+   "out_tokens": 47,
+   "in_tokens": 135
+  },
+  {
+   "route": "扩展",
+   "q": "HY-D132 报故障码 ED06（压力建立缓慢）应如何处理？",
+   "sec": 3.246,
+   "load1": 9.84,
+   "out_chars": 114,
+   "out_tokens": 70,
+   "in_tokens": 92
+  },
+  {
+   "route": "HyDE",
+   "q": "HY-D132 报故障码 ED06（压力建立缓慢）应如何处理？",
+   "sec": 5.123,
+   "load1": 9.86,
+   "out_chars": 168,
+   "out_tokens": 127,
+   "in_tokens": 77
+  },
+  {
+   "route": "改写",
+   "q": "HY-K75 报故障码 EK06（压力建立缓慢）应如何处理？",
+   "sec": 2.968,
+   "load1": 9.79,
+   "out_chars": 71,
+   "out_tokens": 59,
+   "in_tokens": 136
+  },
+  {
+   "route": "扩展",
+   "q": "HY-K75 报故障码 EK06（压力建立缓慢）应如何处理？",
+   "sec": 3.247,
+   "load1": 9.79,
+   "out_chars": 109,
+   "out_tokens": 74,
+   "in_tokens": 93
+  },
+  {
+   "route": "HyDE",
+   "q": "HY-K75 报故障码 EK06（压力建立缓慢）应如何处理？",
+   "sec": 5.211,
+   "load1": 10.45,
+   "out_chars": 167,
+   "out_tokens": 129,
+   "in_tokens": 78
+  },
+  {
+   "route": "模型抽取",
+   "q": "HY-K75 报故障码 EK06（压力建立缓慢）应如何处理？",
+   "sec": 1.741,
+   "load1": 10.49,
+   "out_chars": 67,
+   "out_tokens": 27,
+   "in_tokens": 129
+  },
+  {
+   "route": "扩展",
+   "q": "HY-D132 报故障码 ED03（振动值超限）应如何处理？",
+   "sec": 3.633,
+   "load1": 10.49,
+   "out_chars": 126,
+   "out_tokens": 84,
+   "in_tokens": 93
+  },
+  {
+   "route": "HyDE",
+   "q": "HY-D132 报故障码 ED03（振动值超限）应如何处理？",
+   "sec": 4.118,
+   "load1": 10.69,
+   "out_chars": 133,
+   "out_tokens": 100,
+   "in_tokens": 78
+  },
+  {
+   "route": "模型抽取",
+   "q": "HY-D132 报故障码 ED03（振动值超限）应如何处理？",
+   "sec": 1.73,
+   "load1": 10.72,
+   "out_chars": 68,
+   "out_tokens": 27,
+   "in_tokens": 129
+  },
+  {
+   "route": "改写",
+   "q": "HY-D132 报故障码 ED03（振动值超限）应如何处理？",
+   "sec": 2.551,
+   "load1": 10.72,
+   "out_chars": 62,
+   "out_tokens": 49,
+   "in_tokens": 136
+  },
+  {
+   "route": "HyDE",
+   "q": "按 V2.1 版手册，HY-D90 的油气分离滤芯更换周期是多少？",
+   "sec": 3.068,
+   "load1": 10.82,
+   "out_chars": 91,
+   "out_tokens": 64,
+   "in_tokens": 83
+  },
+  {
+   "route": "模型抽取",
+   "q": "按 V2.1 版手册，HY-D90 的油气分离滤芯更换周期是多少？",
+   "sec": 2.031,
+   "load1": 10.82,
+   "out_chars": 66,
+   "out_tokens": 30,
+   "in_tokens": 134
+  },
+  {
+   "route": "改写",
+   "q": "按 V2.1 版手册，HY-D90 的油气分离滤芯更换周期是多少？",
+   "sec": 1.965,
+   "load1": 10.75,
+   "out_chars": 34,
+   "out_tokens": 29,
+   "in_tokens": 141
+  },
+  {
+   "route": "扩展",
+   "q": "按 V2.1 版手册，HY-D90 的油气分离滤芯更换周期是多少？",
+   "sec": 19.859,
+   "load1": 10.75,
+   "out_chars": 0,
+   "out_tokens": 512,
+   "in_tokens": 98
+  },
+  {
+   "route": "模型抽取",
+   "q": "按 V2.1 版手册，HY-K55 的皮带张紧检查周期是多少？",
+   "sec": 1.763,
+   "load1": 10.52,
+   "out_chars": 66,
+   "out_tokens": 30,
+   "in_tokens": 131
+  },
+  {
+   "route": "改写",
+   "q": "按 V2.1 版手册，HY-K55 的皮带张紧检查周期是多少？",
+   "sec": 1.925,
+   "load1": 10.52,
+   "out_chars": 30,
+   "out_tokens": 26,
+   "in_tokens": 138
+  },
+  {
+   "route": "扩展",
+   "q": "按 V2.1 版手册，HY-K55 的皮带张紧检查周期是多少？",
+   "sec": 19.234,
+   "load1": 10.55,
+   "out_chars": 0,
+   "out_tokens": 512,
+   "in_tokens": 95
+  },
+  {
+   "route": "HyDE",
+   "q": "按 V2.1 版手册，HY-K55 的皮带张紧检查周期是多少？",
+   "sec": 2.812,
+   "load1": 11.56,
+   "out_chars": 79,
+   "out_tokens": 59,
+   "in_tokens": 80
+  },
+  {
+   "route": "改写",
+   "q": "按 V2.1 版手册，HY-K75 的润滑油更换周期是多少？",
+   "sec": 1.81,
+   "load1": 11.56,
+   "out_chars": 31,
+   "out_tokens": 27,
+   "in_tokens": 138
+  },
+  {
+   "route": "扩展",
+   "q": "按 V2.1 版手册，HY-K75 的润滑油更换周期是多少？",
+   "sec": 19.948,
+   "load1": 11.56,
+   "out_chars": 0,
+   "out_tokens": 512,
+   "in_tokens": 95
+  },
+  {
+   "route": "HyDE",
+   "q": "按 V2.1 版手册，HY-K75 的润滑油更换周期是多少？",
+   "sec": 2.574,
+   "load1": 11.84,
+   "out_chars": 75,
+   "out_tokens": 58,
+   "in_tokens": 80
+  },
+  {
+   "route": "模型抽取",
+   "q": "按 V2.1 版手册，HY-K75 的润滑油更换周期是多少？",
+   "sec": 1.945,
+   "load1": 11.61,
+   "out_chars": 66,
+   "out_tokens": 30,
+   "in_tokens": 131
+  },
+  {
+   "route": "扩展",
+   "q": "按 V2.1 版手册，HY-D132 的冷却液更换周期是多少？",
+   "sec": 20.117,
+   "load1": 11.61,
+   "out_chars": 0,
+   "out_tokens": 512,
+   "in_tokens": 95
+  },
+  {
+   "route": "HyDE",
+   "q": "按 V2.1 版手册，HY-D132 的冷却液更换周期是多少？",
+   "sec": 1.701,
+   "load1": 10.59,
+   "out_chars": 42,
+   "out_tokens": 31,
+   "in_tokens": 80
+  },
+  {
+   "route": "模型抽取",
+   "q": "按 V2.1 版手册，HY-D132 的冷却液更换周期是多少？",
+   "sec": 1.816,
+   "load1": 10.46,
+   "out_chars": 67,
+   "out_tokens": 30,
+   "in_tokens": 131
+  },
+  {
+   "route": "改写",
+   "q": "按 V2.1 版手册，HY-D132 的冷却液更换周期是多少？",
+   "sec": 1.73,
+   "load1": 10.46,
+   "out_chars": 31,
+   "out_tokens": 25,
+   "in_tokens": 138
+  },
+  {
+   "route": "HyDE",
+   "q": "按 V2.1 版手册，HY-B200 的冷却液更换周期是多少？",
+   "sec": 1.466,
+   "load1": 10.46,
+   "out_chars": 38,
+   "out_tokens": 29,
+   "in_tokens": 80
+  },
+  {
+   "route": "模型抽取",
+   "q": "按 V2.1 版手册，HY-B200 的冷却液更换周期是多少？",
+   "sec": 1.859,
+   "load1": 10.1,
+   "out_chars": 67,
+   "out_tokens": 30,
+   "in_tokens": 131
+  },
+  {
+   "route": "改写",
+   "q": "按 V2.1 版手册，HY-B200 的冷却液更换周期是多少？",
+   "sec": 1.637,
+   "load1": 10.1,
+   "out_chars": 31,
+   "out_tokens": 25,
+   "in_tokens": 138
+  },
+  {
+   "route": "扩展",
+   "q": "按 V2.1 版手册，HY-B200 的冷却液更换周期是多少？",
+   "sec": 19.772,
+   "load1": 10.1,
+   "out_chars": 0,
+   "out_tokens": 512,
+   "in_tokens": 95
+  },
+  {
+   "route": "模型抽取",
+   "q": "按 V2.1 版手册，HY-D90 的空气滤芯清洁周期是多少？",
+   "sec": 1.981,
+   "load1": 10.31,
+   "out_chars": 66,
+   "out_tokens": 30,
+   "in_tokens": 131
+  },
+  {
+   "route": "改写",
+   "q": "按 V2.1 版手册，HY-D90 的空气滤芯清洁周期是多少？",
+   "sec": 1.793,
+   "load1": 10.28,
+   "out_chars": 32,
+   "out_tokens": 26,
+   "in_tokens": 138
+  },
+  {
+   "route": "扩展",
+   "q": "按 V2.1 版手册，HY-D90 的空气滤芯清洁周期是多少？",
+   "sec": 19.515,
+   "load1": 10.28,
+   "out_chars": 0,
+   "out_tokens": 512,
+   "in_tokens": 95
+  },
+  {
+   "route": "HyDE",
+   "q": "按 V2.1 版手册，HY-D90 的空气滤芯清洁周期是多少？",
+   "sec": 2.189,
+   "load1": 10.43,
+   "out_chars": 60,
+   "out_tokens": 49,
+   "in_tokens": 80
+  },
+  {
+   "route": "改写",
+   "q": "按 V2.1 版手册，HY-D200 的绝缘电阻复测周期是多少？",
+   "sec": 2.075,
+   "load1": 10.43,
+   "out_chars": 46,
+   "out_tokens": 39,
+   "in_tokens": 139
+  },
+  {
+   "route": "扩展",
+   "q": "按 V2.1 版手册，HY-D200 的绝缘电阻复测周期是多少？",
+   "sec": 4.794,
+   "load1": 10.31,
+   "out_chars": 144,
+   "out_tokens": 115,
+   "in_tokens": 96
+  },
+  {
+   "route": "HyDE",
+   "q": "按 V2.1 版手册，HY-D200 的绝缘电阻复测周期是多少？",
+   "sec": 1.663,
+   "load1": 10.21,
+   "out_chars": 41,
+   "out_tokens": 31,
+   "in_tokens": 81
+  },
+  {
+   "route": "模型抽取",
+   "q": "按 V2.1 版手册，HY-D200 的绝缘电阻复测周期是多少？",
+   "sec": 2.117,
+   "load1": 10.21,
+   "out_chars": 67,
+   "out_tokens": 30,
+   "in_tokens": 132
+  },
+  {
+   "route": "扩展",
+   "q": "按 V2.1 版手册，HY-B500 的空气滤芯清洁周期是多少？",
+   "sec": 19.708,
+   "load1": 10.83,
+   "out_chars": 0,
+   "out_tokens": 512,
+   "in_tokens": 95
+  },
+  {
+   "route": "HyDE",
+   "q": "按 V2.1 版手册，HY-B500 的空气滤芯清洁周期是多少？",
+   "sec": 2.581,
+   "load1": 10.91,
+   "out_chars": 80,
+   "out_tokens": 56,
+   "in_tokens": 80
+  },
+  {
+   "route": "模型抽取",
+   "q": "按 V2.1 版手册，HY-B500 的空气滤芯清洁周期是多少？",
+   "sec": 1.976,
+   "load1": 10.91,
+   "out_chars": 67,
+   "out_tokens": 30,
+   "in_tokens": 131
+  },
+  {
+   "route": "改写",
+   "q": "按 V2.1 版手册，HY-B500 的空气滤芯清洁周期是多少？",
+   "sec": 1.813,
+   "load1": 10.91,
+   "out_chars": 33,
+   "out_tokens": 27,
+   "in_tokens": 138
+  },
+  {
+   "route": "HyDE",
+   "q": "按 V2.1 版手册，HY-K55 的冷却液更换周期是多少？",
+   "sec": 1.553,
+   "load1": 10.76,
+   "out_chars": 37,
+   "out_tokens": 29,
+   "in_tokens": 80
+  },
+  {
+   "route": "模型抽取",
+   "q": "按 V2.1 版手册，HY-K55 的冷却液更换周期是多少？",
+   "sec": 1.89,
+   "load1": 10.76,
+   "out_chars": 66,
+   "out_tokens": 30,
+   "in_tokens": 131
+  },
+  {
+   "route": "改写",
+   "q": "按 V2.1 版手册，HY-K55 的冷却液更换周期是多少？",
+   "sec": 1.797,
+   "load1": 10.7,
+   "out_chars": 30,
+   "out_tokens": 27,
+   "in_tokens": 138
+  },
+  {
+   "route": "扩展",
+   "q": "按 V2.1 版手册，HY-K55 的冷却液更换周期是多少？",
+   "sec": 19.003,
+   "load1": 10.7,
+   "out_chars": 0,
+   "out_tokens": 512,
+   "in_tokens": 95
+  },
+  {
+   "route": "模型抽取",
+   "q": "按 V2.1 版手册，HY-D90 的冷却液更换周期是多少？",
+   "sec": 1.836,
+   "load1": 10.39,
+   "out_chars": 66,
+   "out_tokens": 30,
+   "in_tokens": 131
+  },
+  {
+   "route": "改写",
+   "q": "按 V2.1 版手册，HY-D90 的冷却液更换周期是多少？",
+   "sec": 1.757,
+   "load1": 10.39,
+   "out_chars": 30,
+   "out_tokens": 25,
+   "in_tokens": 138
+  },
+  {
+   "route": "扩展",
+   "q": "按 V2.1 版手册，HY-D90 的冷却液更换周期是多少？",
+   "sec": 19.639,
+   "load1": 10.39,
+   "out_chars": 0,
+   "out_tokens": 512,
+   "in_tokens": 95
+  },
+  {
+   "route": "HyDE",
+   "q": "按 V2.1 版手册，HY-D90 的冷却液更换周期是多少？",
+   "sec": 1.658,
+   "load1": 10.91,
+   "out_chars": 41,
+   "out_tokens": 31,
+   "in_tokens": 80
+  }
+ ]
+}

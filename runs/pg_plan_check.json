@@ -1,0 +1,217 @@
+{
+ "rows": 10079,
+ "embedding_storage": "e",
+ "bytes": {
+  "heap": 2228224,
+  "toast": 27533312,
+  "hnsw_index": 27533312
+ },
+ "conditions": {
+  "product=HY-K55B": {
+   "actual_query": {
+    "nodes": [
+     "Limit",
+     "Sort",
+     "Bitmap Heap Scan",
+     "Bitmap Index Scan using kb_expanded_product"
+    ],
+    "uses_hnsw": false,
+    "exec_ms": 0.877,
+    "rows": 10,
+    "total_cost": 202.22
+   },
+   "id_only": {
+    "nodes": [
+     "Limit",
+     "Sort",
+     "Bitmap Heap Scan",
+     "Bitmap Index Scan using kb_expanded_product"
+    ],
+    "uses_hnsw": false,
+    "exec_ms": 0.275,
+    "rows": 10,
+    "total_cost": 201.74
+   }
+  },
+  "kind=manual,version=V3.0": {
+   "actual_query": {
+    "nodes": [
+     "Limit",
+     "Sort",
+     "Seq Scan"
+    ],
+    "uses_hnsw": false,
+    "exec_ms": 12.784,
+    "rows": 10,
+    "total_cost": 473.62
+   },
+   "id_only": {
+    "nodes": [
+     "Limit",
+     "Sort",
+     "Seq Scan"
+    ],
+    "uses_hnsw": false,
+    "exec_ms": 6.368,
+    "rows": 10,
+    "total_cost": 473.62
+   }
+  },
+  "region=华东": {
+   "actual_query": {
+    "nodes": [
+     "Limit",
+     "Sort",
+     "Seq Scan"
+    ],
+    "uses_hnsw": false,
+    "exec_ms": 17.588,
+    "rows": 10,
+    "total_cost": 424.68
+   },
+   "id_only": {
+    "nodes": [
+     "Limit",
+     "Sort",
+     "Seq Scan"
+    ],
+    "uses_hnsw": false,
+    "exec_ms": 10.228,
+    "rows": 10,
+    "total_cost": 424.43
+   }
+  },
+  "year>=2026": {
+   "actual_query": {
+    "nodes": [
+     "Limit",
+     "Sort",
+     "Seq Scan"
+    ],
+    "uses_hnsw": false,
+    "exec_ms": 40.049,
+    "rows": 10,
+    "total_cost": 571.43
+   },
+   "id_only": {
+    "nodes": [
+     "Limit",
+     "Sort",
+     "Seq Scan"
+    ],
+    "uses_hnsw": false,
+    "exec_ms": 24.483,
+    "rows": 10,
+    "total_cost": 554.63
+   }
+  },
+  "无过滤": {
+   "actual_query": {
+    "nodes": [
+     "Limit",
+     "Sort",
+     "Seq Scan"
+    ],
+    "uses_hnsw": false,
+    "exec_ms": 53.089,
+    "rows": 10,
+    "total_cost": 666.25
+   },
+   "id_only": {
+    "nodes": [
+     "Limit",
+     "Sort",
+     "Seq Scan"
+    ],
+    "uses_hnsw": false,
+    "exec_ms": 31.595,
+    "rows": 10,
+    "total_cost": 615.85
+   }
+  }
+ },
+ "ef_sweep_no_filter": {
+  "16": {
+   "uses_hnsw": true,
+   "nodes": [
+    "Limit",
+    "Index Scan using kb_expanded_hnsw"
+   ],
+   "total_cost": 411.51
+  },
+  "40": {
+   "uses_hnsw": false,
+   "nodes": [
+    "Limit",
+    "Sort",
+    "Seq Scan"
+   ],
+   "total_cost": 666.25
+  },
+  "64": {
+   "uses_hnsw": false,
+   "nodes": [
+    "Limit",
+    "Sort",
+    "Seq Scan"
+   ],
+   "total_cost": 666.25
+  },
+  "128": {
+   "uses_hnsw": true,
+   "nodes": [
+    "Limit",
+    "Index Scan using kb_expanded_hnsw"
+   ],
+   "total_cost": 296.35
+  },
+  "256": {
+   "uses_hnsw": true,
+   "nodes": [
+    "Limit",
+    "Index Scan using kb_expanded_hnsw"
+   ],
+   "total_cost": 303.91
+  }
+ },
+ "no_filter_compare": {
+  "默认（优化器自选）": {
+   "plan": [
+    "Limit  (cost=666.23..666.25 rows=10 width=182)",
+    "->  Sort  (cost=666.23..691.43 rows=10080 width=182)",
+    "->  Seq Scan on kb_expanded  (cost=0.00..448.40 rows=10080 width=182)"
+   ],
+   "uses_hnsw": false,
+   "p50_ms": 53.517,
+   "recall@10": 1.0,
+   "n": 180
+  },
+  "关闭顺序扫描": {
+   "plan": [
+    "Limit  (cost=1038.04..1051.67 rows=10 width=182)",
+    "->  Index Scan using kb_expanded_hnsw on kb_expanded  (cost=1038.04..14784.00 rows=10080 width=182)"
+   ],
+   "uses_hnsw": true,
+   "p50_ms": 52.972,
+   "recall@10": 1.0,
+   "n": 180
+  },
+  "STORAGE PLAIN 副本（优化器自选）": {
+   "plan": [
+    "Limit  (cost=1038.13..1064.02 rows=10 width=46)",
+    "->  Index Scan using kb_plancheck_plain_hnsw on kb_plancheck_plain  (cost=1038.13..27135.97 rows=10079 width=46)"
+   ],
+   "uses_hnsw": true,
+   "p50_ms": 0.579,
+   "recall@10": 0.8667,
+   "n": 180
+  }
+ },
+ "plain_copy": {
+  "index_build_s": 1.0,
+  "bytes": {
+   "heap": 27525120,
+   "toast": 1990656
+  }
+ }
+}

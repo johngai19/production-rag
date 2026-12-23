@@ -1,0 +1,102 @@
+{
+ "k_sweep": {
+  "1": {
+   "gold_doc_in": 7,
+   "gold_in": 12,
+   "correct": 12,
+   "avg_tokens": 206
+  },
+  "3": {
+   "gold_doc_in": 12,
+   "gold_in": 12,
+   "correct": 12,
+   "avg_tokens": 619
+  },
+  "5": {
+   "gold_doc_in": 12,
+   "gold_in": 12,
+   "correct": 12,
+   "avg_tokens": 1031
+  },
+  "10": {
+   "gold_doc_in": 12,
+   "gold_in": 12,
+   "correct": 12,
+   "avg_tokens": 2060
+  }
+ },
+ "position": {
+  "开头": 12,
+  "中间": 12,
+  "末尾": 12
+ },
+ "compression": {
+  "keep_fact": 12,
+  "qa": 12,
+  "n": 12,
+  "length_ratio": 0.388
+ },
+ "presentation": {
+  "带版本与日期": {
+   "answer_mentions_version": 8,
+   "correct": 8,
+   "n": 8
+  },
+  "只给正文": {
+   "answer_mentions_version": 7,
+   "correct": 8,
+   "n": 8
+  }
+ },
+ "dedup": {
+  "slots": 1200,
+  "same_doc_extra": 165,
+  "identical_text_extra": 416
+ },
+ "generative_compression": {
+  "n": 8,
+  "length_fail": 0,
+  "entity_lost": 8,
+  "entity_invented": 3,
+  "answer_kept": 8,
+  "ratios": [
+   0.072,
+   0.255,
+   0.104,
+   0.072,
+   0.194,
+   0.072,
+   0.453,
+   0.072
+  ],
+  "reasons": [
+   [
+    "entities_lost:120N·m,25N·m,55,70N·m,95N·m"
+   ],
+   [
+    "entities_lost:110,4000小时,6000小时,75,8000小时",
+    "entities_invented:1,250,3,300,4"
+   ],
+   [
+    "entities_lost:1000小时,55,75,HY-K55,HY-K75"
+   ],
+   [
+    "entities_lost:110,110N·m,200,55,70N·m"
+   ],
+   [
+    "entities_lost:12个月,24个月,6个月",
+    "entities_invented:300"
+   ],
+   [
+    "entities_lost:120N·m,25N·m,55,70N·m,95N·m"
+   ],
+   [
+    "entities_lost:1500小时,3000小时,55,6000小时,75",
+    "entities_invented:050,1,2,3,520"
+   ],
+   [
+    "entities_lost:110,110N·m,200,350,70N·m"
+   ]
+  ]
+ }
+}
