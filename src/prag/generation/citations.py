@@ -9,22 +9,22 @@ from __future__ import annotations
 
 import re
 
-NUM_RE = re.compile(r"\d+(?:\.\d+)?\s*(?:小时|个月|分钟|N·m|MPa|MΩ|Ω|mm|%|mg/m³)?")
+NUM_RE = re.compile(r"\d+(?:\.\d+)?\s*(?:小时|个月|分钟|N·m|MPa|MΩ|Ω|mm|%|mg/m³)?")  # Chinese unit words: hours, months, minutes; then N·m, MPa, MΩ, Ω, mm, %, mg/m³
 CODE_RE = re.compile(r"HY-[A-Z]\d+|E[KBD]\d{2}")
 CITE_RE = re.compile(r"\[E(\d+)\]")
 _LIST_NO = re.compile(r"^\s*\d+[.、)）]\s*(?!\d)")        # 「0.5 mg/m³」这样的句首小数不是列表序号
 
 
 def number_evidence(blocks: list[dict]) -> str:
-    """blocks 每项含 title 与 text；编号放在块首、与标题同一行。"""
+    """Each item of blocks has a title and text; the ID goes at the start of the block, on the same line as the title."""
     return "\n\n".join(f"[E{i}] {b['title']}\n{b['text'].strip()}" for i, b in enumerate(blocks, 1))
 
 
 def entities(text: str) -> set[str]:
-    """事实实体：数值（带单位时连单位）、型号、故障码。先去掉引用标记，避免 [E1] 里的 1 被当成数值。"""
+    """Factual entities: numbers (with their unit if any), models, fault codes. Citation marks are removed first so that the 1 in [E1] is not taken for a number."""
     text = CITE_RE.sub("", text)
-    text = re.sub(r"(?<![\d.])V\d+\.\d+", "", text)       # 版本号不按数值计
-    text = re.sub(r"\d{4}-\d{2}-\d{2}", "", text)        # 日期另行处理
+    text = re.sub(r"(?<![\d.])V\d+\.\d+", "", text)       # version numbers do not count as values
+    text = re.sub(r"\d{4}-\d{2}-\d{2}", "", text)        # dates are handled separately
     ents = {re.sub(r"\s+", "", m.group()) for m in NUM_RE.finditer(text)}
     ents |= set(CODE_RE.findall(text))
     return {e for e in ents if e}
@@ -42,7 +42,7 @@ def sentences(text: str) -> list[str]:
 
 
 def check_answer(answer: str, ctx_texts: list[str]) -> dict:
-    """ctx_texts 为按编号顺序排列的证据块文本。返回逐句的校验结果。"""
+    """ctx_texts holds the texts of the evidence blocks in ID order. Returns the validation result sentence by sentence."""
     valid = set(range(1, len(ctx_texts) + 1))
     cites = [int(x) for x in CITE_RE.findall(answer)]
     result = {"has_citation": bool(cites), "ids_valid": all(c in valid for c in cites), "sentences": []}
@@ -69,7 +69,7 @@ def unsupported_ratio(check: dict) -> float:
 
 
 def locate(sentence: str, block_text: str) -> str | None:
-    """在所引块内定位断言句的出处句：实体完全覆盖的句子，多句时取覆盖最全、最短的一句。"""
+    """Locate the source sentence of a claim within the cited block: the sentence that covers all its entities, or, among several, the most complete and shortest."""
     ents = entities(sentence)
     if not ents:
         return None
