@@ -12,6 +12,7 @@ from typing import Callable, Sequence
 import numpy as np
 
 Span = tuple[int, int]
+# Paragraph break, line break, then the Chinese full stop, semicolon, comma, and enumeration comma, then space
 CN_SEPARATORS = ["\n\n", "\n", "。", "；", "，", "、", " "]
 
 
@@ -20,13 +21,13 @@ def split_whole(text: str) -> list[Span]:
 
 
 def split_fixed(text: str, size: int = 400, overlap: int = 0, min_tail: int = 40) -> list[Span]:
-    """固定长度滑窗。步长 = size - overlap。
+    """Fixed-length sliding window. Step = size - overlap.
 
-    末块短于 min_tail 时并入前一块（合并后可能略超 size，size 约束的是步长而不是硬上限）；
-    文档长度不超过 size 时只产生一个块，不会因为浮点或边界问题多出一个冗余尾块。
+    A last chunk shorter than min_tail is merged into the previous one (which may then slightly exceed size; size constrains the step and is not a hard limit).
+    A document no longer than size yields exactly one chunk, with no redundant tail chunk caused by floating-point or boundary issues.
     """
     if size <= 0 or not 0 <= overlap < size:
-        raise ValueError("要求 size > 0 且 0 <= overlap < size")
+        raise ValueError("size > 0 and 0 <= overlap < size are required")
     n = len(text)
     if n <= size:
         return split_whole(text)
@@ -41,7 +42,7 @@ def split_fixed(text: str, size: int = 400, overlap: int = 0, min_tail: int = 40
     if len(spans) > 1 and spans[-1][1] - spans[-1][0] < min_tail:
         last = spans.pop()
         spans[-1] = (spans[-1][0], last[1])
-    return [s for s in spans if text[s[0]:s[1]].strip(" \n。，；")]
+    return [s for s in spans if text[s[0]:s[1]].strip(" \n。，；")]  # Chinese full stop, comma, semicolon
 
 
 def split_recursive(text: str, size: int = 400, separators: Sequence[str] = CN_SEPARATORS,
@@ -104,20 +105,20 @@ def split_sections(text: str) -> list[tuple[Span, str]]:
     return out
 
 
-_SENT = re.compile(r"[^。；！？\n]+[。；！？]?")
+_SENT = re.compile(r"[^。；！？\n]+[。；！？]?")  # Chinese full stop, semicolon, ! and ?
 
 
 def split_sentences(text: str) -> list[Span]:
-    """按中文句末标点与换行切句，返回句子偏移。"""
+    """Split at Chinese sentence-ending punctuation and line breaks; returns sentence offsets."""
     return [(m.start(), m.end()) for m in _SENT.finditer(text) if m.group().strip()]
 
 
 def split_semantic(text: str, embed: Callable[[list[str]], np.ndarray], threshold: float,
                    max_size: int = 800) -> list[Span]:
-    """语义切分：相邻句向量余弦相似度低于阈值处落刀，块长超过 max_size 时强制落刀。
+    """Semantic chunking: cut where the cosine similarity of adjacent sentence vectors is below threshold; force a cut when a chunk exceeds max_size.
 
-    embed 接收句子列表，返回已归一化的向量矩阵。标题行与元数据行同样作为「句子」参与，
-    但它们与正文句的相似度往往偏低，这是语义切分在结构化文档上的固有弱点。
+    embed takes a list of sentences and returns a matrix of normalized vectors. Title and metadata lines take part as "sentences" too,
+    but their similarity to body sentences is often low, an inherent weakness of semantic chunking on structured documents.
     """
     sents = split_sentences(text)
     if len(sents) <= 1:
