@@ -31,6 +31,11 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from eval_query import CachedLLM, colloquial  # noqa: E402
 
+# English translation of the prompt (the Chinese string below is the one that runs):
+# Read the equipment document below and output JSON, without any other content:
+# {"summary": "a summary of at most 80 characters that must keep the model, fault code, and key values", "questions": ["a question a user might ask 1", "question 2", "question 3"]}
+# Write the questions in the voice of a user. Every question must carry the model, and the questions must cover different facts in the document.
+# Document:
 GEN_PROMPT = """阅读下面的设备文档，输出 JSON，不要输出其他内容：
 {{"summary": "不超过 80 字的摘要，必须保留型号、故障码和关键数值", "questions": ["用户可能提出的问题1", "问题2", "问题3"]}}
 问题用用户的口吻，每个问题都带上型号，覆盖文档中不同的事实。
