@@ -129,18 +129,18 @@ class IndexVersion:
         return v
 
     def check(self) -> None:
-        """一致性断言：块数与向量行数相等；每篇文档记录的块数与实际块数相等；计数与出生记录一致。"""
+        """Consistency assertions: chunk count equals the number of vector rows; the chunk count recorded for each document equals the actual one; counts agree with the birth record."""
         n_vec = self.vectors.shape[0] if self.vectors.ndim == 2 else 0
         if len(self.chunks) != n_vec:
-            raise CorruptVersion(f"{self.name}: 块数 {len(self.chunks)} 与向量行数 {n_vec} 不等")
+            raise CorruptVersion(f"{self.name}: chunk count {len(self.chunks)} differs from vector rows {n_vec}")
         per_doc: dict[str, int] = {}
         for c in self.chunks:
             per_doc[c["doc_id"]] = per_doc.get(c["doc_id"], 0) + 1
         for d, rec in self.docs.items():
             if per_doc.get(d, 0) != rec["n_chunks"]:
-                raise CorruptVersion(f"{self.name}: {d} 记录块数 {rec['n_chunks']}，实际 {per_doc.get(d, 0)}")
+                raise CorruptVersion(f"{self.name}: {d} records {rec['n_chunks']} chunks, actual {per_doc.get(d, 0)}")
         if self.meta and (self.meta.get("n_docs") != len(self.docs) or self.meta.get("n_chunks") != len(self.chunks)):
-            raise CorruptVersion(f"{self.name}: 计数与 meta.json 不符")
+            raise CorruptVersion(f"{self.name}: counts do not match meta.json")
 
     def save(self, vdir: Path, model_name: str) -> None:
         vdir.mkdir(parents=True, exist_ok=True)
@@ -160,8 +160,8 @@ class IndexVersion:
         _atomic_write(vdir / "meta.json", json.dumps(self.meta, ensure_ascii=False).encode("utf-8"))
 
     def upsert_doc(self, doc_id: str, text: str, cache: EmbeddingCache, source_version: int | None = None) -> dict:
-        """有则改、无则建。内容哈希相同直接短路；源头版本号不大于已处理的版本号时丢弃（乱序的旧事件）。
-        先计算向量、再修改状态：嵌入失败时索引保持原样。"""
+        """Change if present, create if absent. Same content hash: return at once. A source version no greater than the one already processed is dropped (an old event out of order).
+        Vectors are computed first and the state is changed afterward: if embedding fails, the index stays as it was."""
         old = self.docs.get(doc_id)
         if old and source_version is not None and old.get("source_version") is not None \
                 and source_version <= old["source_version"]:
@@ -172,11 +172,11 @@ class IndexVersion:
                 old["source_version"] = source_version
             return {"changed": False, "stale": False, "n_chunks": old["n_chunks"]}
         new_chunks = chunk_text(doc_id, text)
-        new_vecs = cache.embed([c["embed"] for c in new_chunks])          # 先计算向量
+        new_vecs = cache.embed([c["embed"] for c in new_chunks])          # compute vectors first
         keep = [i for i, c in enumerate(self.chunks) if c["doc_id"] != doc_id]
         dim = new_vecs.shape[1] if len(new_vecs) else (self.vectors.shape[1] if self.vectors.size else 0)
         kept = self.vectors[keep] if self.vectors.size else np.zeros((0, dim), dtype=np.float32)
-        self.chunks = [self.chunks[i] for i in keep] + new_chunks          # 块与向量用同一组下标重组
+        self.chunks = [self.chunks[i] for i in keep] + new_chunks          # chunks and vectors are regrouped with the same indexes
         self.vectors = np.vstack([kept, new_vecs]) if len(kept) else new_vecs
         self.docs[doc_id] = {"text": normalize(text), "hash": h, "n_chunks": len(new_chunks),
                              "source_version": source_version}
