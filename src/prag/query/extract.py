@@ -16,6 +16,14 @@ FAULT_CODE_RE = re.compile(r"\bE[KBD]\d{2}\b")
 
 # 提示模板中的 JSON 示例含有花括号。用 str.format 填充时，字面花括号必须写成 {{ }}，
 # 否则 format 会把 {"product": ...} 当成占位符而抛出 KeyError。
+# English translation of the prompt (the Chinese string below is the one that runs):
+# Extract fields from the question and output only JSON:
+# {"product": model or null, "version": version number or null,
+#  "type": "manual"|"procedure"|"notice"|null}.
+# type is the type of document that holds the answer: manual for maintenance intervals and parameters looked up in a manual,
+# procedure for fault handling, notice for torque bulletins.
+# Fill in null for a field that does not occur in the question. Do not complete it from common sense.
+# Question: {q}
 EXTRACT_PROMPT = """从问题中抽取字段，只输出 JSON：
 {{"product": 型号或 null, "version": 版本号或 null,
  "type": "manual"|"procedure"|"notice"|null}}。
@@ -26,13 +34,13 @@ type 表示答案所在文档类型：维护周期与参数查手册填 manual�
 
 
 def extract_by_rule(q: str) -> dict:
-    """规则抽取：标识符形态固定时，正则是更可靠的第一选择。"""
+    """Rule-based extraction: when identifiers have a fixed form, regular expressions are the more reliable first choice."""
     p, v = PRODUCT_RE.search(q), VERSION_RE.search(q)
-    if "故障码" in q or FAULT_CODE_RE.search(q):
+    if "故障码" in q or FAULT_CODE_RE.search(q):  # "fault code"
         doc_type = "procedure"
-    elif "手册" in q or "周期" in q:
+    elif "手册" in q or "周期" in q:  # "manual", "interval"
         doc_type = "manual"
-    elif "扭矩" in q:
+    elif "扭矩" in q:  # "torque"
         doc_type = "notice"
     else:
         doc_type = None
@@ -40,7 +48,7 @@ def extract_by_rule(q: str) -> dict:
 
 
 def extract_by_llm(q: str, llm: Callable[[str], str]) -> dict:
-    """模型抽取：输出经 JSON 解析与字段校验，解析失败按全空处理。"""
+    """Model-based extraction: the output is parsed as JSON and validated by field; a parse failure is treated as all empty."""
     txt = llm(EXTRACT_PROMPT.format(q=q))
     m = re.search(r"\{.*?\}", txt, re.S)
     try:
@@ -53,10 +61,10 @@ def extract_by_llm(q: str, llm: Callable[[str], str]) -> dict:
 
 
 def validate(fields: dict, catalog: set[str], question: str) -> dict:
-    """校验层：名录与格式规则决定每个字段是否被采信。
+    """Validation layer: the catalog and format rules decide whether each field is accepted.
 
-    版本号除了格式正确，还必须在原问题中逐字出现：问题里没有版本号时，
-    模型按常识「补全」出来的版本号不能进入过滤条件。
+    Besides having the right format, a version number must occur literally in the original question:
+    when the question has none, a version number the model "completed" from common sense must not enter the filter.
     """
     out = dict(fields)
     if out.get("product") not in catalog:
@@ -82,7 +90,7 @@ def build_filter(fields: dict) -> dict:
 
 
 def route(q: str, fields: dict) -> str:
-    """带故障码或显式版本号的问题走字面检索，其余走默认的稠密检索。"""
+    """Questions with a fault code or an explicit version number go to literal retrieval; the rest go to the default dense retrieval."""
     if FAULT_CODE_RE.search(q) or fields.get("version"):
         return "lexical"
     return "dense"
