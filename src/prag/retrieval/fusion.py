@@ -20,7 +20,7 @@ def ranked(scores: Mapping[str, float]) -> list[str]:
 
 
 def rrf(rankings: list[list[str]], k: int = 60) -> dict[str, float]:
-    """每一路贡献 1 / (k + 名次)，名次从 1 开始。"""
+    """Each retriever contributes 1 / (k + rank), with ranks starting at 1."""
     out: dict[str, float] = {}
     for r in rankings:
         for pos, doc in enumerate(r, 1):
@@ -46,7 +46,7 @@ def zscore(scores: Mapping[str, float]) -> dict[str, float]:
 
 def weighted(a: Mapping[str, float], b: Mapping[str, float], w: float, norm: str = "minmax",
              missing: float | None = 0.0) -> dict[str, float]:
-    """fused = w · norm(a) + (1 - w) · norm(b)。某一路缺失的文档按 missing 取值（None 表示取该路最低分）。"""
+    """fused = w · norm(a) + (1 - w) · norm(b). A document missing from one retriever takes the value of missing (None means the lowest score of that retriever)."""
     f = minmax if norm == "minmax" else zscore
     na, nb = f(a), f(b)
     lo_a = min(na.values()) if na else 0.0
