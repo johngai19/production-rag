@@ -102,9 +102,9 @@ STRATEGIES: dict[str, dict] = {
 
 
 def merge_spans(chunks):
-    """按文档与偏移合并入选块，返回 [(doc_id, start, end, [chunk_id, ...]), ...]。
+    """Merge selected chunks by document and offset; returns [(doc_id, start, end, [chunk_id, ...]), ...].
 
-    重叠或首尾相接的块合并为一个证据段，同时保留证据段到原始块的对应关系，供引用回溯。
+    Overlapping or adjoining chunks become one evidence segment, and the mapping from segment to original chunks is kept so that citations can be traced back.
     """
     merged = []
     for c in sorted(chunks, key=lambda c: (c.doc_id, c.char_start)):
