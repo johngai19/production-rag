@@ -36,7 +36,7 @@ def bootstrap_mean(x: Sequence[float], n: int = 10000, seed: int = 20261206) -> 
 
 def paired_bootstrap(a: Sequence[float], b: Sequence[float], n: int = 10000,
                      seed: int = 20261206) -> dict:
-    """a、b 为同一批问题上两种方法的逐题指标；返回 a−b 的均值与 95% 区间。"""
+    """a and b are the per-question metrics of two methods on the same questions; returns the mean of a−b and its 95% interval."""
     if len(a) != len(b):
         raise ValueError("两组逐题结果长度不同")
     d = [x - y for x, y in zip(a, b)]
