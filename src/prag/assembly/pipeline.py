@@ -42,8 +42,8 @@ class AssemblyLog:
 
 
 def order_blocks(blocks: list[Block], strategy: str = "score") -> list[Block]:
-    """score：分数降序；structure：同文档相邻、文档内按块序号、文档间按最高分；
-    ends：把最高分的块放在首尾两端，较低分的放中间（针对长上下文中段利用率低的模型）。"""
+    """score: descending score; structure: blocks of one document adjacent, by block number within a document, documents by highest score;
+    ends: highest-scored blocks at the two ends, lower scores in the middle (for models that use the middle of a long context poorly)."""
     by_score = sorted(blocks, key=lambda b: (-b.score, b.block_id))
     if strategy == "score":
         return by_score
@@ -57,12 +57,12 @@ def order_blocks(blocks: list[Block], strategy: str = "score") -> list[Block]:
         head, tail = [], []
         for i, b in enumerate(by_score):
             (head if i % 2 == 0 else tail).append(b)
-        return head + tail[::-1]        # 第 1 名在开头，第 2 名在结尾，名次越低越靠中间
-    raise ValueError(f"未知排序策略：{strategy}")
+        return head + tail[::-1]        # 1st place at the beginning, 2nd at the end, lower ranks closer to the middle
+    raise ValueError(f"unknown ordering strategy: {strategy}")
 
 
 def merge_adjacent(blocks: list[Block], log: AssemblyLog) -> list[Block]:
-    """同一文档中序号相邻的入选块合并为一段连续文本，条件句与数值句由此团聚。"""
+    """Merge selected blocks with adjacent numbers in one document into one continuous text, reuniting conditional and value sentences."""
     out: list[Block] = []
     index = {(b.doc_id, b.seq): b for b in blocks}
     used = set()
@@ -92,11 +92,11 @@ def merge_adjacent(blocks: list[Block], log: AssemblyLog) -> list[Block]:
 
 
 def dedup(blocks: list[Block], log: AssemblyLog, conflict_ids: set[str] = frozenset()) -> list[Block]:
-    """只删除同一文档内正文完全相同的块（重叠切分产生的重复），冲突组中的块一律保留。
+    """Delete only blocks with exactly the same body within one document (duplicates produced by overlapping chunks); blocks in a conflict group are always kept.
 
-    不同文档之间的逐字相同不删：在贯穿语料里它们多半是同一型号的另一个版本，或者另一台设备
-    共用的段落，正文相同而元数据不同，删掉一份就丢了版本或设备的证据。按相似度阈值去重在
-    模板化语料上会误删事实，而且不留任何痕迹。
+    Text identical across documents is not deleted: in the running corpus it is mostly the other version for the same model, or a passage shared
+    with another machine, with the same body and different metadata, and deleting one loses the evidence of the version or the machine. Deduplicating
+    by a similarity threshold deletes facts by mistake on a templated corpus and leaves no trace.
     """
     seen: dict[tuple[str, str], str] = {}
     out = []
@@ -111,7 +111,7 @@ def dedup(blocks: list[Block], log: AssemblyLog, conflict_ids: set[str] = frozen
 
 
 def pin_strong_identifiers(blocks: list[Block], question: str) -> set[str]:
-    """问题中的强标识符（型号、故障码、文档编号）在块中精确出现时，该块不得被截断。"""
+    """When the strong identifiers of the question (model, fault code, document ID) occur exactly in a block, the block must not be truncated."""
     ids = set(_STRONG.findall(question))
     return {b.block_id for b in blocks if ids and ids <= set(_STRONG.findall(b.title + b.text))}
 
