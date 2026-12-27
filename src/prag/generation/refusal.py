@@ -9,6 +9,8 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
+# English translation of the template (the Chinese string below is the one that runs):
+# "Insufficient evidence to answer. The documents contain nothing on {missing}. {nearby}For further help, contact technical support."
 REFUSAL_TEMPLATE = "证据不足，无法回答。资料中没有{missing}的内容。{nearby}如需进一步帮助，请联系技术支持。"
 
 
