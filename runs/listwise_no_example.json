@@ -1,0 +1,703 @@
+{
+ "n": 36,
+ "first_R@1": 0.667,
+ "正序": {
+  "R@1": 0.722,
+  "非法输出": 18,
+  "与输入次序相同": 14,
+  "耗时中位数": 26.52
+ },
+ "逆序": {
+  "R@1": 0.889,
+  "非法输出": 22,
+  "与输入次序相同": 0,
+  "耗时中位数": 28.45
+ },
+ "rows": [
+  {
+   "qid": "Q001",
+   "type": "fact",
+   "gold_first": 1,
+   "正序": {
+    "rank": 1,
+    "invalid": 0,
+    "sec": 24.17,
+    "same_as_input": false,
+    "top": "NOT-005"
+   },
+   "逆序": {
+    "rank": 1,
+    "invalid": 1,
+    "sec": 21.59,
+    "same_as_input": false,
+    "top": "NOT-005"
+   }
+  },
+  {
+   "qid": "Q007",
+   "type": "fact",
+   "gold_first": 1,
+   "正序": {
+    "rank": 1,
+    "invalid": 0,
+    "sec": 20.99,
+    "same_as_input": true,
+    "top": "NOT-031"
+   },
+   "逆序": {
+    "rank": 1,
+    "invalid": 0,
+    "sec": 22.29,
+    "same_as_input": false,
+    "top": "NOT-031"
+   }
+  },
+  {
+   "qid": "Q010",
+   "type": "fact",
+   "gold_first": 2,
+   "正序": {
+    "rank": 1,
+    "invalid": 1,
+    "sec": 30.29,
+    "same_as_input": false,
+    "top": "MAN-104"
+   },
+   "逆序": {
+    "rank": 1,
+    "invalid": 1,
+    "sec": 32.8,
+    "same_as_input": false,
+    "top": "MAN-104"
+   }
+  },
+  {
+   "qid": "Q017",
+   "type": "fact",
+   "gold_first": 2,
+   "正序": {
+    "rank": 1,
+    "invalid": 1,
+    "sec": 27.21,
+    "same_as_input": false,
+    "top": "MAN-023"
+   },
+   "逆序": {
+    "rank": 1,
+    "invalid": 1,
+    "sec": 32.17,
+    "same_as_input": false,
+    "top": "MAN-023"
+   }
+  },
+  {
+   "qid": "Q026",
+   "type": "fact",
+   "gold_first": 2,
+   "正序": {
+    "rank": 2,
+    "invalid": 0,
+    "sec": 26.87,
+    "same_as_input": true,
+    "top": "MAN-099"
+   },
+   "逆序": {
+    "rank": 1,
+    "invalid": 0,
+    "sec": 30.76,
+    "same_as_input": false,
+    "top": "MAN-105"
+   }
+  },
+  {
+   "qid": "Q035",
+   "type": "fact",
+   "gold_first": 1,
+   "正序": {
+    "rank": 1,
+    "invalid": 1,
+    "sec": 25.95,
+    "same_as_input": true,
+    "top": "NOT-019"
+   },
+   "逆序": {
+    "rank": 1,
+    "invalid": 1,
+    "sec": 27.77,
+    "same_as_input": false,
+    "top": "NOT-019"
+   }
+  },
+  {
+   "qid": "Q038",
+   "type": "fact",
+   "gold_first": 1,
+   "正序": {
+    "rank": 1,
+    "invalid": 0,
+    "sec": 27.04,
+    "same_as_input": true,
+    "top": "NOT-010"
+   },
+   "逆序": {
+    "rank": 1,
+    "invalid": 1,
+    "sec": 25.52,
+    "same_as_input": false,
+    "top": "NOT-010"
+   }
+  },
+  {
+   "qid": "Q041",
+   "type": "fact",
+   "gold_first": 1,
+   "正序": {
+    "rank": 1,
+    "invalid": 1,
+    "sec": 27.94,
+    "same_as_input": false,
+    "top": "NOT-018"
+   },
+   "逆序": {
+    "rank": 1,
+    "invalid": 1,
+    "sec": 24.28,
+    "same_as_input": false,
+    "top": "NOT-018"
+   }
+  },
+  {
+   "qid": "Q046",
+   "type": "fact",
+   "gold_first": 2,
+   "正序": {
+    "rank": 2,
+    "invalid": 1,
+    "sec": 30.88,
+    "same_as_input": true,
+    "top": "MAN-076"
+   },
+   "逆序": {
+    "rank": 1,
+    "invalid": 1,
+    "sec": 30.65,
+    "same_as_input": false,
+    "top": "MAN-082"
+   }
+  },
+  {
+   "qid": "Q053",
+   "type": "fact",
+   "gold_first": 2,
+   "正序": {
+    "rank": 2,
+    "invalid": 0,
+    "sec": 30.42,
+    "same_as_input": false,
+    "top": "MAN-061"
+   },
+   "逆序": {
+    "rank": 1,
+    "invalid": 0,
+    "sec": 23.83,
+    "same_as_input": false,
+    "top": "MAN-067"
+   }
+  },
+  {
+   "qid": "Q058",
+   "type": "fact",
+   "gold_first": 2,
+   "正序": {
+    "rank": 2,
+    "invalid": 0,
+    "sec": 26.22,
+    "same_as_input": false,
+    "top": "MAN-088"
+   },
+   "逆序": {
+    "rank": 1,
+    "invalid": 1,
+    "sec": 28.63,
+    "same_as_input": false,
+    "top": "MAN-094"
+   }
+  },
+  {
+   "qid": "Q064",
+   "type": "fact",
+   "gold_first": 1,
+   "正序": {
+    "rank": 1,
+    "invalid": 1,
+    "sec": 25.14,
+    "same_as_input": false,
+    "top": "NOT-012"
+   },
+   "逆序": {
+    "rank": 1,
+    "invalid": 0,
+    "sec": 24.25,
+    "same_as_input": false,
+    "top": "NOT-012"
+   }
+  },
+  {
+   "qid": "Q068",
+   "type": "fact",
+   "gold_first": 1,
+   "正序": {
+    "rank": 1,
+    "invalid": 0,
+    "sec": 18.81,
+    "same_as_input": true,
+    "top": "NOT-030"
+   },
+   "逆序": {
+    "rank": 1,
+    "invalid": 0,
+    "sec": 21.33,
+    "same_as_input": false,
+    "top": "NOT-030"
+   }
+  },
+  {
+   "qid": "Q076",
+   "type": "fact",
+   "gold_first": 1,
+   "正序": {
+    "rank": 1,
+    "invalid": 0,
+    "sec": 21.45,
+    "same_as_input": false,
+    "top": "NOT-002"
+   },
+   "逆序": {
+    "rank": 1,
+    "invalid": 1,
+    "sec": 22.71,
+    "same_as_input": false,
+    "top": "NOT-002"
+   }
+  },
+  {
+   "qid": "Q086",
+   "type": "fact",
+   "gold_first": 1,
+   "正序": {
+    "rank": 1,
+    "invalid": 0,
+    "sec": 24.57,
+    "same_as_input": false,
+    "top": "NOT-025"
+   },
+   "逆序": {
+    "rank": 2,
+    "invalid": 0,
+    "sec": 24.6,
+    "same_as_input": false,
+    "top": "NOT-034"
+   }
+  },
+  {
+   "qid": "Q089",
+   "type": "fact",
+   "gold_first": 2,
+   "正序": {
+    "rank": 2,
+    "invalid": 0,
+    "sec": 23.35,
+    "same_as_input": true,
+    "top": "MAN-086"
+   },
+   "逆序": {
+    "rank": 1,
+    "invalid": 1,
+    "sec": 28.28,
+    "same_as_input": false,
+    "top": "MAN-092"
+   }
+  },
+  {
+   "qid": "Q092",
+   "type": "fact",
+   "gold_first": 2,
+   "正序": {
+    "rank": 1,
+    "invalid": 1,
+    "sec": 29.8,
+    "same_as_input": false,
+    "top": "MAN-024"
+   },
+   "逆序": {
+    "rank": 1,
+    "invalid": 0,
+    "sec": 27.63,
+    "same_as_input": false,
+    "top": "MAN-024"
+   }
+  },
+  {
+   "qid": "Q099",
+   "type": "fact",
+   "gold_first": 1,
+   "正序": {
+    "rank": 1,
+    "invalid": 1,
+    "sec": 24.9,
+    "same_as_input": false,
+    "top": "NOT-035"
+   },
+   "逆序": {
+    "rank": 1,
+    "invalid": 1,
+    "sec": 25.33,
+    "same_as_input": false,
+    "top": "NOT-035"
+   }
+  },
+  {
+   "qid": "Q004",
+   "type": "fault",
+   "gold_first": 2,
+   "正序": {
+    "rank": 2,
+    "invalid": 0,
+    "sec": 27.6,
+    "same_as_input": false,
+    "top": "PRO-057"
+   },
+   "逆序": {
+    "rank": 1,
+    "invalid": 0,
+    "sec": 32.91,
+    "same_as_input": false,
+    "top": "PRO-060"
+   }
+  },
+  {
+   "qid": "Q018",
+   "type": "fault",
+   "gold_first": 1,
+   "正序": {
+    "rank": 1,
+    "invalid": 0,
+    "sec": 23.37,
+    "same_as_input": true,
+    "top": "PRO-071"
+   },
+   "逆序": {
+    "rank": 2,
+    "invalid": 1,
+    "sec": 30.05,
+    "same_as_input": false,
+    "top": "PRO-072"
+   }
+  },
+  {
+   "qid": "Q028",
+   "type": "fault",
+   "gold_first": 1,
+   "正序": {
+    "rank": 1,
+    "invalid": 0,
+    "sec": 23.61,
+    "same_as_input": true,
+    "top": "PRO-018"
+   },
+   "逆序": {
+    "rank": 1,
+    "invalid": 1,
+    "sec": 26.18,
+    "same_as_input": false,
+    "top": "PRO-018"
+   }
+  },
+  {
+   "qid": "Q045",
+   "type": "fault",
+   "gold_first": 1,
+   "正序": {
+    "rank": 1,
+    "invalid": 0,
+    "sec": 24.17,
+    "same_as_input": true,
+    "top": "PRO-074"
+   },
+   "逆序": {
+    "rank": 1,
+    "invalid": 1,
+    "sec": 28.96,
+    "same_as_input": false,
+    "top": "PRO-074"
+   }
+  },
+  {
+   "qid": "Q055",
+   "type": "fault",
+   "gold_first": 2,
+   "正序": {
+    "rank": 2,
+    "invalid": 1,
+    "sec": 25.01,
+    "same_as_input": true,
+    "top": "PRO-077"
+   },
+   "逆序": {
+    "rank": 1,
+    "invalid": 0,
+    "sec": 28.65,
+    "same_as_input": false,
+    "top": "PRO-080"
+   }
+  },
+  {
+   "qid": "Q070",
+   "type": "fault",
+   "gold_first": 2,
+   "正序": {
+    "rank": 2,
+    "invalid": 1,
+    "sec": 25.9,
+    "same_as_input": false,
+    "top": "PRO-085"
+   },
+   "逆序": {
+    "rank": 1,
+    "invalid": 0,
+    "sec": 24.64,
+    "same_as_input": false,
+    "top": "PRO-088"
+   }
+  },
+  {
+   "qid": "Q078",
+   "type": "fault",
+   "gold_first": 1,
+   "正序": {
+    "rank": 1,
+    "invalid": 0,
+    "sec": 23.31,
+    "same_as_input": true,
+    "top": "PRO-079"
+   },
+   "逆序": {
+    "rank": 1,
+    "invalid": 0,
+    "sec": 29.65,
+    "same_as_input": false,
+    "top": "PRO-079"
+   }
+  },
+  {
+   "qid": "Q095",
+   "type": "fault",
+   "gold_first": 2,
+   "正序": {
+    "rank": 2,
+    "invalid": 0,
+    "sec": 29.71,
+    "same_as_input": true,
+    "top": "PRO-037"
+   },
+   "逆序": {
+    "rank": 1,
+    "invalid": 0,
+    "sec": 46.61,
+    "same_as_input": false,
+    "top": "PRO-040"
+   }
+  },
+  {
+   "qid": "Q103",
+   "type": "fault",
+   "gold_first": 1,
+   "正序": {
+    "rank": 1,
+    "invalid": 0,
+    "sec": 38.57,
+    "same_as_input": false,
+    "top": "PRO-038"
+   },
+   "逆序": {
+    "rank": 2,
+    "invalid": 1,
+    "sec": 48.52,
+    "same_as_input": false,
+    "top": "PRO-040"
+   }
+  },
+  {
+   "qid": "Q003",
+   "type": "version",
+   "gold_first": 1,
+   "正序": {
+    "rank": 1,
+    "invalid": 1,
+    "sec": 53.74,
+    "same_as_input": false,
+    "top": "MAN-074"
+   },
+   "逆序": {
+    "rank": 1,
+    "invalid": 0,
+    "sec": 31.24,
+    "same_as_input": false,
+    "top": "MAN-074"
+   }
+  },
+  {
+   "qid": "Q016",
+   "type": "version",
+   "gold_first": 1,
+   "正序": {
+    "rank": 1,
+    "invalid": 1,
+    "sec": 25.54,
+    "same_as_input": false,
+    "top": "MAN-088"
+   },
+   "逆序": {
+    "rank": 1,
+    "invalid": 1,
+    "sec": 27.6,
+    "same_as_input": false,
+    "top": "MAN-088"
+   }
+  },
+  {
+   "qid": "Q024",
+   "type": "version",
+   "gold_first": 1,
+   "正序": {
+    "rank": 1,
+    "invalid": 0,
+    "sec": 30.19,
+    "same_as_input": false,
+    "top": "MAN-102"
+   },
+   "逆序": {
+    "rank": 1,
+    "invalid": 1,
+    "sec": 47.07,
+    "same_as_input": false,
+    "top": "MAN-102"
+   }
+  },
+  {
+   "qid": "Q032",
+   "type": "version",
+   "gold_first": 1,
+   "正序": {
+    "rank": 1,
+    "invalid": 1,
+    "sec": 46.83,
+    "same_as_input": false,
+    "top": "MAN-076"
+   },
+   "逆序": {
+    "rank": 1,
+    "invalid": 1,
+    "sec": 50.31,
+    "same_as_input": false,
+    "top": "MAN-076"
+   }
+  },
+  {
+   "qid": "Q052",
+   "type": "version",
+   "gold_first": 1,
+   "正序": {
+    "rank": 5,
+    "invalid": 1,
+    "sec": 39.56,
+    "same_as_input": false,
+    "top": "MAN-018"
+   },
+   "逆序": {
+    "rank": 1,
+    "invalid": 1,
+    "sec": 32.24,
+    "same_as_input": false,
+    "top": "MAN-006"
+   }
+  },
+  {
+   "qid": "Q063",
+   "type": "version",
+   "gold_first": 1,
+   "正序": {
+    "rank": 1,
+    "invalid": 1,
+    "sec": 26.82,
+    "same_as_input": true,
+    "top": "MAN-097"
+   },
+   "逆序": {
+    "rank": 1,
+    "invalid": 1,
+    "sec": 25.26,
+    "same_as_input": false,
+    "top": "MAN-097"
+   }
+  },
+  {
+   "qid": "Q077",
+   "type": "version",
+   "gold_first": 1,
+   "正序": {
+    "rank": 1,
+    "invalid": 1,
+    "sec": 28.92,
+    "same_as_input": false,
+    "top": "MAN-098"
+   },
+   "逆序": {
+    "rank": 1,
+    "invalid": 0,
+    "sec": 39.27,
+    "same_as_input": false,
+    "top": "MAN-098"
+   }
+  },
+  {
+   "qid": "Q083",
+   "type": "version",
+   "gold_first": 1,
+   "正序": {
+    "rank": 1,
+    "invalid": 1,
+    "sec": 29.38,
+    "same_as_input": false,
+    "top": "MAN-077"
+   },
+   "逆序": {
+    "rank": 2,
+    "invalid": 1,
+    "sec": 25.93,
+    "same_as_input": false,
+    "top": "MAN-083"
+   }
+  },
+  {
+   "qid": "Q102",
+   "type": "version",
+   "gold_first": 1,
+   "正序": {
+    "rank": 1,
+    "invalid": 1,
+    "sec": 24.03,
+    "same_as_input": false,
+    "top": "MAN-051"
+   },
+   "逆序": {
+    "rank": 1,
+    "invalid": 1,
+    "sec": 29.44,
+    "same_as_input": false,
+    "top": "MAN-051"
+   }
+  }
+ ],
+ "两次首位一致": 22
+}
