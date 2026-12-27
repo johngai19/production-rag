@@ -55,13 +55,13 @@ def route_pdf(path: str, min_chars: int = 50) -> RouteDecision:
     with pymupdf.open(path) as doc:
         text = "".join(p.get_text() for p in doc)
         if len(text.strip()) < min_chars:
-            return RouteDecision("ocr", [f"文本层字符数 {len(text.strip())} 低于 {min_chars}"])
+            return RouteDecision("ocr", [f"text layer has {len(text.strip())} characters, below {min_chars}"])
         for page in doc:
             if page.find_tables().tables:
-                reasons.append(f"第 {page.number + 1} 页检测到表格")
+                reasons.append(f"table detected on page {page.number + 1}")
             if _two_column(page):
-                reasons.append(f"第 {page.number + 1} 页为双栏版式")
-    return RouteDecision("layout" if reasons else "text", reasons or ["原生单栏，无表格"])
+                reasons.append(f"two-column layout on page {page.number + 1}")
+    return RouteDecision("layout" if reasons else "text", reasons or ["native single column, no tables"])
 
 
 def ingest_pdf(path: str, extractors: dict[str, Callable[[str], str]],
