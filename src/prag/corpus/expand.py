@@ -13,9 +13,9 @@ from dataclasses import dataclass
 
 from .loader import Document
 
-SUFFIXES = [""] + [chr(c) for c in range(ord("A"), ord("N"))]          # 14 档
+SUFFIXES = [""] + [chr(c) for c in range(ord("A"), ord("N"))]          # 14 values
 VERSIONS = {"V2.1": "2025-03-01", "V3.0": "2026-01-15", "V3.1": "2026-09-01"}
-REGIONS = ["华东", "华南", "华北", "西南"]
+REGIONS = ["华东", "华南", "华北", "西南"]  # East China, South China, North China, Southwest China
 
 
 @dataclass
