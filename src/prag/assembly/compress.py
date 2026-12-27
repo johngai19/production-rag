@@ -27,7 +27,7 @@ def _content(tokens) -> set[str]:
 
 
 def extractive_compress(texts: list[str], query: str, budget_ratio: float = 0.4, keep_bonus: float = 0.3) -> str:
-    """keep_bonus：含条件词、否定词且与问题有实词重合的句子的加分。加分过大时，高频的“须”“若”句会挤掉答案句。"""
+    """keep_bonus: bonus for sentences that contain a condition word or a negation and share content words with the question. If it is too large, frequent sentences with "must" or "if" push out the answer sentence."""
     q = _content(tokenize(query))
     sents = [(i, j, s) for i, t in enumerate(texts) for j, s in enumerate(_sentences(t))]
     total = sum(len(s) for _, _, s in sents)
@@ -36,7 +36,7 @@ def extractive_compress(texts: list[str], query: str, budget_ratio: float = 0.4,
         toks = _content(tokenize(s))
         score = len(q & toks) / (len(toks) ** 0.5 + 1)
         if any(k in s for k in KEEP_TERMS) and q & toks:
-            score += keep_bonus               # 与问题相关的条件句、否定句优先保留
+            score += keep_bonus               # keep conditional and negative sentences related to the question first
         scored.append((score, i, j, s))
     keep, used = set(), 0
     for score, i, j, s in sorted(scored, key=lambda x: (-x[0], x[1], x[2])):
@@ -49,12 +49,12 @@ def extractive_compress(texts: list[str], query: str, budget_ratio: float = 0.4,
 
 def compression_failed(source: list[str], product: str, reference: str | None = None,
                        min_ratio: float = 0.05) -> list[str]:
-    """返回失败原因列表，空列表表示通过。
+    """Return a list of reasons for failure; an empty list means it passed.
 
-    长度层：产物为空或短于源证据的 min_ratio。
-    实体层：reference（通常是同一批证据的抽取式压缩结果，代表“与问题相关的句子”）中的数值与
-    标识符，产物里必须都在；没有 reference 时以全部源证据为准。另查产物中是否出现源证据里
-    没有的数值（改写时记错的数）。线上没有金标答案，这两项检查都不依赖金标。
+    Length layer: the product is empty or shorter than min_ratio of the source evidence.
+    Entity layer: the values and identifiers in reference (usually the extractive compression of the same evidence, representing "the sentences
+    related to the question") must all be in the product; without a reference, all of the source evidence is used. It also checks whether the product
+    contains values that are not in the source evidence (numbers misremembered in rewriting). Production has no gold answer, and neither check depends on one.
     """
     reasons = []
     total = sum(len(t) for t in source)
