@@ -10,7 +10,7 @@ from __future__ import annotations
 
 
 def merge_windows(hits: list[tuple[str, int, int, float]], k: int | None = None) -> list[tuple[str, int, int, float]]:
-    """hits 为（节编号, 起始句下标, 结束句下标（不含）, 分数）；返回合并后按分数降序的窗口。"""
+    """hits are (section ID, start sentence index, end sentence index (exclusive), score); returns the merged windows by descending score."""
     out: list[list] = []
     for sec, lo, hi, score in sorted(hits, key=lambda h: (h[0], h[1], h[2])):
         if out and out[-1][0] == sec and lo <= out[-1][2]:
