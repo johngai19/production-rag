@@ -12,20 +12,39 @@ from typing import Callable
 
 from .extract import FAULT_CODE_RE, PRODUCT_RE, VERSION_RE
 
+# English translation of the prompt (the Chinese string below is the one that runs):
+# Rewrite the colloquial question below as one formal, self-contained question for searching an equipment knowledge base.
+# Keep the model number, fault code, and version number, and replace colloquial wording with the standard wording of the manuals
+# (for example, rewrite "how often do you change it" as "what is the replacement interval," and "how tight" as "what should the tightening torque be").
+# Output only the rewritten question. Do not explain, and do not answer the question.
+# Question: {q}
 REWRITE_PROMPT = """把下面这句口语化的问题改写成一句书面、自包含的设备知识库检索问题：
 保留型号、故障码与版本号，把口语说法换成手册里的标准说法
 （例如「多久换一次」改写为「更换周期是多少」、「要拧多紧」改写为「紧固扭矩应为多少」）。
 只输出改写后的问题，不要解释，不要回答问题。
 问题：{q}"""
 
+# English translation of the prompt (the Chinese string below is the one that runs):
+# Generate 3 search queries for the question below, rewording it from three angles: synonyms, broader or narrower concepts,
+# and the side of the part or the item. Keep the model number and fault code. One query per line. Output only the queries, without numbering, and do not answer the question.
+# Question: {q}
 EXPAND_PROMPT = """为下面这个问题生成 3 条检索查询，分别从同义说法、上下位概念、部件与事项的
 侧面改写，保留型号与故障码。每行一条，只输出查询本身，不要编号，不要回答问题。
 问题：{q}"""
 
+# English translation of the prompt (the Chinese string below is the one that runs):
+# Writing as the author of an equipment maintenance manual, write about 80 characters of manual text for the question below.
+# State the practice and the values directly. Do not say that this is hypothetical, and do not ask questions.
+# Question: {q}
 HYDE_PROMPT = """以设备维护手册编写者的口吻，为下面的问题写一段约 80 字的手册正文，
 直接陈述做法与数值，不要说明这是假设，不要提问。
 问题：{q}"""
 
+# English translation of the prompt (the Chinese string below is the one that runs):
+# Split the question below into several self-contained subquestions. Split only parallel objects and items.
+# Each subquestion must carry its model and item and be searchable by itself. Do not split a question with a conditional clause; return it unchanged.
+# One subquestion per line. Output only the subquestions.
+# Question: {q}
 DECOMPOSE_PROMPT = """把下面这个问题拆成若干个自包含的子问题：只拆并列的对象与事项，
 每个子问题带上型号与事项、能独立检索；带条件从句的问题不要拆，原样返回。
 每行一个子问题，只输出子问题本身。
@@ -39,7 +58,7 @@ def identifiers(text: str) -> set[str]:
 
 
 def keeps_identifiers(original: str, generated: str) -> bool:
-    """原问题中的标识符必须全部原样出现在生成结果中。"""
+    """All identifiers of the original question must appear unchanged in the generated result."""
     return identifiers(original) <= identifiers(generated)
 
 
@@ -96,7 +115,7 @@ def decompose(q: str, llm: Callable[[str], str]) -> list[str]:
 
 
 def merge_interleave(rankings: list[list[str]], top_k: int) -> list[str]:
-    """交错合并：各子问题的结果按名次轮流取，保证每个子问题都有代表进入窗口。"""
+    """Interleaved merging: take the results of the subquestions in turn by rank, so that every subquestion is represented in the window."""
     merged, seen = [], set()
     depth = max((len(r) for r in rankings), default=0)
     for rank in range(depth):
