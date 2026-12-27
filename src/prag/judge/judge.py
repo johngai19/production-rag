@@ -11,6 +11,15 @@ import json
 import re
 from typing import Callable
 
+# English translation of the prompt (the Chinese string below is the one that runs):
+# You are an evaluator. Judge two qualities of the answer from the evidence and the standard answer, and output only JSON:
+# {"faithful": true or false, "correct": true or false}.
+# faithful: every value and conclusion in the answer can be found to have a basis in the evidence.
+# correct: the answer responds to the question and agrees with the standard answer in its values and main points.
+# Evidence:
+# Question: {question}
+# Standard answer: {reference}
+# Answer to be judged: {answer}
 JUDGE_PROMPT = """你是评估员。根据证据与标准答案，判断待评答案的两项质量，只输出 JSON：
 {{"faithful": true 或 false, "correct": true 或 false}}。
 faithful：待评答案中的每一个数值与结论，都能在证据中找到依据。
