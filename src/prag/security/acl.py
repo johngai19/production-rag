@@ -30,7 +30,7 @@ def search_with_acl(scores: np.ndarray, doc_types: list[str], role: str, policy:
 
 
 def cache_key(question: str, index_version: str, role: str | None) -> str:
-    """答案或检索结果缓存的键必须含权限维度；role 为 None 演示漏掉权限维度的错误写法。"""
+    """The key of a cache of answers or retrieval results must contain the permission dimension; role=None demonstrates the wrong form without it."""
     parts = [index_version, question.strip()] + ([role] if role is not None else [])
     return hashlib.sha256("\x00".join(parts).encode("utf-8")).hexdigest()[:16]
 
