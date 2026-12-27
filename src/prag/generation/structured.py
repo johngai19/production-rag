@@ -70,6 +70,13 @@ def validate_structured(text: str, ctx_texts: dict[str, str], schema: dict = ANS
 
 
 def retry_prompt(errors: list[str], ctx: str, question: str) -> str:
+    # English translation of the retry message built below (the Chinese strings are the ones that run):
+    # "The previous output failed validation with these errors: " + "; ".join(errors) +
+    # ". Output one JSON object again, with the following fields: "
+    # "conclusion (the conclusion, a string), evidence_ids (an array of the evidence IDs relied on, e.g. ["E1"]), "
+    # "conditions (applicable conditions, a string, empty if none), "
+    # "uncovered (the part the evidence does not cover, a string, empty if none). "
+    # "Answer only from the evidence below, and output only JSON with no other text.\n\nEvidence:\n" + ctx + "\n\nQuestion: {question}"
     return ("上一次输出未通过校验，错误为：" + "；".join(errors) +
             "。请重新输出一个 JSON 对象，字段如下："
             "conclusion（结论，字符串）、evidence_ids（所依据的证据编号数组，如 [\"E1\"]）、"
