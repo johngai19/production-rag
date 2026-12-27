@@ -15,9 +15,9 @@ import numpy as np
 
 @dataclass
 class Filter:
-    equals: dict[str, Any] = field(default_factory=dict)       # 字段 = 值
-    any_of: dict[str, Sequence[Any]] = field(default_factory=dict)  # 字段 ∈ 集合
-    gte: dict[str, float] = field(default_factory=dict)          # 字段 >= 值
+    equals: dict[str, Any] = field(default_factory=dict)       # field = value
+    any_of: dict[str, Sequence[Any]] = field(default_factory=dict)  # field in set
+    gte: dict[str, float] = field(default_factory=dict)          # field >= value
 
     def matches(self, meta: dict) -> bool:
         return (all(meta.get(k) == v for k, v in self.equals.items())
