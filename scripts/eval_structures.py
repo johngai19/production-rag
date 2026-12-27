@@ -66,7 +66,7 @@ def build_units(docs):
 
 
 def rank_lists(scores, us):
-    """按分数降序遍历单元，文档与证据单元都按首次出现去重（max 聚合）。"""
+    """Go through the units by descending score; documents and units of evidence are both deduplicated by first occurrence (max aggregation)."""
     order = np.argsort(-scores, kind="stable")
     docs, ev, seen_d, seen_e = [], [], set(), set()
     for i in order:
