@@ -56,11 +56,11 @@ def _gap_key(question: str) -> str:
 def answer_with_constraints(question: str, docs: list[Document], signal: RetrievalSignal, threshold: float,
                             llm: Callable[[str], str], reference_date: str) -> ConstrainedAnswer:
     refuse, trigger = should_refuse(signal, threshold)
-    if refuse:                                                  # 程序拒答，先于生成
+    if refuse:                                                  # programmatic refusal, before generation
         return ConstrainedAnswer("refused", refusal_record(question, [_gap_key(question)], [], signal, trigger))
     ids = [f"E{i}" for i in range(1, len(docs) + 1)]
     conflicts = [{"key": c["key"], **resolve(c, reference_date)} for c in detect_conflicts(fact_blocks(docs, ids))]
-    # 冲突在生成之前由程序处置：被替代与尚未生效的证据不送入模型；同级冲突两份都送入并标注
+    # conflicts are handled by a program before generation: superseded and not-yet-effective evidence is not fed to the model; for a conflict between equals both are fed in and marked
     drop = set()
     for c in conflicts:
         drop |= {b.eid for b in c.get("superseded", []) + c.get("pending", [])}
@@ -70,9 +70,9 @@ def answer_with_constraints(question: str, docs: list[Document], signal: Retriev
                                                            "no_effective_evidence"), conflicts=conflicts)
     docs = [d for _, d in kept]
     ids = [f"E{i}" for i in range(1, len(docs) + 1)]
-    blocks = [{"title": f"{d.doc_id} {d.title}（{d.version}，生效 {d.effective}）", "text": d.body} for d in docs]
+    blocks = [{"title": f"{d.doc_id} {d.title}（{d.version}，生效 {d.effective}）", "text": d.body} for d in docs]  # title suffix in Chinese: (version, effective date)
     if any(c["mode"] == "present_both" for c in conflicts):
-        blocks[0]["title"] = "【证据之间数值不一致，结论中并列给出各证据的数值与编号】 " + blocks[0]["title"]
+        blocks[0]["title"] = "【证据之间数值不一致，结论中并列给出各证据的数值与编号】 " + blocks[0]["title"]  # Chinese notice prepended to the first block: values disagree between pieces of evidence; give each value and its ID side by side in the conclusion
     ctx = number_evidence(blocks)
     texts = {i: b["title"] + "\n" + b["text"] for i, b in zip(ids, blocks)}
     out = llm(STRUCT_PROMPT.format(ctx=ctx, q=question))
@@ -82,6 +82,6 @@ def answer_with_constraints(question: str, docs: list[Document], signal: Retriev
         retried = True
         out = llm(retry_prompt(errs, ctx, question))
         obj, errs = validate_structured(out, texts)
-    if errs:                                                    # 降级：自由文本返回并计数
+    if errs:                                                    # degrade: return free text and count
         return ConstrainedAnswer("degraded", out, errs, conflicts, retried)
     return ConstrainedAnswer("answered", obj, [], conflicts, retried)
