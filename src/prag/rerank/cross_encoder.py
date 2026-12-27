@@ -19,9 +19,9 @@ from typing import Sequence
 
 @dataclass
 class RerankResult:
-    order: list[str]                         # 重排后的候选编号
-    scores: dict[str, float]                 # 重排分数（原始）
-    first_stage_rank: dict[str, int]         # 第一阶段名次（从 1 开始）
+    order: list[str]                         # candidate IDs after reranking
+    scores: dict[str, float]                 # reranking scores (raw)
+    first_stage_rank: dict[str, int]         # first-stage rank (from 1)
     degraded: bool = False
     latency: float = 0.0
     notes: list[str] = field(default_factory=list)
@@ -71,25 +71,25 @@ class CrossEncoderReranker:
         return [got[k] for k in keys]
 
     def rerank(self, query: str, candidates: Sequence[tuple[str, str]]) -> RerankResult:
-        """candidates 为按第一阶段次序排列的（编号, 文本）。"""
+        """candidates are (ID, text) pairs in first-stage order."""
         first = {cid: i + 1 for i, (cid, _) in enumerate(candidates)}
         t = time.perf_counter()
         try:
             scores = self.score(query, [txt for _, txt in candidates])
-        except Exception as err:  # noqa: BLE001  —— 重排失败时降级为第一阶段次序
+        except Exception as err:  # noqa: BLE001  (degrade to first-stage order when reranking fails)
             return RerankResult([c for c, _ in candidates], {}, first, degraded=True,
-                                notes=[f"重排失败：{type(err).__name__}"])
+                                notes=[f"reranking failed: {type(err).__name__}"])
         latency = time.perf_counter() - t
         if self.timeout is not None and latency > self.timeout:
             return RerankResult([c for c, _ in candidates], {}, first, degraded=True, latency=latency,
-                                notes=["重排超时"])
+                                notes=["reranking timed out"])
         sc = {cid: s for (cid, _), s in zip(candidates, scores)}
         order = sorted(sc, key=lambda c: (-sc[c], first[c]))
         return RerankResult(order, sc, first, latency=latency)
 
 
 def blend(first_scores: dict[str, float], rerank_scores: dict[str, float], w: float) -> list[str]:
-    """分数混合：两组分数各自做最小最大归一化后按权重相加，w 为重排一侧的权重。"""
+    """Score blending: min-max normalize each group of scores and add them by weight; w is the weight on the reranking side."""
     from ..retrieval.fusion import minmax, ranked
 
     a, b = minmax(first_scores), minmax(rerank_scores)
