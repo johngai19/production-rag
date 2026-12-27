@@ -10,6 +10,7 @@ from __future__ import annotations
 import re
 from fractions import Fraction
 
+# Matches the marker in Chinese: (derived value, formula: BASE UNIT × COEFFICIENT, based on [En])
 DERIVED_RE = re.compile(r"（派生值，算式：([\d.]+)\s*([^\s×]+)\s*×\s*([\d/]+)，依据 \[E(\d+)\]）")
 _CN_FRAC = {"三分之二": "2/3", "二分之一": "1/2", "三分之一": "1/3", "四分之三": "3/4"}
 
