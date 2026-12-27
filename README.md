@@ -1,5 +1,7 @@
 # production-rag
 
+> English version: [README.en.md](README.en.md)
+
 《生产级 RAG 与检索工程》配套代码。书中每一个数字都由本仓库的脚本生成，结果写在 `runs/` 下。
 
 ## 目录
