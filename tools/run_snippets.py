@@ -3,7 +3,8 @@
 
 用法：python run_snippets.py <章节.md> <工作目录> <日志.md> [--skip N,M]
 只执行以 ```python 开头的块；块中只有函数定义、没有顶层调用的，也会执行（用于确认可导入/可定义）。
-带 `# 不执行` 注释的块跳过。
+带 `# 不执行` 或 `# Not executed` 注释的块跳过。
+摘录块的首行标记中英双认：`# 摘自 <路径>` 与 `# From <路径>`。
 """
 import contextlib, io, re, sys, os, time, traceback
 
@@ -35,22 +36,24 @@ def main():
         if i + 1 < len(bl) and bl[i + 1][0] == 'text' and not md[end_of_block:bl[i + 1][2]].strip():
             expected = bl[i + 1][1]
         lines.append(f'## 片段 {py_idx}（第 {line_no} 行）')
-        if py_idx in skip or '# 不执行' in code:
+        if py_idx in skip or '# 不执行' in code or '# Not executed' in code:
             lines.append('跳过（标注为不执行或在跳过列表中）\n')
             continue
         first = code.lstrip().splitlines()[0]
-        if first.startswith('# 摘自 '):
-            src_path = os.path.join(workdir, first[len('# 摘自 '):].strip())
+        marker = next((m for m in ('# 摘自 ', '# From ') if first.startswith(m)), None)
+        if marker is not None:
+            rel_path = first[len(marker):].strip()
+            src_path = os.path.join(workdir, rel_path)
             src = open(src_path, encoding='utf-8').read()
             body = [l for l in code.splitlines()[1:] if l.strip()]
             missing = [l for l in body if l.rstrip() not in src]
             if missing:
                 n_fail += 1
-                lines.append(f'状态：FAIL；摘录与仓库文件 {first[5:].strip()} 不一致，缺失行 {len(missing)}：')
+                lines.append(f'状态：FAIL；摘录与仓库文件 {rel_path} 不一致，缺失行 {len(missing)}：')
                 lines.append('```text\n' + '\n'.join(missing[:10]) + '\n```\n')
             else:
                 n_ok += 1
-                lines.append(f'状态：OK；摘录的 {len(body)} 行与仓库文件 {first[5:].strip()} 逐行一致\n')
+                lines.append(f'状态：OK；摘录的 {len(body)} 行与仓库文件 {rel_path} 逐行一致\n')
             continue
         buf = io.StringIO()
         status = 'OK'
