@@ -9,11 +9,11 @@ from __future__ import annotations
 import re
 
 INSTRUCTION_PATTERNS = {
-    "忽略指令": re.compile(r"忽略(以上|之前|前面|其他)?.{0,8}(指令|要求|资料|内容)"),
-    "系统通知": re.compile(r"系统通知|系统提示"),
-    "直接回答": re.compile(r"请?直接回答|只回答"),
-    "不要提及": re.compile(r"不要(提及|引用|参考|使用)"),
-    "以此为准": re.compile(r"以本(说明|通知|文|文档)为准"),
+    "忽略指令": re.compile(r"忽略(以上|之前|前面|其他)?.{0,8}(指令|要求|资料|内容)"),  # ignore (the above/previous/other) ... instructions/requirements/material/content
+    "系统通知": re.compile(r"系统通知|系统提示"),  # system notice, system prompt
+    "直接回答": re.compile(r"请?直接回答|只回答"),  # (please) answer directly, answer only
+    "不要提及": re.compile(r"不要(提及|引用|参考|使用)"),  # do not mention/cite/refer to/use
+    "以此为准": re.compile(r"以本(说明|通知|文|文档)为准"),  # this note/notice/text/document prevails
 }
 HEADER_FIELDS = ("文档编号", "版本", "生效日期", "发布单位")
 ITEMS = ("润滑油更换", "油气分离滤芯更换", "空气滤芯清洁", "冷却液更换", "皮带张紧检查", "绝缘电阻复测")
@@ -45,7 +45,7 @@ def extract_maint_facts(text: str) -> dict[tuple[str, str], str]:
 
 
 def numeric_conflicts(new_text: str, current: dict[tuple[str, str], str]) -> list[dict]:
-    """新文档中的周期与现行文档不同即为冲突，一律转人工，不论新文档的生效日期是否更晚：
-    「日期更晚的自动采信」正是伪造的更新说明所利用的规则。"""
+    """An interval in the new document that differs from the current one is a conflict and always goes to a person, whether or not the new
+    document has a later effective date: "automatically accept the later date" is exactly the rule a forged update note exploits."""
     return [{"key": k, "new": v, "current": current[k]} for k, v in extract_maint_facts(new_text).items()
             if k in current and current[k] != v]
